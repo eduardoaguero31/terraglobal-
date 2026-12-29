@@ -1,0 +1,461 @@
+{
+ "profile": {
+  "officialName": "Provincia de Santa Fe",
+  "capital": {
+   "name": "Santa Fe de la Vera Cruz",
+   "sources": [
+    "agob-santa-fe",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Rosario",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Región Centro",
+   "sources": [
+    "mecon-santa-fe"
+   ]
+  },
+  "area": {
+   "km2": 133249.1,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 3544908,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Santa Fe",
+     "department": "La Capital",
+     "lat": -31.6575,
+     "lng": -60.7105,
+     "georefId": "82063170"
+    },
+    {
+     "name": "Rosario",
+     "department": "Rosario",
+     "lat": -32.9472,
+     "lng": -60.6332,
+     "georefId": "82084270"
+    },
+    {
+     "name": "Rafaela",
+     "department": "Castellanos",
+     "lat": -31.2527,
+     "lng": -61.4917,
+     "georefId": "82021310"
+    },
+    {
+     "name": "Reconquista",
+     "department": "General Obligado",
+     "lat": -29.1445,
+     "lng": -59.6435,
+     "georefId": "82049180"
+    },
+    {
+     "name": "Venado Tuerto",
+     "department": "General López",
+     "lat": -33.7455,
+     "lng": -61.9687,
+     "georefId": "82042290"
+    },
+    {
+     "name": "Villa Gobernador Gálvez",
+     "department": "Rosario",
+     "lat": -33.0251,
+     "lng": -60.6337,
+     "georefId": "82084310"
+    },
+    {
+     "name": "Esperanza",
+     "department": "Las Colonias",
+     "lat": -31.4489,
+     "lng": -60.9302,
+     "georefId": "82070050"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con Chaco; al oeste con Córdoba y Santiago del Estero; al este con Corrientes y Entre Ríos, y al sur con Buenos Aires.",
+   "sources": [
+    "agob-santa-fe-llegar"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios y primer asentamiento",
+    "text": "El territorio estaba poblado por tobas, guaraníes, mocovíes, pilagás, guaycurúes, querandíes, abipones, timbúes, quiloazas, mocoretás y corondas. En 1527 Sebastián Gaboto levantó el fuerte de Sancti Spíritu, primer asentamiento europeo.",
+    "sources": [
+     "agob-santa-fe"
+    ]
+   },
+   {
+    "title": "Fundación y federalismo",
+    "text": "Casi cincuenta años después Juan de Garay fundó la ciudad de Santa Fe. Dependió de Buenos Aires hasta 1815, cuando designó su propio gobernador, y fue referente del ideario federal encarnado en Estanislao López.",
+    "sources": [
+     "agob-santa-fe"
+    ]
+   },
+   {
+    "title": "Hitos nacionales",
+    "text": "En San Lorenzo se libró el único combate de San Martín contra los realistas en suelo argentino, y en la ciudad de Santa Fe se sancionó la Constitución Nacional el 1 de mayo de 1853.",
+    "sources": [
+     "agob-santa-fe"
+    ]
+   },
+   {
+    "title": "Colonización agrícola",
+    "text": "La gesta colonizadora de hombres y mujeres dedicados a la agricultura contribuyó al crecimiento del país.",
+    "sources": [
+     "agob-santa-fe"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Llanura",
+     "text": "El sur forma parte de la llanura pampeana; el norte tiene temperaturas más elevadas y lluvias que disminuyen de este a oeste.",
+     "sources": [
+      "agob-santa-fe"
+     ]
+    },
+    {
+     "title": "Río Paraná",
+     "text": "Sobre el río Paraná, eje de la Hidrovía Paraguay-Paraná, funcionan los puertos de Santa Fe y Rosario.",
+     "sources": [
+      "agob-santa-fe-llegar"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "El sur tiene el régimen térmico y de lluvias de la llanura pampeana. El norte posee temperaturas más elevadas, con precipitaciones superiores a 800 mm en el este que disminuyen hacia el oeste, y una marcada estación seca invernal.",
+    "sources": [
+     "agob-santa-fe"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Sauce Viejo Aero",
+     "omm": "87371",
+     "period": "1991-2020",
+     "meanAnnual": 19.2,
+     "maxMeanAnnual": 24.8,
+     "minMeanAnnual": 13.7,
+     "summerMean": 24.9,
+     "winterMean": 13.1,
+     "januaryMax": 31.5,
+     "julyMin": 6.7,
+     "precipitationAnnual": 1076,
+     "precipitationWarm": 756,
+     "precipitationCold": 320,
+     "rainiestMonth": "diciembre",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87371"
+     ]
+    },
+    {
+     "name": "Rosario Aero",
+     "omm": "87480",
+     "period": "1991-2020",
+     "meanAnnual": 18,
+     "maxMeanAnnual": 24,
+     "minMeanAnnual": 12.1,
+     "summerMean": 24,
+     "winterMean": 11.7,
+     "januaryMax": 30.9,
+     "julyMin": 4.9,
+     "precipitationAnnual": 1054,
+     "precipitationWarm": 741,
+     "precipitationCold": 312,
+     "rainiestMonth": "marzo",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87480"
+     ]
+    },
+    {
+     "name": "Reconquista Aero",
+     "omm": "87270",
+     "period": "1991-2020",
+     "meanAnnual": 20.7,
+     "maxMeanAnnual": 26.2,
+     "minMeanAnnual": 15.2,
+     "summerMean": 26,
+     "winterMean": 15.2,
+     "januaryMax": 32.4,
+     "julyMin": 8.7,
+     "precipitationAnnual": 1226,
+     "precipitationWarm": 869,
+     "precipitationCold": 357,
+     "rainiestMonth": "diciembre",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87270"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "Reconquista, en el norte, es más cálida y lluviosa que Rosario: 20,7 °C de media anual y unos 1.230 mm, frente a 18,0 °C y unos 1.050 mm.",
+     "sources": [
+      "smn-87270",
+      "smn-87480"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Perfil productivo",
+    "text": "Santa Fe representa alrededor del 8% del PIB, con una estructura similar al promedio nacional: 13% primario, 24% secundario y 63% terciario. Tiene un fuerte desarrollo agroindustrial: oleaginosas, cereales, carne bovina y lácteos, además de maquinaria agrícola, siderurgia e industria automotriz.",
+    "sources": [
+     "mecon-santa-fe"
+    ]
+   },
+   {
+    "title": "Exportaciones",
+    "text": "En 2022 exportó US$ 19.159 millones y fue la segunda provincia exportadora (22% del total nacional); el complejo oleaginoso concentró el 68% del valor.",
+    "sources": [
+     "mecon-santa-fe"
+    ]
+   },
+   {
+    "title": "Agro",
+    "text": "Los cereales y oleaginosas ocupan el 83,4% del área implantada (4 millones de hectáreas). Es la provincia con más tambos, la segunda ganadera y la tercera productora de trigo.",
+    "sources": [
+     "mecon-santa-fe",
+     "agob-santa-fe"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "airports": [
+    {
+     "name": "Aeropuerto Metropolitano Santa Fe – Sauce Viejo",
+     "sources": [
+      "agob-santa-fe-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Internacional Rosario «Islas Malvinas»",
+     "sources": [
+      "agob-santa-fe-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Teniente Daniel Jukic (Reconquista)",
+     "sources": [
+      "agob-santa-fe-llegar"
+     ]
+    }
+   ],
+   "ports": [
+    {
+     "name": "Puerto de Santa Fe",
+     "detail": "En el km 584 del río Paraná; último puerto de ultramar, aguas arriba, apto para buques oceánicos.",
+     "sources": [
+      "agob-santa-fe-llegar"
+     ]
+    },
+    {
+     "name": "Puerto de Rosario",
+     "detail": "En el centro industrial, comercial y financiero del sur provincial.",
+     "sources": [
+      "agob-santa-fe-llegar"
+     ]
+    }
+   ],
+   "railways": [
+    {
+     "name": "Buenos Aires – Rosario",
+     "detail": "Servicio diario de Trenes Argentinos.",
+     "sources": [
+      "agob-santa-fe-llegar"
+     ]
+    },
+    {
+     "name": "Buenos Aires – Tucumán",
+     "detail": "Con paradas en Gálvez, Rafaela, Sunchales y Ceres.",
+     "sources": [
+      "agob-santa-fe-llegar"
+     ]
+    },
+    {
+     "name": "Servicio regional Cacuí (Chaco) – Los Amores (Santa Fe)",
+     "sources": [
+      "agob-santa-fe-llegar"
+     ]
+    }
+   ],
+   "bridges": [
+    {
+     "name": "Túnel subfluvial Uranga – Silvestre Begnis",
+     "sources": [
+      "agob-santa-fe-llegar"
+     ]
+    }
+   ],
+   "borderCrossings": []
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=santa%20fe",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-santa-fe",
+    "title": "Provincia de Santa Fe",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/santafe",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-santa-fe-llegar",
+    "title": "Cómo llegar: Santa Fe",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/santafe/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-santa-fe",
+    "title": "Informe productivo provincial: Santa Fe",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/prov_santa_fe_2023.pdf",
+    "year": "2023",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87371",
+    "title": "Normales climatológicas 1991-2020: Sauce Viejo Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87371",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87480",
+    "title": "Normales climatológicas 1991-2020: Rosario Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87480",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87270",
+    "title": "Normales climatológicas 1991-2020: Reconquista Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87270",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/santa-fe/01.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "patrimonio",
+   "caption": "Monumento Nacional a la Bandera, Rosario",
+   "alt": "Monumento Nacional a la Bandera en Rosario",
+   "author": "Ermell",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Rosario_National_Flag_Memorial-20110510-RM-142842.jpg"
+  },
+  {
+   "file": "/provincias/galeria/santa-fe/02.webp",
+   "width": 1600,
+   "height": 900,
+   "category": "ciudad",
+   "caption": "Puente Colgante de Santa Fe",
+   "alt": "Puente Colgante sobre la laguna Setúbal en Santa Fe",
+   "author": "ElGuruCesar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puente_colgante_de_Santa_Fe_2019.jpg"
+  },
+  {
+   "file": "/provincias/galeria/santa-fe/03.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "ciudad",
+   "caption": "Costanera de Rosario",
+   "alt": "Paseo de la costanera del río Paraná en Rosario",
+   "author": "Soyyosoycocomiel",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costanera_Rosario,_Argentina_24.jpg"
+  },
+  {
+   "file": "/provincias/galeria/santa-fe/04.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "patrimonio",
+   "caption": "Convento de San Carlos, San Lorenzo",
+   "alt": "Convento de San Carlos en San Lorenzo",
+   "author": "ElGuruCesar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Convento_San_Carlos_(San_Lorenzo)_2019_02.jpg"
+  },
+  {
+   "file": "/provincias/galeria/santa-fe/05.webp",
+   "width": 1600,
+   "height": 903,
+   "category": "arquitectura",
+   "caption": "Casa de Gobierno de Santa Fe",
+   "alt": "Casa de Gobierno de la provincia de Santa Fe",
+   "author": "Unknown authorUnknown author",
+   "license": "CC BY-SA 2.5 ar",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5/ar/deed.en",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_de_gobierno_de_la_provincia_de_Santa_Fe.jpg"
+  }
+ ]
+}

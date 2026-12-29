@@ -1,0 +1,489 @@
+{
+ "profile": {
+  "officialName": "Provincia del Chaco",
+  "capital": {
+   "name": "Resistencia",
+   "sources": [
+    "agob-chaco",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Presidencia Roque Sáenz Peña",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Noreste argentino (NEA)",
+   "sources": [
+    "mecon-chaco"
+   ]
+  },
+  "area": {
+   "km2": 99763.3,
+   "note": "Superficie oficial publicada por el IGN. Otras publicaciones nacionales informan 99.633 km².",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 1129606,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "departments": {
+   "value": 25,
+   "sources": [
+    "conae-chaco"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Resistencia",
+     "department": "San Fernando",
+     "lat": -27.4511,
+     "lng": -58.9865,
+     "georefId": "22140060"
+    },
+    {
+     "name": "Presidencia Roque Sáenz Peña",
+     "department": "Comandante Fernández",
+     "lat": -26.791,
+     "lng": -60.4412,
+     "georefId": "22021010"
+    },
+    {
+     "name": "Villa Ángela",
+     "department": "Mayor Luis J. Fontana",
+     "lat": -27.5769,
+     "lng": -60.7111,
+     "georefId": "22098030"
+    },
+    {
+     "name": "Charata",
+     "department": "Chacabuco",
+     "lat": -27.2179,
+     "lng": -61.1873,
+     "georefId": "22028010"
+    },
+    {
+     "name": "Barranqueras",
+     "department": "San Fernando",
+     "lat": -27.4851,
+     "lng": -58.9307,
+     "georefId": "22140010"
+    },
+    {
+     "name": "General José de San Martín",
+     "department": "Libertador General San Martín",
+     "lat": -26.5363,
+     "lng": -59.3413,
+     "georefId": "22084020"
+    },
+    {
+     "name": "Juan José Castelli",
+     "department": "General Güemes",
+     "lat": -25.9466,
+     "lng": -60.6201,
+     "georefId": "22063060"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con Formosa, al este con Corrientes, al sur con Santa Fe y al oeste con Santiago del Estero y Salta. También limita con la República del Paraguay.",
+   "sources": [
+    "conae-chaco",
+    "ign-limites"
+   ]
+  },
+  "provincialization": {
+   "text": "El Territorio Nacional del Gran Chaco fue creado el 31 de enero de 1872. Fue declarado provincia por la Ley 14.037, del 8 de agosto de 1951.",
+   "sources": [
+    "conae-chaco"
+   ]
+  },
+  "institutional": [
+   {
+    "name": "Idiomas oficiales alternativos",
+    "detail": "Qom, moqoit y wichí, desde 2010.",
+    "sources": [
+     "agob-chaco"
+    ]
+   },
+   {
+    "name": "Departamentos",
+    "detail": "25 departamentos.",
+    "sources": [
+     "conae-chaco"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "title": "Pueblos originarios",
+    "text": "El Chaco reúne una de las mayores poblaciones originarias del país: wichí, qom y mocoví (moqoit). A ellos se sumaron después criollos e inmigrantes europeos. Desde 2010, las lenguas qom, moqoit y wichí son idiomas oficiales alternativos de la provincia.",
+    "sources": [
+     "agob-chaco"
+    ]
+   },
+   {
+    "title": "Del Territorio Nacional a la provincia",
+    "text": "En 1872 se creó el Territorio Nacional del Gran Chaco, por decreto del presidente Domingo F. Sarmiento. La Ley 14.037 de 1951 lo convirtió en provincia, que ese mismo año pasó a llamarse Provincia Presidente Perón. En 1955 recuperó su nombre original.",
+    "sources": [
+     "conae-chaco"
+    ]
+   },
+   {
+    "title": "La colonización y el origen de Resistencia",
+    "text": "El 27 de enero de 1878 desembarcó en el paraje San Fernando, sobre el río Negro, el primer contingente de inmigrantes italianos, en su mayoría friulanos: entre 39 y 43 familias, unas 184 personas, que habían partido de Génova. Allí ya trabajaban obrajeros que explotaban el bosque. La fundación de Resistencia se recuerda cada 2 de febrero.",
+    "sources": [
+     "chaco-educacion-resistencia"
+    ]
+   },
+   {
+    "title": "Desarrollo económico",
+    "text": "La economía chaqueña se formó sobre cadenas tradicionales: el algodón y la industria textil, la explotación del bosque nativo (leña, rollizos, carbón y tanino) y la ganadería bovina. Con la expansión de la frontera agrícola y el retroceso del algodón crecieron la soja y el maíz.",
+    "sources": [
+     "mecon-chaco"
+    ]
+   },
+   {
+    "title": "Identidad cultural",
+    "text": "La identidad provincial es el resultado de un encuentro de culturas originarias, criollas e inmigrantes. Resistencia es conocida como Capital Nacional de las Esculturas por su patrimonio de obras en el espacio público.",
+    "sources": [
+     "agob-chaco"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Territorio y lluvias",
+     "text": "Las lluvias disminuyen de este a oeste: en el este el promedio anual ronda los 1.200 mm y en el oeste, los 500 mm. Por eso la agricultura predomina en el este y la actividad forestal y ganadera en el oeste. La distribución de las lluvias es despareja y se alternan sequías con crecidas de los humedales.",
+     "sources": [
+      "conae-chaco"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "La provincia tiene el Parque Nacional Chaco, el Parque Nacional El Impenetrable y la Reserva Natural Colonia Benítez. Campo del Cielo es un área de meteoritos visitada por su valor científico y turístico.",
+     "sources": [
+      "agob-chaco"
+     ]
+    },
+    {
+     "title": "Ríos",
+     "text": "El río Paraná recorre el límite este; sobre su margen derecha funciona el Puerto de Chaco, en el kilómetro 1.198 de la vía navegable.",
+     "sources": [
+      "agob-chaco-llegar"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "El clima es semitropical: semiestépico en el este y continental en el oeste. Los veranos son muy calurosos y los inviernos, templados.",
+    "sources": [
+     "agob-chaco"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Resistencia Aero",
+     "omm": "87155",
+     "period": "1991-2020",
+     "meanAnnual": 21.7,
+     "maxMeanAnnual": 27.7,
+     "minMeanAnnual": 15.8,
+     "summerMean": 26.7,
+     "winterMean": 16.5,
+     "januaryMax": 33.4,
+     "julyMin": 9.4,
+     "precipitationAnnual": 1393,
+     "precipitationWarm": 968,
+     "precipitationCold": 425,
+     "rainiestMonth": "enero",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87155"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "El oeste es más seco que el este: alrededor de 500 mm de lluvia anual contra 1.200 mm. La serie 1991-2020 de la estación Presidencia Roque Sáenz Peña está incompleta en el SMN, por lo que no se muestran sus valores.",
+     "sources": [
+      "conae-chaco",
+      "smn-normales"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Perfil productivo",
+    "text": "El Chaco aporta cerca del 1,6% del valor agregado nacional. Sus cadenas principales son el algodón y la industria textil (32% del total del país), la foresto-industria (más del 60% de la producción nacional de leña y rollizos; 68% del carbón y 79% del tanino) y la ganadería bovina (5% del stock nacional). Datos del cierre estadístico 2020.",
+    "sources": [
+     "mecon-chaco"
+    ]
+   },
+   {
+    "title": "Agricultura",
+    "text": "El maíz (2% de la producción nacional) y la soja (3%) ganaron peso con la expansión de la frontera agrícola. La provincia produce alrededor del 60% del algodón del país.",
+    "sources": [
+     "mecon-chaco",
+     "agob-chaco"
+    ]
+   },
+   {
+    "title": "Exportaciones",
+    "text": "En 2020 la provincia exportó US$ 376 millones (0,7% del total nacional), en su mayoría maíz y soja en grano, que explican más del 70% de sus ventas externas. Los principales destinos fueron China, Vietnam, Brasil, Egipto y Chile.",
+    "sources": [
+     "mecon-chaco"
+    ]
+   },
+   {
+    "title": "Sectores en desarrollo",
+    "text": "El gobierno provincial promueve las cadenas porcina, caprina, avícola y citrícola (pomelo), la producción de pacú en rotación con arroz y la industrialización local de la producción primaria.",
+    "sources": [
+     "mecon-chaco"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 11, 16, 89 y 95",
+    "detail": "Además de la red de rutas provinciales.",
+    "sources": [
+     "agob-chaco-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional José de San Martín (Resistencia)",
+     "detail": "A 5 km al sudoeste de Resistencia, sobre la Ruta Nacional 11.",
+     "sources": [
+      "agob-chaco-llegar"
+     ]
+    }
+   ],
+   "ports": [
+    {
+     "name": "Puerto de Chaco",
+     "detail": "Puerto comercial sobre la margen derecha del río Paraná (km 1.198), con accesos por las rutas nacionales 11 y 16.",
+     "sources": [
+      "agob-chaco-llegar"
+     ]
+    }
+   ],
+   "railways": [
+    {
+     "name": "Servicio regional Los Amores (Santa Fe) – Cacuí (Chaco)",
+     "detail": "Operado por Trenes Argentinos, con una frecuencia diaria de ida y vuelta.",
+     "sources": [
+      "agob-chaco-llegar"
+     ]
+    }
+   ],
+   "bridges": [
+    {
+     "name": "Puente General Manuel Belgrano",
+     "detail": "Une Resistencia con la ciudad de Corrientes sobre el río Paraná.",
+     "sources": [
+      "conae-corrientes"
+     ]
+    }
+   ],
+   "borderCrossings": []
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "ign-limites",
+    "title": "Límites provinciales (capa ign:provincia)",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&request=GetCapabilities",
+    "accessed": "2026-11-27",
+    "note": "Límites interprovinciales verificados sobre la geometría oficial."
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=chaco",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-chaco",
+    "title": "Provincia del Chaco",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/chaco",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-chaco-llegar",
+    "title": "Cómo llegar al Chaco",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/chaco/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "conae-chaco",
+    "title": "Provincia de Chaco, Argentina – Terra MODIS",
+    "publisher": "Comisión Nacional de Actividades Espaciales (CONAE)",
+    "url": "https://www.argentina.gob.ar/ciencia/conae/educacion-y-formacion-masiva/materiales-educativos/provincia-de-chaco-argentina-terra-modis-4-de-noviembre-de-2013",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "conae-corrientes",
+    "title": "Ciudad de Corrientes – CBERS-2B HRC",
+    "publisher": "Comisión Nacional de Actividades Espaciales (CONAE)",
+    "url": "https://www.argentina.gob.ar/ciencia/conae/educacion-y-formacion-masiva/materiales-educativos/ciudad-de-corrientes-cbers-2b-hrc-24-de-enero-de-2009",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "chaco-educacion-resistencia",
+    "title": "2 de febrero: fundación de la ciudad de Resistencia",
+    "publisher": "Ministerio de Educación del Chaco – Centro de Documentación",
+    "url": "https://dirdocumentacion.educacion.chaco.gob.ar/2026/02/02/2-de-febrero/",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-chaco",
+    "title": "Informe productivo provincial: Chaco (cierre estadístico 2020)",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/informe_productivo_chaco-dic2021.pdf",
+    "year": "2021",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-normales",
+    "title": "Estadísticas climáticas de largo plazo",
+    "publisher": "Servicio Meteorológico Nacional (SMN)",
+    "url": "https://www.smn.gob.ar/estadisticas",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87155",
+    "title": "Normales climatológicas 1991-2020: Resistencia Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87155",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/chaco/01.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Plaza 25 de Mayo y Casa de Gobierno, Resistencia",
+   "alt": "Plaza 25 de Mayo con árboles y la Casa de Gobierno del Chaco al fondo, en Resistencia",
+   "author": "Pertile",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:25_de_Mayo_Square_and_Chaco_Government_House_in_Resistencia.jpg"
+  },
+  {
+   "file": "/provincias/galeria/chaco/02.webp",
+   "width": 1600,
+   "height": 985,
+   "category": "ciudad",
+   "caption": "Vista de Resistencia",
+   "alt": "Vista urbana de la ciudad de Resistencia, capital del Chaco",
+   "author": "Patricurcio",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Resistencia_-_Chaco_-_Argentina.jpg"
+  },
+  {
+   "file": "/provincias/galeria/chaco/03.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "arquitectura",
+   "caption": "Casa Bagur, Resistencia",
+   "alt": "Fachada original de la casa Bagur, edificio antiguo de Resistencia",
+   "author": "Pertile",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bagur_house_(Resistencia,_Chaco).jpg"
+  },
+  {
+   "file": "/provincias/galeria/chaco/04.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "paisaje",
+   "caption": "Laguna Carpincho, Parque Nacional Chaco",
+   "alt": "Laguna Carpincho rodeada de monte en el Parque Nacional Chaco",
+   "author": "Pertile",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carpincho_lake_in_National_park_Chaco.JPG"
+  },
+  {
+   "file": "/provincias/galeria/chaco/05.webp",
+   "width": 787,
+   "height": 1200,
+   "category": "turismo",
+   "caption": "Puente colgante sobre el río Negro, Parque Nacional Chaco",
+   "alt": "Puente colgante peatonal sobre el río Negro en el Parque Nacional Chaco",
+   "author": "Pertile",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Suspension_bridge_over_Negro_river_in_National_park_Chaco.jpg"
+  },
+  {
+   "file": "/provincias/galeria/chaco/06.webp",
+   "width": 1600,
+   "height": 1043,
+   "category": "patrimonio",
+   "caption": "Campo del Cielo",
+   "alt": "Meteorito en el área de Campo del Cielo, sitio declarado monumento en el Chaco",
+   "author": "Carlos Zito",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:ID_H003_Campo_del_Cielo_7859.jpg"
+  },
+  {
+   "file": "/provincias/galeria/chaco/07.webp",
+   "width": 900,
+   "height": 1200,
+   "category": "produccion",
+   "caption": "Mercado de frutas y verduras, avenida Moreno, Resistencia",
+   "alt": "Puestos de frutas y verduras en el mercado de la avenida Moreno de Resistencia",
+   "author": "Pertile",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fruit_and_vegetables_market_in_Moreno_avenue,_Resistencia,_Chaco.jpg"
+  }
+ ]
+}

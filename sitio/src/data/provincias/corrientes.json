@@ -1,0 +1,509 @@
+{
+ "profile": {
+  "officialName": "Provincia de Corrientes",
+  "capital": {
+   "name": "Corrientes",
+   "sources": [
+    "agob-corrientes",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Goya",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Noreste argentino (NEA)",
+   "sources": [
+    "mecon-corrientes"
+   ]
+  },
+  "area": {
+   "km2": 89123.3,
+   "note": "Superficie oficial publicada por el IGN. Otras publicaciones nacionales informan 88.199 km².",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 1212696,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Corrientes",
+     "department": "Capital",
+     "lat": -27.4633,
+     "lng": -58.8395,
+     "georefId": "18021020"
+    },
+    {
+     "name": "Goya",
+     "department": "Goya",
+     "lat": -29.1401,
+     "lng": -59.2599,
+     "georefId": "18070020"
+    },
+    {
+     "name": "Paso de los Libres",
+     "department": "Paso de los Libres",
+     "lat": -29.7137,
+     "lng": -57.0854,
+     "georefId": "18119030"
+    },
+    {
+     "name": "Curuzú Cuatiá",
+     "department": "Curuzú Cuatiá",
+     "lat": -29.7915,
+     "lng": -58.0499,
+     "georefId": "18035020"
+    },
+    {
+     "name": "Mercedes",
+     "department": "Mercedes",
+     "lat": -29.1847,
+     "lng": -58.0735,
+     "georefId": "18105030"
+    },
+    {
+     "name": "Santo Tomé",
+     "department": "Santo Tomé",
+     "lat": -28.5498,
+     "lng": -56.0348,
+     "georefId": "18168040"
+    },
+    {
+     "name": "Ituzaingó",
+     "department": "Ituzaingó",
+     "lat": -27.5851,
+     "lng": -56.687,
+     "georefId": "18084020"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al noreste con Misiones, al sur con Entre Ríos y al oeste con Santa Fe y Chaco. El río Paraná, al oeste y al norte, y el río Uruguay, al este, forman sus fronteras naturales.",
+   "sources": [
+    "ign-limites",
+    "agob-corrientes"
+   ]
+  },
+  "provincialization": {
+   "text": "Fue una de las provincias fundacionales de la Confederación Argentina.",
+   "sources": [
+    "agob-corrientes"
+   ]
+  },
+  "institutional": [
+   {
+    "name": "Idioma oficial alternativo",
+    "detail": "Guaraní, declarado en 2004.",
+    "sources": [
+     "agob-corrientes"
+    ]
+   },
+   {
+    "name": "Fundación de la capital",
+    "detail": "3 de abril de 1588.",
+    "sources": [
+     "corrientes-municipio-fundacion",
+     "conae-corrientes"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "title": "Orígenes guaraníes",
+    "text": "El territorio correntino abarca aproximadamente la región que sus antiguos habitantes, los guaraníes, llamaban Taragüí. La herencia guaraní sigue presente: en 2004 el guaraní fue declarado idioma oficial alternativo de la provincia.",
+    "sources": [
+     "agob-corrientes"
+    ]
+   },
+   {
+    "title": "Fundación de Corrientes",
+    "text": "El adelantado Juan Torres de Vera y Aragón fundó la ciudad el 3 de abril de 1588, con Alonso de Vera y Aragón y Hernandarias, como estación de paso entre Asunción y Buenos Aires. Su nombre recuerda las siete puntas de piedra que formaban corrientes en el río Paraná; la denominación «San Juan de Vera de las Siete Corrientes» se consolidó tiempo después de la fundación.",
+    "sources": [
+     "corrientes-municipio-fundacion",
+     "conae-corrientes"
+    ]
+   },
+   {
+    "title": "Provincia fundacional",
+    "text": "Corrientes fue una de las provincias fundacionales de la Confederación Argentina. Su capital conserva un casco fundacional de trazado español con calles angostas, y su crecimiento urbano se orienta hacia el este, porque el río Paraná la rodea.",
+    "sources": [
+     "agob-corrientes",
+     "conae-corrientes"
+    ]
+   },
+   {
+    "title": "Identidad cultural",
+    "text": "El chamamé, género musical folclórico de la región, tiene su escenario principal en el Anfiteatro Cocomarola. El carnaval se celebra en más de veinte localidades, y los ríos Paraná y Uruguay convocan torneos de pesca deportiva de pacú, dorado y surubí.",
+    "sources": [
+     "agob-corrientes"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Entre dos ríos",
+     "text": "Corrientes se encuentra entre el río Uruguay, al este, y el río Paraná, al oeste y al norte. Su geografía es pródiga en bosques y esteros.",
+     "sources": [
+      "agob-corrientes"
+     ]
+    },
+    {
+     "title": "Esteros del Iberá",
+     "text": "Los Esteros del Iberá son el gran humedal de la provincia y sostienen el turismo de naturaleza y el ecoturismo. Incluyen el Parque Nacional Iberá; la provincia tiene además el Parque Nacional Mburucuyá.",
+     "sources": [
+      "mecon-corrientes",
+      "agob-corrientes"
+     ]
+    },
+    {
+     "title": "Energía hidroeléctrica",
+     "text": "Sobre el río Paraná, la provincia alberga parte del Complejo Hidroeléctrico Yacyretá-Apipé.",
+     "sources": [
+      "agob-corrientes"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "Predomina el clima subtropical sin estación seca, con lluvias abundantes y temperaturas elevadas, de poca variación diaria y estacional, sobre todo en el noroeste. El sur presenta un clima más cercano al templado pampeano.",
+    "sources": [
+     "agob-corrientes"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Corrientes Aero",
+     "omm": "87166",
+     "period": "1991-2020",
+     "meanAnnual": 21.8,
+     "maxMeanAnnual": 27.3,
+     "minMeanAnnual": 16.3,
+     "summerMean": 26.7,
+     "winterMean": 16.7,
+     "januaryMax": 33,
+     "julyMin": 10.4,
+     "precipitationAnnual": 1455,
+     "precipitationWarm": 998,
+     "precipitationCold": 457,
+     "rainiestMonth": "noviembre",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87166"
+     ]
+    },
+    {
+     "name": "Paso de los Libres Aero",
+     "omm": "87289",
+     "period": "1991-2020",
+     "meanAnnual": 20.4,
+     "maxMeanAnnual": 25.8,
+     "minMeanAnnual": 15,
+     "summerMean": 25.7,
+     "winterMean": 15,
+     "januaryMax": 32.2,
+     "julyMin": 9,
+     "precipitationAnnual": 1518,
+     "precipitationWarm": 906,
+     "precipitationCold": 612,
+     "rainiestMonth": "abril",
+     "driestMonth": "agosto",
+     "sources": [
+      "smn-87289"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "Paso de los Libres, en el este, es algo más fresco que la capital y reparte mejor sus lluvias a lo largo del año: llueve más en el semestre frío que en Corrientes capital.",
+     "sources": [
+      "smn-87166",
+      "smn-87289"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Perfil productivo",
+    "text": "La estructura productiva tiene eje en la actividad agropecuaria y forestal y, en menor medida, en la agroindustria. La provincia aporta alrededor del 1% del valor agregado bruto del país: 16% primario, 15% secundario y 69% terciario.",
+    "sources": [
+     "mecon-corrientes"
+    ]
+   },
+   {
+    "title": "Agricultura y ganadería",
+    "text": "Se destacan la ganadería bovina de cría extensiva y el arroz: Corrientes es la primera provincia productora y la segunda en molienda. Es la segunda productora de yerba mate después de Misiones y la segunda en cítricos, principalmente naranja y mandarina. También produce tabaco y té.",
+    "sources": [
+     "mecon-corrientes",
+     "agob-corrientes"
+    ]
+   },
+   {
+    "title": "Foresto-industria",
+    "text": "La extracción de rollizos de bosque implantado la ubica como la segunda provincia productora de madera del país.",
+    "sources": [
+     "mecon-corrientes"
+    ]
+   },
+   {
+    "title": "Exportaciones",
+    "text": "En 2023 exportó USD 234 millones (0,4% del total nacional), 14% menos que en 2022 por la sequía. El arroz y la madera explican el 39% de las ventas cada uno, seguidos por cítricos (6%) y yerba mate (5%). Los principales destinos fueron Estados Unidos, Chile, España, Brasil, India y China.",
+    "sources": [
+     "mecon-corrientes"
+    ]
+   },
+   {
+    "title": "Turismo y energía",
+    "text": "El turismo de naturaleza y el ecoturismo en torno a los Esteros del Iberá son actividades de servicios importantes. En energía, la provincia comparte el Complejo Hidroeléctrico Yacyretá-Apipé.",
+    "sources": [
+     "mecon-corrientes",
+     "agob-corrientes"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 12, 14, 16, 117, 118, 119, 120, 123 y 127",
+    "detail": "Además de la red de rutas provinciales.",
+    "sources": [
+     "agob-corrientes-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional Piragine Niveyro (Cambá Punta)",
+     "detail": "A 10 km al este de la capital, sobre la Ruta Nacional 12; concentra el tráfico aéreo provincial.",
+     "sources": [
+      "agob-corrientes-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto de Paso de los Libres",
+     "sources": [
+      "agob-corrientes-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto de Monte Caseros",
+     "sources": [
+      "agob-corrientes-llegar"
+     ]
+    },
+    {
+     "name": "Red aérea",
+     "detail": "La provincia cuenta con tres aeropuertos internacionales y nueve aeródromos.",
+     "sources": [
+      "agob-corrientes-llegar"
+     ]
+    }
+   ],
+   "ports": [
+    {
+     "name": "Puerto de Corrientes",
+     "detail": "Puerto comercial de uso público, administrado por la provincia y operado por una empresa privada; exporta productos del NEA y del NOA.",
+     "sources": [
+      "agob-corrientes-llegar"
+     ]
+    },
+    {
+     "name": "Puerto de Itá Ibaté (en construcción)",
+     "detail": "Sobre el río Paraná. Los de El Sombrero y Lavalle están en estudio.",
+     "sources": [
+      "agob-corrientes-llegar"
+     ]
+    }
+   ],
+   "railways": [],
+   "bridges": [
+    {
+     "name": "Puente General Manuel Belgrano",
+     "detail": "Une la ciudad de Corrientes con Resistencia (Chaco) sobre el río Paraná.",
+     "sources": [
+      "conae-corrientes"
+     ]
+    }
+   ],
+   "borderCrossings": []
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "ign-limites",
+    "title": "Límites provinciales (capa ign:provincia)",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&request=GetCapabilities",
+    "accessed": "2026-11-27",
+    "note": "Límites interprovinciales verificados sobre la geometría oficial."
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=corrientes",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-corrientes",
+    "title": "Provincia de Corrientes",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/corrientes",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-corrientes-llegar",
+    "title": "Cómo llegar a Corrientes",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/corrientes/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "conae-corrientes",
+    "title": "Ciudad de Corrientes – CBERS-2B HRC",
+    "publisher": "Comisión Nacional de Actividades Espaciales (CONAE)",
+    "url": "https://www.argentina.gob.ar/ciencia/conae/educacion-y-formacion-masiva/materiales-educativos/ciudad-de-corrientes-cbers-2b-hrc-24-de-enero-de-2009",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "corrientes-municipio-fundacion",
+    "title": "Fundación de la ciudad de Corrientes",
+    "publisher": "Municipalidad de la Ciudad de Corrientes",
+    "url": "https://ciudaddecorrientes.gov.ar/la-ciudad/fundaci-n-de-la-ciudad-de-corrientes",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-corrientes",
+    "title": "Informe productivo provincial: Corrientes (año 9, n.º 46)",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/corrientes_20241908.pdf",
+    "year": "2024",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87166",
+    "title": "Normales climatológicas 1991-2020: Corrientes Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87166",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87289",
+    "title": "Normales climatológicas 1991-2020: Paso de los Libres Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87289",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/corrientes/01.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Costanera General San Martín, Corrientes",
+   "alt": "Avenida costanera de la ciudad de Corrientes junto al río Paraná",
+   "author": "Pertile",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costanera_Corrientes.jpg"
+  },
+  {
+   "file": "/provincias/galeria/corrientes/02.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "turismo",
+   "caption": "Puente General Belgrano y playa de Corrientes",
+   "alt": "Puente General Manuel Belgrano sobre el río Paraná visto desde una playa de Corrientes",
+   "author": "User Pertile in es.wikipedia",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_Belgrano_Bridge_and_Corrientes_beach.jpg"
+  },
+  {
+   "file": "/provincias/galeria/corrientes/03.webp",
+   "width": 1600,
+   "height": 898,
+   "category": "paisaje",
+   "caption": "Esteros del Iberá",
+   "alt": "Paisaje de humedal con lagunas y vegetación en los Esteros del Iberá",
+   "author": "Delfor Hernán Castro",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Paisaje_de_Esteros_del_Iber%C3%A1.jpg"
+  },
+  {
+   "file": "/provincias/galeria/corrientes/04.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "turismo",
+   "caption": "Yacaré en los Esteros del Iberá",
+   "alt": "Yacaré en el agua de los Esteros del Iberá",
+   "author": "TitiNicola",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Yacar%C3%A9_-_Esteros_del_Iber%C3%A1_-_Argentina_10.jpg"
+  },
+  {
+   "file": "/provincias/galeria/corrientes/05.webp",
+   "width": 823,
+   "height": 1200,
+   "category": "patrimonio",
+   "caption": "Basílica de Nuestra Señora de Itatí",
+   "alt": "Fachada de la Basílica de Itatí, en la localidad de Itatí, Corrientes",
+   "author": "User Pertile in es.wikipedia",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bas%C3%ADlica_Itat%C3%AD.jpg"
+  },
+  {
+   "file": "/provincias/galeria/corrientes/06.webp",
+   "width": 730,
+   "height": 1200,
+   "category": "arquitectura",
+   "caption": "Casco histórico de Itatí",
+   "alt": "Edificios del casco histórico de la localidad de Itatí",
+   "author": "Chizzzito",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casco_hist%C3%B3rico_de_la_localidad_de_Itat%C3%AD.jpg"
+  }
+ ]
+}

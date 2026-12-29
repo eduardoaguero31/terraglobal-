@@ -1,0 +1,462 @@
+{
+ "profile": {
+  "officialName": "Provincia de Entre Ríos",
+  "capital": {
+   "name": "Paraná",
+   "sources": [
+    "agob-entre-rios",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Concordia",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Región Centro; geográficamente, Mesopotamia",
+   "sources": [
+    "agob-entre-rios"
+   ]
+  },
+  "area": {
+   "km2": 78383.7,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 1425578,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Paraná",
+     "department": "Paraná",
+     "lat": -31.7402,
+     "lng": -60.5274,
+     "georefId": "30084160"
+    },
+    {
+     "name": "Concordia",
+     "department": "Concordia",
+     "lat": -31.3975,
+     "lng": -58.0172,
+     "georefId": "3001506005"
+    },
+    {
+     "name": "Gualeguaychú",
+     "department": "Gualeguaychú",
+     "lat": -33.0078,
+     "lng": -58.5108,
+     "georefId": "30056070"
+    },
+    {
+     "name": "Concepción del Uruguay",
+     "department": "Uruguay",
+     "lat": -32.4847,
+     "lng": -58.2321,
+     "georefId": "30098040"
+    },
+    {
+     "name": "Gualeguay",
+     "department": "Gualeguay",
+     "lat": -33.1504,
+     "lng": -59.3106,
+     "georefId": "30049040"
+    },
+    {
+     "name": "Victoria",
+     "department": "Victoria",
+     "lat": -32.6216,
+     "lng": -60.158,
+     "georefId": "30105060"
+    },
+    {
+     "name": "Colón",
+     "department": "Colón",
+     "lat": -32.2251,
+     "lng": -58.1423,
+     "georefId": "30008020"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con Corrientes, al oeste con Santa Fe, al sur con Buenos Aires y al este con la República Oriental del Uruguay.",
+   "sources": [
+    "agob-entre-rios-llegar"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios",
+    "text": "A la llegada de los españoles, la costa del Paraná estaba poblada por los chaná-timbúes, considerados los primeros habitantes que trabajaron la madera, el cuero, el hueso y la piedra. Pueblos de cultura charrúa, minuán, chaná, guaraní y querandí, cazadores, agricultores y pescadores, dejaron huellas en el territorio.",
+    "sources": [
+     "agob-entre-rios"
+    ]
+   },
+   {
+    "title": "Educación",
+    "text": "En Paraná funcionó la primera Escuela Normal del país, que creó el primer jardín de infantes.",
+    "sources": [
+     "agob-entre-rios"
+    ]
+   },
+   {
+    "title": "Identidad cultural",
+    "text": "Los carnavales, con comparsas y batucadas, y los complejos termales —más de trece— forman parte de la identidad y del turismo entrerriano.",
+    "sources": [
+     "agob-entre-rios"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Mesopotamia",
+     "text": "Ubicada en el centro-este del país, forma parte geográficamente de la Mesopotamia; al este limita con Uruguay.",
+     "sources": [
+      "agob-entre-rios",
+      "agob-entre-rios-llegar"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Tiene los parques nacionales El Palmar y Pre-Delta.",
+     "sources": [
+      "agob-entre-rios"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "Presenta dos variedades: subtropical sin estación seca en el norte, con inviernos suaves y veranos con promedios superiores a 26 °C, y templado húmedo de llanura en el sur, con inviernos de 7 a 10 °C de media y veranos de entre 19 y 23 °C.",
+    "sources": [
+     "agob-entre-rios"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Paraná Aero",
+     "omm": "87374",
+     "period": "1991-2020",
+     "meanAnnual": 18.8,
+     "maxMeanAnnual": 24.2,
+     "minMeanAnnual": 13.4,
+     "summerMean": 24.4,
+     "winterMean": 13,
+     "januaryMax": 31.2,
+     "julyMin": 7.2,
+     "precipitationAnnual": 1155,
+     "precipitationWarm": 795,
+     "precipitationCold": 360,
+     "rainiestMonth": "diciembre",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87374"
+     ]
+    },
+    {
+     "name": "Concordia Aero",
+     "omm": "87395",
+     "period": "1991-2020",
+     "meanAnnual": 19.2,
+     "maxMeanAnnual": 24.9,
+     "minMeanAnnual": 13.5,
+     "summerMean": 24.8,
+     "winterMean": 13.5,
+     "januaryMax": 31.9,
+     "julyMin": 7.4,
+     "precipitationAnnual": 1468,
+     "precipitationWarm": 877,
+     "precipitationCold": 591,
+     "rainiestMonth": "abril",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87395"
+     ]
+    },
+    {
+     "name": "Gualeguaychú Aero",
+     "omm": "87497",
+     "period": "1991-2020",
+     "meanAnnual": 18.2,
+     "maxMeanAnnual": 24,
+     "minMeanAnnual": 12.5,
+     "summerMean": 24.1,
+     "winterMean": 12.2,
+     "januaryMax": 31.2,
+     "julyMin": 6,
+     "precipitationAnnual": 1218,
+     "precipitationWarm": 758,
+     "precipitationCold": 460,
+     "rainiestMonth": "diciembre",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87497"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "Concordia, sobre el río Uruguay, recibe más lluvia que Paraná: unos 1.470 mm anuales contra unos 1.150 mm.",
+     "sources": [
+      "smn-87395",
+      "smn-87374"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Perfil productivo",
+    "text": "El producto provincial representa alrededor del 2,9% del PIB nacional. La estructura tiene eje en la producción e industrialización de productos primarios, sobre todo de la cadena avícola y de cereales y oleaginosas; también se destacan el arroz, los cítricos y la actividad forestal.",
+    "sources": [
+     "mecon-entre-rios"
+    ]
+   },
+   {
+    "title": "Avicultura y cultivos",
+    "text": "Lidera la producción de carne aviar (60% de los establecimientos de engorde y 48% de la faena nacional) y aportó el 40% de la producción de arroz y el 26% de la superficie citrícola del país, sobre todo naranja y mandarina.",
+    "sources": [
+     "mecon-entre-rios"
+    ]
+   },
+   {
+    "title": "Exportaciones",
+    "text": "En 2022 exportó el 2,2% del total nacional (6.º puesto). Las ventas estuvieron lideradas por cereales (38,1%), carnes aviar (13,0%) y vacuna (12,5%), oleaginosas (10,5%), productos forestales (6,1%) y arroz (3,7%).",
+    "sources": [
+     "mecon-entre-rios"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "airports": [
+    {
+     "name": "Aeropuerto General Justo José de Urquiza (Paraná)",
+     "detail": "A 10 km al sudeste de Paraná; concentra el tránsito aerocomercial.",
+     "sources": [
+      "agob-entre-rios-llegar"
+     ]
+    },
+    {
+     "name": "Aeródromo Comodoro Pierrestegui (Concordia)",
+     "sources": [
+      "agob-entre-rios-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto de Gualeguaychú",
+     "sources": [
+      "agob-entre-rios-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [
+    {
+     "name": "Servicio regional Paraná – Colonia Avellaneda",
+     "detail": "Operado por Trenes Argentinos, de lunes a sábado.",
+     "sources": [
+      "agob-entre-rios-llegar"
+     ]
+    }
+   ],
+   "bridges": [
+    {
+     "name": "Puente Internacional General José Gervasio Artigas",
+     "detail": "Colón – Paysandú.",
+     "sources": [
+      "agob-entre-rios-llegar"
+     ]
+    },
+    {
+     "name": "Puente Internacional General San Martín",
+     "detail": "Gualeguaychú – Fray Bentos.",
+     "sources": [
+      "agob-entre-rios-llegar"
+     ]
+    },
+    {
+     "name": "Represa de Salto Grande",
+     "detail": "Concordia – Salto.",
+     "sources": [
+      "agob-entre-rios-llegar"
+     ]
+    }
+   ],
+   "borderCrossings": [
+    {
+     "name": "Once pasos internacionales hacia Uruguay",
+     "detail": "Tres terrestres (puentes Artigas y San Martín y represa de Salto Grande) y ocho fluviales.",
+     "sources": [
+      "agob-entre-rios-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=entre%20rios",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-entre-rios",
+    "title": "Provincia de Entre Ríos",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/entre-rios",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-entre-rios-llegar",
+    "title": "Cómo llegar: Entre Ríos",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/entre-rios/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-entre-rios",
+    "title": "Informe productivo provincial: Entre Ríos",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/entre_rios_2023.pdf",
+    "year": "2023",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87374",
+    "title": "Normales climatológicas 1991-2020: Paraná Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87374",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87395",
+    "title": "Normales climatológicas 1991-2020: Concordia Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87395",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87497",
+    "title": "Normales climatológicas 1991-2020: Gualeguaychú Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87497",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/entre-rios/01.webp",
+   "width": 1600,
+   "height": 900,
+   "category": "ciudad",
+   "caption": "Parque Urquiza y costanera de Paraná",
+   "alt": "Parque Urquiza sobre la costanera de Paraná",
+   "author": "AnitaAD",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costanera_Paran%C3%A1.jpg"
+  },
+  {
+   "file": "/provincias/galeria/entre-rios/02.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "paisaje",
+   "caption": "Parque Nacional El Palmar",
+   "alt": "Palmares de yatay en el Parque Nacional El Palmar",
+   "author": "Joshua Stone",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Palmar_Plains.JPG"
+  },
+  {
+   "file": "/provincias/galeria/entre-rios/03.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "patrimonio",
+   "caption": "Palacio San José",
+   "alt": "Patio de honor y torre del Palacio San José, residencia de Urquiza",
+   "author": "Kved",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Patio_de_honor_y_torre_del_Palacio_San_Jose_3.jpg"
+  },
+  {
+   "file": "/provincias/galeria/entre-rios/04.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "turismo",
+   "caption": "Carnaval de Gualeguaychú",
+   "alt": "Carroza del carnaval de Gualeguaychú",
+   "author": "Belgrano",
+   "license": "Public domain",
+   "licenseUrl": null,
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Carroza_en_Gualeguaych%C3%BA_2010.JPG"
+  },
+  {
+   "file": "/provincias/galeria/entre-rios/05.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "paisaje",
+   "caption": "Parque Nacional Pre-Delta",
+   "alt": "Paisaje de islas y riachos en el Parque Nacional Pre-Delta",
+   "author": "Consejo General de Educación",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aprender_(Entre_R%C3%ADos)_-Parque_Nacional_Pre_Delta_(36).jpg"
+  },
+  {
+   "file": "/provincias/galeria/entre-rios/06.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "arquitectura",
+   "caption": "Basílica de la Inmaculada Concepción, Concepción del Uruguay",
+   "alt": "Basílica de la Inmaculada Concepción en Concepción del Uruguay",
+   "author": "Consejo General de Educación de Entre Ríos",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aprender_(Entre_R%C3%ADos)_-_Concepci%C3%B3n_del_Uruguay_-_Basilica_Inmaculada_Concepcion.jpg"
+  }
+ ]
+}

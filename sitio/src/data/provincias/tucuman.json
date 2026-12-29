@@ -1,0 +1,350 @@
+{
+ "profile": {
+  "officialName": "Provincia de Tucumán",
+  "capital": {
+   "name": "San Miguel de Tucumán",
+   "sources": [
+    "agob-tucuman",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Monteros",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Noroeste argentino (NOA)",
+   "sources": [
+    "mecon-tucuman"
+   ]
+  },
+  "area": {
+   "km2": 22592.1,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 1731820,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "San Miguel de Tucumán",
+     "department": "Capital",
+     "lat": -26.8304,
+     "lng": -65.2038,
+     "georefId": "90084010"
+    },
+    {
+     "name": "Yerba Buena - Marcos Paz",
+     "department": "Yerba Buena",
+     "lat": -26.8108,
+     "lng": -65.2834,
+     "georefId": "9011903002"
+    },
+    {
+     "name": "Tafí Viejo",
+     "department": "Tafí Viejo",
+     "lat": -26.73,
+     "lng": -65.2628,
+     "georefId": "90105080"
+    },
+    {
+     "name": "Concepción",
+     "department": "Chicligasta",
+     "lat": -27.3459,
+     "lng": -65.5927,
+     "georefId": "90021050"
+    },
+    {
+     "name": "Banda del Río Salí",
+     "department": "Cruz Alta",
+     "lat": -26.8354,
+     "lng": -65.164,
+     "georefId": "9001402001"
+    },
+    {
+     "name": "Aguilares",
+     "department": "Río Chico",
+     "lat": -27.4351,
+     "lng": -65.615,
+     "georefId": "9007701001"
+    },
+    {
+     "name": "Monteros",
+     "department": "Monteros",
+     "lat": -27.1653,
+     "lng": -65.4972,
+     "georefId": "90070030"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con Salta, al oeste y al sur con Catamarca y al este con Santiago del Estero.",
+   "sources": [
+    "agob-tucuman-llegar"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios",
+    "text": "El territorio fue asiento de antiguas civilizaciones, entre ellas calchaquíes, quilmes, tolombones y amaichas, establecidas en la región montañosa del oeste.",
+    "sources": [
+     "agob-tucuman"
+    ]
+   },
+   {
+    "title": "Jesuitas y caña de azúcar",
+    "text": "En las ruinas de San José de Lules, testimonio de la conquista, los jesuitas iniciaron el cultivo de la caña de azúcar.",
+    "sources": [
+     "agob-tucuman"
+    ]
+   },
+   {
+    "title": "La Independencia",
+    "text": "Tucumán fue sede del Congreso que declaró la Independencia de las Provincias Unidas del Sud. La Casa Histórica, de fines del siglo XVIII, conserva en estado original el Salón de la Jura.",
+    "sources": [
+     "agob-tucuman"
+    ]
+   },
+   {
+    "title": "Cultura",
+    "text": "El Teatro San Martín, inaugurado en 1912, es sede de la orquesta, el coro y el ballet estables de la provincia.",
+    "sources": [
+     "agob-tucuman"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Sierras y llanura",
+     "text": "La provincia combina una región montañosa en el oeste con zonas de llanura; esa diferencia marca sus climas.",
+     "sources": [
+      "agob-tucuman"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Tiene el Parque Nacional Aconquija, de casi 70.000 hectáreas.",
+     "sources": [
+      "agob-tucuman"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "En las sierras predomina el clima subtropical serrano, con veranos cálidos e inviernos templados. En la llanura es subtropical, con una marcada estación seca y temperaturas muy elevadas en verano.",
+    "sources": [
+     "agob-tucuman"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Tucumán Aero",
+     "omm": "87121",
+     "period": "1991-2020",
+     "meanAnnual": 20.3,
+     "maxMeanAnnual": 26.1,
+     "minMeanAnnual": 14.5,
+     "summerMean": 25.3,
+     "winterMean": 14.3,
+     "januaryMax": 31.3,
+     "julyMin": 6.9,
+     "precipitationAnnual": 1010,
+     "precipitationWarm": 881,
+     "precipitationCold": 129,
+     "rainiestMonth": "enero",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87121"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Estacionalidad",
+     "text": "En la capital llueven unos 1.010 mm al año, casi todos entre octubre y marzo.",
+     "sources": [
+      "smn-87121"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Azúcar",
+    "text": "Tucumán produce el 64% del azúcar del país; también tabaco, hortalizas y granos.",
+    "sources": [
+     "agob-tucuman"
+    ]
+   },
+   {
+    "title": "Citricultura",
+    "text": "Produce, procesa y exporta limones, jugos y aceites esenciales.",
+    "sources": [
+     "agob-tucuman"
+    ]
+   },
+   {
+    "title": "Turismo",
+    "text": "Combina diversidad de paisajes con historia y cultura; el empleo formal en hotelería y gastronomía representa el 3,3% del empleo privado provincial.",
+    "sources": [
+     "agob-tucuman",
+     "mecon-tucuman"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 9, 34, 38, 40, 64, 65 y 157",
+    "sources": [
+     "agob-tucuman-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional Teniente Benjamín Matienzo",
+     "detail": "A 9 km al este del centro de San Miguel de Tucumán.",
+     "sources": [
+      "agob-tucuman-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [
+    {
+     "name": "Buenos Aires (Retiro) – Tucumán",
+     "detail": "Servicio de larga distancia de Trenes Argentinos.",
+     "sources": [
+      "agob-tucuman-llegar"
+     ]
+    }
+   ],
+   "bridges": [],
+   "borderCrossings": []
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=tucuman",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-tucuman",
+    "title": "Provincia de Tucumán",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/tucuman",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-tucuman-llegar",
+    "title": "Cómo llegar: Tucumán",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/tucuman/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-tucuman",
+    "title": "Informe productivo provincial: Tucumán",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/25_2018_tucuman.pdf",
+    "year": "2018",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87121",
+    "title": "Normales climatológicas 1991-2020: Tucumán Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87121",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/tucuman/01.webp",
+   "width": 1600,
+   "height": 903,
+   "category": "patrimonio",
+   "caption": "Casa Histórica de la Independencia",
+   "alt": "Fachada de la Casa Histórica de la Independencia iluminada de noche",
+   "author": "Tubby3",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_Hist%C3%B3rica_de_la_Independencia_%E2%80%A2_Casa_de_Tucum%C3%A1n_(45211).jpg"
+  },
+  {
+   "file": "/provincias/galeria/tucuman/02.webp",
+   "width": 1599,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Casa de Gobierno de Tucumán",
+   "alt": "Casa de Gobierno en San Miguel de Tucumán",
+   "author": "Marcelo Ois Lagarde",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_de_Gobierno_de_San_Miguel_de_Tucum%C3%A1n_01.JPG"
+  },
+  {
+   "file": "/provincias/galeria/tucuman/03.webp",
+   "width": 1600,
+   "height": 413,
+   "category": "paisaje",
+   "caption": "Tafí del Valle",
+   "alt": "Vista del valle de Tafí del Valle",
+   "author": "Ezarate",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:VistadeTafidelValle.jpg"
+  },
+  {
+   "file": "/provincias/galeria/tucuman/04.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "patrimonio",
+   "caption": "Ruinas de Quilmes",
+   "alt": "Ruinas de la ciudad prehispánica de Quilmes",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruins_of_Quilmes_03.jpg"
+  }
+ ]
+}

@@ -1,0 +1,438 @@
+{
+ "profile": {
+  "officialName": "Provincia de Misiones",
+  "capital": {
+   "name": "Posadas",
+   "sources": [
+    "agob-misiones",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Oberá",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Noreste argentino (NEA)",
+   "sources": [
+    "mecon-misiones"
+   ]
+  },
+  "area": {
+   "km2": 29911.4,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 1278873,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Posadas",
+     "department": "Capital",
+     "lat": -27.3664,
+     "lng": -55.894,
+     "georefId": "54028030"
+    },
+    {
+     "name": "Oberá",
+     "department": "Oberá",
+     "lat": -27.4868,
+     "lng": -55.1201,
+     "georefId": "54091080"
+    },
+    {
+     "name": "Eldorado",
+     "department": "Eldorado",
+     "lat": -26.4089,
+     "lng": -54.6071,
+     "georefId": "54042020"
+    },
+    {
+     "name": "Puerto Iguazú",
+     "department": "Iguazú",
+     "lat": -25.5972,
+     "lng": -54.5772,
+     "georefId": "54063030"
+    },
+    {
+     "name": "Apóstoles",
+     "department": "Apóstoles",
+     "lat": -27.9141,
+     "lng": -55.7549,
+     "georefId": "54007010"
+    },
+    {
+     "name": "San Vicente",
+     "department": "Guaraní",
+     "lat": -26.9933,
+     "lng": -54.4866,
+     "georefId": "54056030"
+    },
+    {
+     "name": "Leandro N. Alem",
+     "department": "Leandro N. Alem",
+     "lat": -27.6037,
+     "lng": -55.3236,
+     "georefId": "54070070"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte, al este y al sur con la República Federativa del Brasil; al oeste con la República del Paraguay, y al sur también con Corrientes.",
+   "sources": [
+    "agob-misiones-llegar"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Una sociedad diversa",
+    "text": "La sociedad misionera es fruto del entrecruzamiento de guaraníes, jesuitas, inmigrantes y criollos, que dio forma a un pueblo respetuoso de la diversidad.",
+    "sources": [
+     "agob-misiones"
+    ]
+   },
+   {
+    "title": "Misiones jesuíticas",
+    "text": "San Ignacio es la misión jesuítica mejor conservada de las de los siglos XVI y XVII en territorio argentino.",
+    "sources": [
+     "agob-misiones"
+    ]
+   },
+   {
+    "title": "Patrimonio productivo",
+    "text": "La Ruta de la Yerba Mate reúne el patrimonio cultural, histórico, paisajístico, productivo e industrial de la provincia.",
+    "sources": [
+     "agob-misiones"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Selva y biodiversidad",
+     "text": "El yaguareté, el felino más grande de América, es especie protegida en la provincia.",
+     "sources": [
+      "agob-misiones"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Tiene el Parque Nacional Iguazú y la Reserva Natural Estricta San Antonio. Puerto Iguazú se ubica en la Triple Frontera con Brasil y Paraguay.",
+     "sources": [
+      "agob-misiones",
+      "agob-misiones-llegar"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "El clima es subtropical sin estación seca, lo que convierte al territorio en uno de los más húmedos del país.",
+    "sources": [
+     "agob-misiones"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Posadas Aero",
+     "omm": "87178",
+     "period": "1991-2020",
+     "meanAnnual": 22.5,
+     "maxMeanAnnual": 27.8,
+     "minMeanAnnual": 17.3,
+     "summerMean": 27.1,
+     "winterMean": 17.8,
+     "januaryMax": 33,
+     "julyMin": 11.8,
+     "precipitationAnnual": 1873,
+     "precipitationWarm": 1113,
+     "precipitationCold": 760,
+     "rainiestMonth": "octubre",
+     "driestMonth": "agosto",
+     "sources": [
+      "smn-87178"
+     ]
+    },
+    {
+     "name": "Iguazú Aero",
+     "omm": "87097",
+     "period": "1991-2020",
+     "meanAnnual": 22,
+     "maxMeanAnnual": 27.7,
+     "minMeanAnnual": 16.3,
+     "summerMean": 26,
+     "winterMean": 17.6,
+     "januaryMax": 32,
+     "julyMin": 11,
+     "precipitationAnnual": 1960,
+     "precipitationWarm": 1122,
+     "precipitationCold": 838,
+     "rainiestMonth": "octubre",
+     "driestMonth": "agosto",
+     "sources": [
+      "smn-87097"
+     ]
+    },
+    {
+     "name": "Bernardo de Irigoyen Aero",
+     "omm": "87163",
+     "period": "1991-2020",
+     "meanAnnual": 19.8,
+     "maxMeanAnnual": 24.2,
+     "minMeanAnnual": 15.4,
+     "summerMean": 23.2,
+     "winterMean": 16.2,
+     "januaryMax": 28.1,
+     "julyMin": 11.2,
+     "precipitationAnnual": 2250,
+     "precipitationWarm": 1254,
+     "precipitationCold": 995,
+     "rainiestMonth": "octubre",
+     "driestMonth": "agosto",
+     "sources": [
+      "smn-87163"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "Las lluvias aumentan hacia el nordeste: Bernardo de Irigoyen recibe unos 2.250 mm anuales, frente a unos 1.870 mm en Posadas, y es algo más fresca.",
+     "sources": [
+      "smn-87163",
+      "smn-87178"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Perfil productivo",
+    "text": "El producto provincial representa alrededor del 1,4% del PIB. La estructura se basa en la industrialización de productos primarios: aserraderos, industria celulósico-papelera, preparación de yerba mate y, en menor medida, tabaco, té y cítricos.",
+    "sources": [
+     "mecon-misiones"
+    ]
+   },
+   {
+    "title": "Liderazgos nacionales",
+    "text": "Es la primera productora de rollizos de bosque implantado (42% del país), lidera la producción de pasta de papel, produce el 90% de la hoja verde de yerba mate y el 83% del tabaco Burley.",
+    "sources": [
+     "mecon-misiones"
+    ]
+   },
+   {
+    "title": "Exportaciones",
+    "text": "En 2022 aportó el 0,5% de las exportaciones nacionales. Se concentraron en productos forestales (55%), té (17%) y yerba mate (17%).",
+    "sources": [
+     "mecon-misiones"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional Libertador General José de San Martín (Posadas)",
+     "detail": "A 15 km del centro de Posadas.",
+     "sources": [
+      "agob-misiones-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Internacional de Puerto Iguazú",
+     "detail": "A 25 km del centro de Iguazú.",
+     "sources": [
+      "agob-misiones-llegar"
+     ]
+    }
+   ],
+   "ports": [
+    {
+     "name": "Nuevo Puerto de Posadas",
+     "detail": "Une Posadas con Encarnación (Paraguay).",
+     "sources": [
+      "agob-misiones-llegar"
+     ]
+    },
+    {
+     "name": "Puerto Santa Ana",
+     "detail": "Une Santa Ana con Colonia Puerto Paraíso (Paraguay).",
+     "sources": [
+      "agob-misiones-llegar"
+     ]
+    }
+   ],
+   "railways": [
+    {
+     "name": "Servicio internacional Posadas – Encarnación",
+     "detail": "Trenes Argentinos; frecuencias cada media hora, en ocho minutos.",
+     "sources": [
+      "agob-misiones-llegar"
+     ]
+    }
+   ],
+   "bridges": [],
+   "borderCrossings": [
+    {
+     "name": "Ocho pasos internacionales terrestres",
+     "detail": "Siete hacia Brasil (entre ellos Iguazú – Foz de Iguazú y Bernardo de Irigoyen – Dionisio Cerqueira) y Posadas – Encarnación, hacia Paraguay.",
+     "sources": [
+      "agob-misiones-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=misiones",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-misiones",
+    "title": "Provincia de Misiones",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/pais/provincia-de-misiones",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-misiones-llegar",
+    "title": "Cómo llegar: Misiones",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/misiones/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-misiones",
+    "title": "Informe productivo provincial: Misiones",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/misiones_06_2023.pdf",
+    "year": "2023",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87178",
+    "title": "Normales climatológicas 1991-2020: Posadas Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87178",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87097",
+    "title": "Normales climatológicas 1991-2020: Iguazú Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87097",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87163",
+    "title": "Normales climatológicas 1991-2020: Bernardo de Irigoyen Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87163",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/misiones/01.webp",
+   "width": 1348,
+   "height": 1200,
+   "category": "paisaje",
+   "caption": "Cataratas del Iguazú",
+   "alt": "Panorámica de las Cataratas del Iguazú del lado argentino",
+   "author": "Martin St-Amant (S23678)",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Iguazu_D%C3%A9cembre_2007_-_Panorama_8.jpg"
+  },
+  {
+   "file": "/provincias/galeria/misiones/02.webp",
+   "width": 1600,
+   "height": 1163,
+   "category": "patrimonio",
+   "caption": "San Ignacio Miní",
+   "alt": "Ruinas de la misión jesuítica de San Ignacio Miní",
+   "author": "Miguel Vieira derivative work: MrPanyGoff",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:San_Ignacio_Min%C3%AD_mission_ruins.jpg"
+  },
+  {
+   "file": "/provincias/galeria/misiones/03.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "produccion",
+   "caption": "Plantación de yerba mate",
+   "alt": "Plantación de yerba mate en Misiones",
+   "author": "Laurel toxico",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plantaci%C3%B3n_de_yerba_mate,_Misiones.jpg"
+  },
+  {
+   "file": "/provincias/galeria/misiones/04.webp",
+   "width": 1280,
+   "height": 960,
+   "category": "paisaje",
+   "caption": "Saltos del Moconá",
+   "alt": "Saltos del Moconá, en El Soberbio",
+   "author": "Lorenitauvita",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Saltos_del_Mocon%C3%A1_-El_soberbio-_Misiones_-_Argentina.jpg"
+  },
+  {
+   "file": "/provincias/galeria/misiones/05.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "turismo",
+   "caption": "Pasarelas del Parque Nacional Iguazú",
+   "alt": "Pasarelas del circuito del Parque Nacional Iguazú",
+   "author": "Ana Calviño",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_de_pasarelas_en_el_Parque_Nacional_Iguaz%C3%BA_Misiones_Argentina.JPG"
+  }
+ ]
+}

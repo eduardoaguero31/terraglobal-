@@ -1,0 +1,389 @@
+{
+ "profile": {
+  "officialName": "Provincia de San Juan",
+  "capital": {
+   "name": "San Juan",
+   "sources": [
+    "agob-san-juan",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Caucete",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Nuevo Cuyo",
+   "sources": [
+    "mecon-san-juan"
+   ]
+  },
+  "area": {
+   "km2": 88296.2,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 822853,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "San Juan",
+     "department": "Capital",
+     "lat": -31.5373,
+     "lng": -68.525,
+     "georefId": "70028010"
+    },
+    {
+     "name": "Rawson",
+     "department": "Rawson",
+     "lat": -31.5692,
+     "lng": -68.5418,
+     "georefId": "7007701002"
+    },
+    {
+     "name": "Rivadavia",
+     "department": "Rivadavia",
+     "lat": -31.5324,
+     "lng": -68.5971,
+     "georefId": "70084010"
+    },
+    {
+     "name": "Caucete",
+     "department": "Caucete",
+     "lat": -31.6515,
+     "lng": -68.282,
+     "georefId": "70035020"
+    },
+    {
+     "name": "San José de Jáchal",
+     "department": "Jáchal",
+     "lat": -30.2417,
+     "lng": -68.7465,
+     "georefId": "70056080"
+    },
+    {
+     "name": "Villa San Agustín",
+     "department": "Valle Fértil",
+     "lat": -30.6346,
+     "lng": -67.4678,
+     "georefId": "70119060"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con La Rioja, al oeste con la República de Chile, al este con La Rioja y San Luis, y al sur con Mendoza.",
+   "sources": [
+    "agob-san-juan-llegar"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios y conquista",
+    "text": "El territorio, habitado por huarpes y diaguitas, vio llegar a los conquistadores españoles desde Chile a mediados del siglo XVI; luego se integró al Virreinato del Río de la Plata.",
+    "sources": [
+     "agob-san-juan"
+    ]
+   },
+   {
+    "title": "Independencia",
+    "text": "Aportó hombres y recursos al Ejército de los Andes. En el Congreso de Tucumán de 1816, sus diputados Fray Justo Santa María de Oro y Francisco Narciso de Laprida —quien presidió la sesión que declaró la independencia— tuvieron un papel destacado.",
+    "sources": [
+     "agob-san-juan"
+    ]
+   },
+   {
+    "title": "Sarmiento",
+    "text": "Domingo Faustino Sarmiento, nacido en San Juan, impulsó la educación común, gratuita, laica y obligatoria. Su casa natal es parte de la identidad sanjuanina.",
+    "sources": [
+     "agob-san-juan"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Patrimonio natural",
+     "text": "Ischigualasto (Valle de la Luna) es Patrimonio de la Humanidad por el valor científico de sus hallazgos paleontológicos.",
+     "sources": [
+      "agob-san-juan"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Tiene los parques nacionales San Guillermo y El Leoncito.",
+     "sources": [
+      "agob-san-juan"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "En el oeste predomina el clima árido de alta montaña, con temperatura media anual inferior a 12 °C; en el este, el árido de sierras y bolsones, con medias de entre 14 y 18 °C.",
+    "sources": [
+     "agob-san-juan"
+    ]
+   },
+   "stations": [
+    {
+     "name": "San Juan Aero",
+     "omm": "87311",
+     "period": "1991-2020",
+     "meanAnnual": 18.5,
+     "maxMeanAnnual": 26.4,
+     "minMeanAnnual": 10.6,
+     "summerMean": 26.5,
+     "winterMean": 9.8,
+     "januaryMax": 35.1,
+     "julyMin": 0.3,
+     "precipitationAnnual": 91,
+     "precipitationWarm": 73,
+     "precipitationCold": 17,
+     "rainiestMonth": "febrero",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87311"
+     ]
+    },
+    {
+     "name": "Jáchal",
+     "omm": "87305",
+     "period": "1991-2020",
+     "meanAnnual": 16.5,
+     "maxMeanAnnual": 25.6,
+     "minMeanAnnual": 7.4,
+     "summerMean": 23.9,
+     "winterMean": 8.8,
+     "januaryMax": 32.9,
+     "julyMin": -2.4,
+     "precipitationAnnual": 123,
+     "precipitationWarm": 96,
+     "precipitationCold": 28,
+     "rainiestMonth": "febrero",
+     "driestMonth": "agosto",
+     "sources": [
+      "smn-87305"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Un clima muy seco",
+     "text": "En la capital llueven apenas unos 90 mm al año y en Jáchal, unos 120 mm, en su mayoría entre octubre y marzo.",
+     "sources": [
+      "smn-87311",
+      "smn-87305"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Minería",
+    "text": "San Juan es la segunda provincia en valor de producción minera. En 2017 aportó el 42% del oro extraído en el país; Veladero es la mina de oro más importante. En 2018 exportó metales por US$ 900,6 millones, el 70% de sus ventas externas.",
+    "sources": [
+     "mecon-san-juan"
+    ]
+   },
+   {
+    "title": "Vitivinicultura",
+    "text": "Se especializa en el cultivo de la vid y es la segunda productora de vino del país.",
+    "sources": [
+     "agob-san-juan"
+    ]
+   },
+   {
+    "title": "Turismo",
+    "text": "Ischigualasto, la casa natal de Sarmiento y la Ruta del Vino atraen visitantes.",
+    "sources": [
+     "agob-san-juan"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 20, 40, 141, 142, 149, 150 y 153",
+    "sources": [
+     "agob-san-juan-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Domingo Faustino Sarmiento (Las Chacritas)",
+     "detail": "A 15 km del centro de San Juan.",
+     "sources": [
+      "agob-san-juan-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [],
+   "bridges": [],
+   "borderCrossings": [
+    {
+     "name": "Paso de Agua Negra",
+     "detail": "Hacia Chile; abierto solo en temporada estival.",
+     "sources": [
+      "agob-san-juan-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=san%20juan",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-san-juan",
+    "title": "Provincia de San Juan",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/sanjuan",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-san-juan-llegar",
+    "title": "Cómo llegar: San Juan",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/sanjuan/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-san-juan",
+    "title": "Informe productivo provincial: San Juan",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/29_2019_san_juan.pdf",
+    "year": "2019",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87311",
+    "title": "Normales climatológicas 1991-2020: San Juan Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87311",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87305",
+    "title": "Normales climatológicas 1991-2020: Jáchal",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87305",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/san-juan/01.webp",
+   "width": 1600,
+   "height": 1198,
+   "category": "paisaje",
+   "caption": "Ischigualasto (Valle de la Luna)",
+   "alt": "Formación El Hongo en el Parque Provincial Ischigualasto",
+   "author": "M.Bustos",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:A_-_Valle_de_la_Luna,_el_hongo,_San_Juan,_Argentina.jpg"
+  },
+  {
+   "file": "/provincias/galeria/san-juan/02.webp",
+   "width": 1600,
+   "height": 1188,
+   "category": "patrimonio",
+   "caption": "Casa natal de Sarmiento",
+   "alt": "Fachada de la casa natal de Domingo Faustino Sarmiento",
+   "author": "EagLau",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Casa_Natal_D.F.Sarmiento_San_Juan_(ciudad)_Argentina_(EagLau--2008).jpg"
+  },
+  {
+   "file": "/provincias/galeria/san-juan/03.webp",
+   "width": 1600,
+   "height": 1188,
+   "category": "ciudad",
+   "caption": "Catedral de San Juan",
+   "alt": "Catedral de la ciudad de San Juan",
+   "author": "EagLau",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catedral_de_la_Ciudad_de_San_Juan,_Argentina.jpg"
+  },
+  {
+   "file": "/provincias/galeria/san-juan/04.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "paisaje",
+   "caption": "Parque Nacional El Leoncito",
+   "alt": "Observatorio en el Parque Nacional El Leoncito",
+   "author": "Sangianense",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_nacional_%22El_leoncito%22_13.jpg"
+  },
+  {
+   "file": "/provincias/galeria/san-juan/05.webp",
+   "width": 1600,
+   "height": 900,
+   "category": "produccion",
+   "caption": "Viñedos en Pedernal",
+   "alt": "Viñedos en Pedernal, departamento Sarmiento",
+   "author": "Enrique Guardia",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vi%C3%B1edos_en_Pedernal,_dpto._Sarmiento,_San_Juan,_Argentina_I.JPG"
+  },
+  {
+   "file": "/provincias/galeria/san-juan/06.webp",
+   "width": 1600,
+   "height": 758,
+   "category": "turismo",
+   "caption": "Dique de Ullum",
+   "alt": "Dique de Ullum visto desde el cerro Tres Marías",
+   "author": "Enrique Guardia",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dique_Quebrada_de_Ullum,_desde_cerro_Tres_Mar%C3%ADa,_provincia_de_San_Juan,_Argentina.jpg"
+  }
+ ]
+}

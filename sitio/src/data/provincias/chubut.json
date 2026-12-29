@@ -1,0 +1,457 @@
+{
+ "profile": {
+  "officialName": "Provincia del Chubut",
+  "capital": {
+   "name": "Rawson",
+   "sources": [
+    "agob-chubut",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Comodoro Rivadavia",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Patagonia",
+   "sources": [
+    "mecon-chubut"
+   ]
+  },
+  "area": {
+   "km2": 224302.3,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 592621,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Rawson",
+     "department": "Rawson",
+     "lat": -43.3052,
+     "lng": -65.1037,
+     "georefId": "26077030"
+    },
+    {
+     "name": "Comodoro Rivadavia",
+     "department": "Escalante",
+     "lat": -45.8626,
+     "lng": -67.494,
+     "georefId": "2602103018"
+    },
+    {
+     "name": "Trelew",
+     "department": "Rawson",
+     "lat": -43.2532,
+     "lng": -65.3094,
+     "georefId": "26077040"
+    },
+    {
+     "name": "Puerto Madryn",
+     "department": "Biedma",
+     "lat": -42.7673,
+     "lng": -65.0367,
+     "georefId": "26007020"
+    },
+    {
+     "name": "Esquel",
+     "department": "Futaleufú",
+     "lat": -42.9173,
+     "lng": -71.3216,
+     "georefId": "26035030"
+    },
+    {
+     "name": "Gaiman",
+     "department": "Gaiman",
+     "lat": -43.2916,
+     "lng": -65.4984,
+     "georefId": "26042030"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con Río Negro, al sur con Santa Cruz, al este con el mar Argentino y el océano Atlántico, y al oeste con la República de Chile.",
+   "sources": [
+    "agob-chubut-llegar"
+   ]
+  },
+  "provincialization": {
+   "text": "Fue Territorio Nacional hasta 1955, cuando adquirió su estatus provincial.",
+   "sources": [
+    "agob-chubut"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios",
+    "text": "El territorio estaba poblado por pueblos originarios, en particular los tson'k, a quienes los españoles llamaron tehuelches o patagones.",
+    "sources": [
+     "agob-chubut"
+    ]
+   },
+   {
+    "title": "Exploración y colonización",
+    "text": "Tras el primer avistaje de la expedición de Magallanes en 1520 hubo recorridas de misioneros y asentamientos provisorios. A mediados del siglo XIX la región recibió una importante colonización galesa.",
+    "sources": [
+     "agob-chubut"
+    ]
+   },
+   {
+    "title": "De territorio a provincia",
+    "text": "Chubut fue Territorio Nacional hasta 1955, año en que se convirtió en provincia.",
+    "sources": [
+     "agob-chubut"
+    ]
+   },
+   {
+    "title": "Patrimonio",
+    "text": "La Trochita, tren a vapor de trocha angosta, recorre la zona de El Maitén y Esquel.",
+    "sources": [
+     "agob-chubut"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Mesetas y cordillera",
+     "text": "El territorio se organiza en una sucesión de mesetas escalonadas hacia el este y una región cordillerana al oeste.",
+     "sources": [
+      "agob-chubut"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Tiene los parques nacionales Los Alerces, Lago Puelo y Marino Costero Patagonia Austral.",
+     "sources": [
+      "agob-chubut"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "En las mesetas el clima es seco y frío; en la cordillera, frío y húmedo. Soplan de continuo vientos fuertes del este, del sur y del sudoeste.",
+    "sources": [
+     "agob-chubut"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Trelew Aero",
+     "omm": "87828",
+     "period": "1991-2020",
+     "meanAnnual": 13.9,
+     "maxMeanAnnual": 20.9,
+     "minMeanAnnual": 6.9,
+     "summerMean": 20.5,
+     "winterMean": 7.2,
+     "januaryMax": 29.3,
+     "julyMin": 0.3,
+     "precipitationAnnual": 218,
+     "precipitationWarm": 101,
+     "precipitationCold": 118,
+     "rainiestMonth": "junio",
+     "driestMonth": "enero",
+     "sources": [
+      "smn-87828"
+     ]
+    },
+    {
+     "name": "Comodoro Rivadavia Aero",
+     "omm": "87860",
+     "period": "1991-2020",
+     "meanAnnual": 13.3,
+     "maxMeanAnnual": 18.7,
+     "minMeanAnnual": 8,
+     "summerMean": 19.1,
+     "winterMean": 7.5,
+     "januaryMax": 26.3,
+     "julyMin": 2.7,
+     "precipitationAnnual": 258,
+     "precipitationWarm": 95,
+     "precipitationCold": 163,
+     "rainiestMonth": "junio",
+     "driestMonth": "enero",
+     "sources": [
+      "smn-87860"
+     ]
+    },
+    {
+     "name": "Esquel Aero",
+     "omm": "87803",
+     "period": "1991-2020",
+     "meanAnnual": 8.8,
+     "maxMeanAnnual": 14.6,
+     "minMeanAnnual": 3,
+     "summerMean": 14.7,
+     "winterMean": 2.8,
+     "januaryMax": 22,
+     "julyMin": -2.4,
+     "precipitationAnnual": 472,
+     "precipitationWarm": 137,
+     "precipitationCold": 336,
+     "rainiestMonth": "junio",
+     "driestMonth": "diciembre",
+     "sources": [
+      "smn-87803"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "Esquel, en la cordillera, es más frío que la costa: su temperatura media anual es menor que la de Trelew y la de Comodoro Rivadavia.",
+     "sources": [
+      "smn-87803",
+      "smn-87828",
+      "smn-87860"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Hidrocarburos",
+    "text": "Es la segunda provincia petrolera del país (27% del total) y la primera en crudo convencional (40%), además de la quinta en gas (6% del total nacional). Datos del informe 2022.",
+    "sources": [
+     "mecon-chubut"
+    ]
+   },
+   {
+    "title": "Exportaciones",
+    "text": "En 2021 la mitad de las divisas por exportaciones provino de los hidrocarburos; junto con la pesca (langostinos) y el aluminio explican el 95% de las ventas externas. Chubut ocupó el 4.º lugar del ranking exportador, con el 3,7% del total nacional.",
+    "sources": [
+     "mecon-chubut"
+    ]
+   },
+   {
+    "title": "Pesca, lana y energía",
+    "text": "Aporta el 21% de la pesca nacional y lidera la producción y exportación de lanas, por tener la mayor cantidad de cabezas ovinas del país. Cuenta con parques eólicos en operación en Rawson, Trelew y Madryn.",
+    "sources": [
+     "agob-chubut"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 3, 26, 40 y 260",
+    "sources": [
+     "agob-chubut-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional Enrique Mosconi (Comodoro Rivadavia)",
+     "sources": [
+      "agob-chubut-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Internacional El Tehuelche (Puerto Madryn)",
+     "sources": [
+      "agob-chubut-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Internacional Brigadier General Antonio Parodi (Esquel)",
+     "sources": [
+      "agob-chubut-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Internacional Almirante Marcos A. Zar (Trelew)",
+     "sources": [
+      "agob-chubut-llegar"
+     ]
+    }
+   ],
+   "ports": [
+    {
+     "name": "Puerto Madryn",
+     "detail": "Recibe cruceros de distintos países.",
+     "sources": [
+      "agob-chubut-llegar"
+     ]
+    }
+   ],
+   "railways": [],
+   "bridges": [],
+   "borderCrossings": [
+    {
+     "name": "Nueve pasos internacionales hacia Chile",
+     "detail": "Coyhaique, Huemules, Las Pampas, Pampa Alta, Río Encuentro, Río Frías, Río Futaleufú, Río Puelo y Triana.",
+     "sources": [
+      "agob-chubut-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=chubut",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-chubut",
+    "title": "Provincia del Chubut",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/chubut",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-chubut-llegar",
+    "title": "Cómo llegar: Chubut",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/chubut/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-chubut",
+    "title": "Informe productivo provincial: Chubut",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/40_2022_chubut.pdf",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87828",
+    "title": "Normales climatológicas 1991-2020: Trelew Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87828",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87860",
+    "title": "Normales climatológicas 1991-2020: Comodoro Rivadavia Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87860",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87803",
+    "title": "Normales climatológicas 1991-2020: Esquel Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87803",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/chubut/01.webp",
+   "width": 1600,
+   "height": 1062,
+   "category": "paisaje",
+   "caption": "Pingüino de Magallanes en Península Valdés",
+   "alt": "Pingüino de Magallanes en la costa de Península Valdés",
+   "author": "David",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Magellanic_penguin,_Valdes_Peninsula,_e.jpg"
+  },
+  {
+   "file": "/provincias/galeria/chubut/02.webp",
+   "width": 1600,
+   "height": 721,
+   "category": "turismo",
+   "caption": "Costa de Puerto Madryn",
+   "alt": "Atardecer sobre la costa de Puerto Madryn",
+   "author": "Natifuzz",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atardecer_en_la_costa_de_Puerto_Madryn_03.jpg"
+  },
+  {
+   "file": "/provincias/galeria/chubut/03.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "patrimonio",
+   "caption": "Casa de té galesa en Gaiman",
+   "alt": "Tetera gigante en una casa de té galesa de Gaiman",
+   "author": "Wikisanchez",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bgaiman7.JPG"
+  },
+  {
+   "file": "/provincias/galeria/chubut/04.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "paisaje",
+   "caption": "Parque Nacional Los Alerces",
+   "alt": "Portada de acceso al Parque Nacional Los Alerces",
+   "author": "NewenCurruf",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Portada_Centro_del_Parque_Nacional_Los_Alerces_05.jpg"
+  },
+  {
+   "file": "/provincias/galeria/chubut/05.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "turismo",
+   "caption": "La Trochita en El Maitén",
+   "alt": "Locomotora a vapor de La Trochita en El Maitén",
+   "author": "Vlasta x",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:La_Tronchita,_Ferrocarril_Viejo_Expreso_Patag%C3%B3nico,_El_Mait%C3%A9n,_Patagonia,_Argentina,_2025_2.jpg"
+  },
+  {
+   "file": "/provincias/galeria/chubut/06.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "arquitectura",
+   "caption": "Museo de Artes de Trelew",
+   "alt": "Edificio del Museo de Artes de Trelew",
+   "author": "Gastón Cuello",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_de_Artes_Trelew_1.JPG"
+  }
+ ]
+}

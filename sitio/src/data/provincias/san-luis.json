@@ -1,0 +1,389 @@
+{
+ "profile": {
+  "officialName": "Provincia de San Luis",
+  "capital": {
+   "name": "San Luis",
+   "sources": [
+    "agob-san-luis",
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Nuevo Cuyo",
+   "sources": [
+    "agob-san-luis",
+    "mecon-san-luis"
+   ]
+  },
+  "area": {
+   "km2": 75347.1,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 542069,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "San Luis",
+     "department": "Juan Martín de Pueyrredón",
+     "lat": -33.3021,
+     "lng": -66.3369,
+     "georefId": "74056150"
+    },
+    {
+     "name": "Villa Mercedes",
+     "department": "General Pedernera",
+     "lat": -33.6804,
+     "lng": -65.4697,
+     "georefId": "7403507002"
+    },
+    {
+     "name": "Merlo",
+     "department": "Junín",
+     "lat": -32.3426,
+     "lng": -65.0137,
+     "georefId": "74049060"
+    },
+    {
+     "name": "Juana Koslay",
+     "department": "Juan Martín de Pueyrredón",
+     "lat": -33.2889,
+     "lng": -66.2666,
+     "georefId": "74056100"
+    },
+    {
+     "name": "La Punta",
+     "department": "Juan Martín de Pueyrredón",
+     "lat": -33.1837,
+     "lng": -66.3125,
+     "georefId": "74056105"
+    },
+    {
+     "name": "Justo Daract",
+     "department": "General Pedernera",
+     "lat": -33.8634,
+     "lng": -65.1781,
+     "georefId": "74035030"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con La Rioja y San Juan, al oeste con Mendoza y San Juan, al este con Córdoba y al sur con La Pampa.",
+   "sources": [
+    "agob-san-luis-llegar"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios y conquista",
+    "text": "El territorio, habitado por huarpes, diaguitas y comechingones, vio llegar a los conquistadores españoles en el siglo XVI.",
+    "sources": [
+     "agob-san-luis"
+    ]
+   },
+   {
+    "title": "Mayo de 1810",
+    "text": "San Luis fue la primera ciudad con cabildo en adherir a la Revolución de Mayo. Una réplica del Cabildo recuerda ese hecho.",
+    "sources": [
+     "agob-san-luis"
+    ]
+   },
+   {
+    "title": "Reconfiguración productiva",
+    "text": "En los últimos años la provincia vivió un fuerte proceso de reconfiguración productiva ligado al desarrollo industrial.",
+    "sources": [
+     "agob-san-luis"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Ubicación estratégica",
+     "text": "Se ubica en el centro geográfico del corredor bioceánico que une los puertos de Buenos Aires y Valparaíso (Chile).",
+     "sources": [
+      "agob-san-luis"
+     ]
+    },
+    {
+     "title": "Paisajes",
+     "text": "Sierras, valles, embalses, termas y salinas forman su oferta natural.",
+     "sources": [
+      "agob-san-luis"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "En la zona serrana el clima es árido, aunque en las laderas orientales presenta una variante de templado serrano, más húmeda.",
+    "sources": [
+     "agob-san-luis"
+    ]
+   },
+   "stations": [
+    {
+     "name": "San Luis Aero",
+     "omm": "87436",
+     "period": "1991-2020",
+     "meanAnnual": 18,
+     "maxMeanAnnual": 24.4,
+     "minMeanAnnual": 11.7,
+     "summerMean": 24.2,
+     "winterMean": 11.4,
+     "januaryMax": 31.6,
+     "julyMin": 4,
+     "precipitationAnnual": 667,
+     "precipitationWarm": 562,
+     "precipitationCold": 105,
+     "rainiestMonth": "enero",
+     "driestMonth": "junio",
+     "sources": [
+      "smn-87436"
+     ]
+    },
+    {
+     "name": "Villa Reynolds Aero",
+     "omm": "87448",
+     "period": "1991-2020",
+     "meanAnnual": 16.4,
+     "maxMeanAnnual": 24.6,
+     "minMeanAnnual": 8.2,
+     "summerMean": 22.6,
+     "winterMean": 9.5,
+     "januaryMax": 31.2,
+     "julyMin": -0.3,
+     "precipitationAnnual": 724,
+     "precipitationWarm": 552,
+     "precipitationCold": 172,
+     "rainiestMonth": "diciembre",
+     "driestMonth": "junio",
+     "sources": [
+      "smn-87448"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "Villa Mercedes (Villa Reynolds), en el sudeste, es algo más fresca que la capital: 16,4 °C de media anual frente a 18,0 °C, con una mínima media de julio bajo cero.",
+     "sources": [
+      "smn-87448",
+      "smn-87436"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Industria",
+    "text": "La industria está diversificada: va desde el procesamiento de productos agropecuarios hasta manufacturas de alto contenido tecnológico. El informe productivo destaca el polo textil de la capital y de Justo Daract.",
+    "sources": [
+     "agob-san-luis",
+     "mecon-san-luis"
+    ]
+   },
+   {
+    "title": "Ganadería",
+    "text": "La ganadería bovina se organiza en sistemas de cría o de cría-recría e invernada, y la provincia concentra faena con destino a exportación.",
+    "sources": [
+     "agob-san-luis"
+    ]
+   },
+   {
+    "title": "Turismo y ciencia",
+    "text": "El turismo de sierras, valles y termas se complementa con espacios como el Parque Astronómico de La Punta.",
+    "sources": [
+     "agob-san-luis"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 7, 8, 20, 79, 146, 147, 148 y 188",
+    "sources": [
+     "agob-san-luis-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Brigadier Mayor César R. Ojeda (San Luis)",
+     "detail": "A 3,5 km de la ciudad; centraliza el tránsito aéreo.",
+     "sources": [
+      "agob-san-luis-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Villa Reynolds (Villa Mercedes)",
+     "sources": [
+      "agob-san-luis-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Internacional Valle de Conlara",
+     "detail": "A 18 km de Merlo; centro de transferencia de cargas.",
+     "sources": [
+      "agob-san-luis-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [],
+   "bridges": [],
+   "borderCrossings": []
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=san%20luis",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-san-luis",
+    "title": "Provincia de San Luis",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/sanluis",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-san-luis-llegar",
+    "title": "Cómo llegar: San Luis",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/sanluis/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-san-luis",
+    "title": "Informe productivo provincial: San Luis",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/informe_productivo_san_luis.pdf",
+    "year": "2018",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87436",
+    "title": "Normales climatológicas 1991-2020: San Luis Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87436",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87448",
+    "title": "Normales climatológicas 1991-2020: Villa Reynolds Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87448",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/san-luis/01.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Catedral de San Luis",
+   "alt": "Catedral de la Inmaculada Concepción en San Luis",
+   "author": "Horacio Cambeiro",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catedral_de_San_Luis_(Argentina).jpg"
+  },
+  {
+   "file": "/provincias/galeria/san-luis/02.webp",
+   "width": 1600,
+   "height": 900,
+   "category": "paisaje",
+   "caption": "Parque Nacional Sierra de las Quijadas",
+   "alt": "Paredones rojizos del Parque Nacional Sierra de las Quijadas",
+   "author": "Viajando por la mía",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Nacional_Sierra_de_las_Quijadas,_San_Luis,_Argentina.jpg"
+  },
+  {
+   "file": "/provincias/galeria/san-luis/03.webp",
+   "width": 1597,
+   "height": 1200,
+   "category": "turismo",
+   "caption": "Merlo",
+   "alt": "Esquina de Merlo Viejo",
+   "author": "Fotojose1948",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:ESQUINA_DE_MERLO_-_SAN_LUIS-.JPG"
+  },
+  {
+   "file": "/provincias/galeria/san-luis/04.webp",
+   "width": 1200,
+   "height": 276,
+   "category": "paisaje",
+   "caption": "Potrero de los Funes",
+   "alt": "Vista de Potrero de los Funes",
+   "author": "ViviPotreroCommon",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ciudad_de_Potrero_de_los_Funes.jpg"
+  },
+  {
+   "file": "/provincias/galeria/san-luis/05.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Plaza San Martín, Villa Mercedes",
+   "alt": "Monumento al general San Martín en la plaza de Villa Mercedes",
+   "author": "Seminario2020",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_San_Martin_(Villa_Mercedes,_San_Luis).jpg"
+  },
+  {
+   "file": "/provincias/galeria/san-luis/06.webp",
+   "width": 1600,
+   "height": 1063,
+   "category": "paisaje",
+   "caption": "Dique La Florida",
+   "alt": "Dique La Florida, en El Trapiche",
+   "author": "miroab",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Dique_La_Florida_-_Trapiche_-_San_Luis_-_Argentina_-_17509524841.jpg"
+  }
+ ]
+}

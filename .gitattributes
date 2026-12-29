@@ -1,0 +1,12 @@
+# Texto con fin de línea LF en todas las computadoras
+* text=auto eol=lf
+
+# Archivos binarios: nunca tocar su contenido
+*.pdf binary
+*.webp binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.ico binary
+*.zip binary

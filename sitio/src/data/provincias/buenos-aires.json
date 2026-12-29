@@ -1,0 +1,469 @@
+{
+ "profile": {
+  "officialName": "Provincia de Buenos Aires",
+  "capital": {
+   "name": "La Plata",
+   "sources": [
+    "agob-buenos-aires",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "La Matanza y General Pueyrredón",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Región Centro y Buenos Aires (agrupamiento del Ministerio de Economía)",
+   "sources": [
+    "mecon-buenos-aires"
+   ]
+  },
+  "area": {
+   "km2": 305907.4,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 17523996,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "La Plata",
+     "department": "La Plata",
+     "lat": -34.9155,
+     "lng": -57.948,
+     "georefId": "0644103015"
+    },
+    {
+     "name": "Mar del Plata",
+     "department": "General Pueyrredón",
+     "lat": -38.0064,
+     "lng": -57.5438,
+     "georefId": "0635711003"
+    },
+    {
+     "name": "Bahía Blanca",
+     "department": "Bahía Blanca",
+     "lat": -38.7228,
+     "lng": -62.2727,
+     "georefId": "0605601001"
+    },
+    {
+     "name": "Tandil",
+     "department": "Tandil",
+     "lat": -37.3287,
+     "lng": -59.1369,
+     "georefId": "06791050"
+    },
+    {
+     "name": "Junín",
+     "department": "Junín",
+     "lat": -34.5939,
+     "lng": -60.9464,
+     "georefId": "06413050"
+    },
+    {
+     "name": "Olavarría",
+     "department": "Olavarría",
+     "lat": -36.8938,
+     "lng": -60.3232,
+     "georefId": "06595070"
+    },
+    {
+     "name": "Pergamino",
+     "department": "Pergamino",
+     "lat": -33.8911,
+     "lng": -60.5746,
+     "georefId": "06623100"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con Entre Ríos y Santa Fe; al oeste con Córdoba, La Pampa y Río Negro; al este con la Ciudad Autónoma de Buenos Aires, el Río de la Plata y el océano Atlántico, y al sur con el océano Atlántico y Río Negro.",
+   "sources": [
+    "agob-buenos-aires-llegar"
+   ]
+  },
+  "institutional": [
+   {
+    "name": "Capital provincial",
+    "detail": "La Plata, inaugurada en 1882, tras la federalización de la ciudad de Buenos Aires en 1880.",
+    "sources": [
+     "agob-buenos-aires"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "title": "Pueblos originarios y conquista",
+    "text": "El territorio estaba habitado por querandíes, pampas y tehuelches cuando llegaron los conquistadores españoles, en la primera mitad del siglo XVI.",
+    "sources": [
+     "agob-buenos-aires"
+    ]
+   },
+   {
+    "title": "Economía colonial",
+    "text": "En tiempos coloniales la región consolidó su prosperidad a través de las vaquerías y los saladeros. Ya en el período independentista se convirtió en un Estado autónomo.",
+    "sources": [
+     "agob-buenos-aires"
+    ]
+   },
+   {
+    "title": "El siglo XIX",
+    "text": "En tiempos de Rosas, la provincia defendió el puerto frente al bloqueo de ingleses y franceses. Al federalizarse la ciudad de Buenos Aires en 1880, la provincia fundó su nueva capital, La Plata, inaugurada en 1882.",
+    "sources": [
+     "agob-buenos-aires"
+    ]
+   },
+   {
+    "title": "Identidad cultural",
+    "text": "La tradición gauchesca sigue viva en los pagos de Areco, con pueblos rurales, boliches de campo, cabalgatas y artesanías. La calle Nueva York, en Berisso, es testimonio de la inmigración, los frigoríficos y el puerto.",
+    "sources": [
+     "agob-buenos-aires"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Territorio",
+     "text": "La provincia combina campo, playas, delta, sierras, lagunas y ríos. Tiene costas sobre el Río de la Plata y el océano Atlántico.",
+     "sources": [
+      "agob-buenos-aires",
+      "agob-buenos-aires-llegar"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Cuenta con los parques nacionales Ciervo de los Pantanos y Campos del Tuyú.",
+     "sources": [
+      "agob-buenos-aires"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "El clima es templado pampeano, con veranos calurosos, inviernos frescos, precipitaciones suficientes y vientos predominantes del este y del noreste.",
+    "sources": [
+     "agob-buenos-aires"
+    ]
+   },
+   "stations": [
+    {
+     "name": "La Plata Aero",
+     "omm": "87593",
+     "period": "1991-2020",
+     "meanAnnual": 16.4,
+     "maxMeanAnnual": 21.6,
+     "minMeanAnnual": 11.3,
+     "summerMean": 22.4,
+     "winterMean": 10.5,
+     "januaryMax": 28.9,
+     "julyMin": 5.2,
+     "precipitationAnnual": 1073,
+     "precipitationWarm": 620,
+     "precipitationCold": 452,
+     "rainiestMonth": "febrero",
+     "driestMonth": "junio",
+     "sources": [
+      "smn-87593"
+     ]
+    },
+    {
+     "name": "Mar del Plata Aero",
+     "omm": "87692",
+     "period": "1991-2020",
+     "meanAnnual": 14.2,
+     "maxMeanAnnual": 19.6,
+     "minMeanAnnual": 8.8,
+     "summerMean": 19.8,
+     "winterMean": 8.8,
+     "januaryMax": 26.4,
+     "julyMin": 3.2,
+     "precipitationAnnual": 946,
+     "precipitationWarm": 538,
+     "precipitationCold": 408,
+     "rainiestMonth": "febrero",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87692"
+     ]
+    },
+    {
+     "name": "Bahía Blanca",
+     "omm": "87750",
+     "period": "1991-2020",
+     "meanAnnual": 15.8,
+     "maxMeanAnnual": 22.4,
+     "minMeanAnnual": 9.2,
+     "summerMean": 22.8,
+     "winterMean": 9.2,
+     "januaryMax": 31.2,
+     "julyMin": 2.4,
+     "precipitationAnnual": 639,
+     "precipitationWarm": 403,
+     "precipitationCold": 236,
+     "rainiestMonth": "marzo",
+     "driestMonth": "agosto",
+     "sources": [
+      "smn-87750"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "La costa atlántica tiene veranos más frescos que el norte: Mar del Plata registra una media de verano menor que La Plata. Hacia el sudoeste, en Bahía Blanca, las lluvias son menos abundantes.",
+     "sources": [
+      "smn-87593",
+      "smn-87692",
+      "smn-87750"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Perfil productivo",
+    "text": "Buenos Aires es la provincia con mayor peso económico del país. Su estructura tiene un fuerte componente industrial (21,6% del valor agregado), asociado a la agroindustria y a los sectores automotriz-autopartista, siderúrgico y petroquímico-plástico.",
+    "sources": [
+     "mecon-buenos-aires"
+    ]
+   },
+   {
+    "title": "Exportaciones",
+    "text": "Es la principal provincia exportadora, con el 35% del total nacional, impulsada por los complejos automotriz-autopartista, oleaginoso (soja y girasol) y cerealero (trigo y maíz).",
+    "sources": [
+     "mecon-buenos-aires"
+    ]
+   },
+   {
+    "title": "Agro",
+    "text": "Produce trigo, maíz, soja, girasol y cebada, y concentra el 37% de las existencias bovinas del país. Tiene 36.700 explotaciones agropecuarias y forestales (14,6% del total nacional) en 23,7 millones de hectáreas; predomina la propiedad de la tierra (58,1%).",
+    "sources": [
+     "agob-buenos-aires",
+     "mecon-buenos-aires"
+    ]
+   },
+   {
+    "title": "Industria",
+    "text": "Se destacan las ramas automotriz, metalmecánica, refinación de petróleo, farmacéutica, pesquera, láctea y frigorífica.",
+    "sources": [
+     "agob-buenos-aires"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional Ministro Pistarini (Ezeiza)",
+     "detail": "El más importante del país: recibe la gran mayoría de los vuelos internacionales.",
+     "sources": [
+      "agob-buenos-aires-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Internacional Astor Piazzolla (Mar del Plata)",
+     "sources": [
+      "agob-buenos-aires-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Comandante Espora (Bahía Blanca)",
+     "sources": [
+      "agob-buenos-aires-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Internacional de San Fernando",
+     "sources": [
+      "agob-buenos-aires-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto El Palomar",
+     "sources": [
+      "agob-buenos-aires-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuertos de La Plata, Tandil, Necochea y Villa Gesell",
+     "sources": [
+      "agob-buenos-aires-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [],
+   "bridges": [],
+   "borderCrossings": [
+    {
+     "name": "Puerto Guazú-Guazucito – Carmelo",
+     "detail": "Hacia Uruguay.",
+     "sources": [
+      "agob-buenos-aires-llegar"
+     ]
+    },
+    {
+     "name": "Puerto Martín García – Carmelo",
+     "detail": "Hacia Uruguay.",
+     "sources": [
+      "agob-buenos-aires-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=buenos%20aires",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-buenos-aires",
+    "title": "Provincia de Buenos Aires",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/buenosaires",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-buenos-aires-llegar",
+    "title": "Cómo llegar: Buenos Aires",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/buenosaires/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-buenos-aires",
+    "title": "Informe productivo provincial: Buenos Aires",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/35_2020_buenos_aires.pdf",
+    "year": "2020",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87593",
+    "title": "Normales climatológicas 1991-2020: La Plata Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87593",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87692",
+    "title": "Normales climatológicas 1991-2020: Mar del Plata Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87692",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87750",
+    "title": "Normales climatológicas 1991-2020: Bahía Blanca",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87750",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/buenos-aires/01.webp",
+   "width": 1600,
+   "height": 900,
+   "category": "ciudad",
+   "caption": "Catedral de La Plata",
+   "alt": "Fachada neogótica de la Catedral de La Plata",
+   "author": "Bando daval",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:CATEDRAL_de_LA_PLATA,_ARGENTINA.jpg"
+  },
+  {
+   "file": "/provincias/galeria/buenos-aires/02.webp",
+   "width": 1600,
+   "height": 280,
+   "category": "paisaje",
+   "caption": "Sierra de la Ventana",
+   "alt": "Vista panorámica de las sierras de Sierra de la Ventana",
+   "author": "Gustavo Adrián Salvini",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Sierra_de_la_Ventana,_Argentina.jpg"
+  },
+  {
+   "file": "/provincias/galeria/buenos-aires/03.webp",
+   "width": 1600,
+   "height": 1172,
+   "category": "patrimonio",
+   "caption": "Parque Criollo y Museo Gauchesco Ricardo Güiraldes, San Antonio de Areco",
+   "alt": "Edificio del Parque Criollo y Museo Gauchesco Ricardo Güiraldes en San Antonio de Areco",
+   "author": "Roberto Fiadone",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Parque_Criollo_y_Museo_Gauchesco_Ricardo_G%C3%BCiraldes_03.jpg"
+  },
+  {
+   "file": "/provincias/galeria/buenos-aires/04.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "turismo",
+   "caption": "Centro de Mar del Plata",
+   "alt": "Edificios del centro de Mar del Plata",
+   "author": "Tonykamo",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Mar_del_Plata-Centro-04.JPG"
+  },
+  {
+   "file": "/provincias/galeria/buenos-aires/05.webp",
+   "width": 1600,
+   "height": 900,
+   "category": "arquitectura",
+   "caption": "Palacio Municipal de La Plata",
+   "alt": "Palacio Municipal de La Plata visto desde Plaza Moreno",
+   "author": "Just a Man",
+   "license": "CC BY 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Palacio_Municipal_de_La_Plata,_desde_Plaza_Moreno.jpg"
+  }
+ ]
+}

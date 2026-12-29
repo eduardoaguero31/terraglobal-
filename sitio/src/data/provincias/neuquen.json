@@ -1,0 +1,396 @@
+{
+ "profile": {
+  "officialName": "Provincia del Neuquén",
+  "capital": {
+   "name": "Neuquén",
+   "sources": [
+    "agob-neuquen",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Cutral Có",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Patagonia",
+   "sources": [
+    "mecon-neuquen"
+   ]
+  },
+  "area": {
+   "km2": 94422,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 710814,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Neuquén",
+     "department": "Confluencia",
+     "lat": -38.9518,
+     "lng": -68.0592,
+     "georefId": "58035070"
+    },
+    {
+     "name": "Cutral Có",
+     "department": "Confluencia",
+     "lat": -38.9379,
+     "lng": -69.2294,
+     "georefId": "58035040"
+    },
+    {
+     "name": "Zapala",
+     "department": "Zapala",
+     "lat": -38.9029,
+     "lng": -70.0642,
+     "georefId": "58112040"
+    },
+    {
+     "name": "San Martín de los Andes",
+     "department": "Lácar",
+     "lat": -40.1569,
+     "lng": -71.3527,
+     "georefId": "58056010"
+    },
+    {
+     "name": "Plottier",
+     "department": "Confluencia",
+     "lat": -38.9524,
+     "lng": -68.2271,
+     "georefId": "58035100"
+    },
+    {
+     "name": "Chos Malal",
+     "department": "Chos Malal",
+     "lat": -37.3748,
+     "lng": -70.2763,
+     "georefId": "58042010"
+    },
+    {
+     "name": "Villa La Angostura",
+     "department": "Los Lagos",
+     "lat": -40.763,
+     "lng": -71.641,
+     "georefId": "58070010"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con Mendoza, al oeste con la República de Chile, al este con La Pampa y al sudeste con Río Negro.",
+   "sources": [
+    "agob-neuquen-llegar"
+   ]
+  },
+  "institutional": [
+   {
+    "name": "Origen del nombre",
+    "detail": "Toma su nombre del río homónimo, del mapudungun Newenken («correntoso») o del araucano Ñedquén («atrevido y audaz»).",
+    "sources": [
+     "agob-neuquen"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "title": "Pueblos originarios",
+    "text": "Antes de la araucanización mapuche habitaron el territorio picunches, pehuenches, puelches, huarpes, tehuelches septentrionales y huilliches. La cultura mapuche está presente en la religión, la música, las artesanías y las comidas.",
+    "sources": [
+     "agob-neuquen"
+    ]
+   },
+   {
+    "title": "Exploración y conquista",
+    "text": "Las primeras exploraciones españolas son del siglo XVI. El territorio fue escenario de la primera misión jesuita, en 1653, de la campaña militar de Juan Manuel de Rosas en 1833 y de la llamada Conquista del Desierto, dirigida por Julio A. Roca en 1879.",
+    "sources": [
+     "agob-neuquen"
+    ]
+   },
+   {
+    "title": "Patrimonio paleontológico",
+    "text": "La provincia conserva bienes paleontológicos excepcionales, como el Giganotosaurus carolinii, uno de los dinosaurios carnívoros más grandes del mundo.",
+    "sources": [
+     "agob-neuquen"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Paisajes",
+     "text": "La Ruta 40 recorre montañas, volcanes, valles, mesetas, bosques, lagos y ríos. El relieve combina la cordillera de los Andes con la meseta patagónica.",
+     "sources": [
+      "agob-neuquen"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Tiene los parques nacionales Lanín, Laguna Blanca, Los Arrayanes y Nahuel Huapi.",
+     "sources": [
+      "agob-neuquen"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "Presenta cuatro tipos de clima: húmedo en el área cordillerana al sur de Pino Hachado, nival en la alta montaña, árido de estepa en la meseta patagónica y los Andes de transición, y semiárido en el norte y el este.",
+    "sources": [
+     "agob-neuquen"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Neuquén Aero",
+     "omm": "87715",
+     "period": "1991-2020",
+     "meanAnnual": 15.3,
+     "maxMeanAnnual": 22.6,
+     "minMeanAnnual": 8.1,
+     "summerMean": 23,
+     "winterMean": 7.8,
+     "januaryMax": 32.1,
+     "julyMin": 0.5,
+     "precipitationAnnual": 212,
+     "precipitationWarm": 102,
+     "precipitationCold": 110,
+     "rainiestMonth": "octubre",
+     "driestMonth": "agosto",
+     "sources": [
+      "smn-87715"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  "economy": [
+   {
+    "title": "Hidrocarburos",
+    "text": "El sector energético genera el 39% del valor agregado provincial y el 84% de las exportaciones (datos 2018-2019). Neuquén extrae el 48% del gas natural y el 20% del petróleo del país.",
+    "sources": [
+     "mecon-neuquen",
+     "agob-neuquen"
+    ]
+   },
+   {
+    "title": "Fruticultura y vitivinicultura",
+    "text": "Junto con Río Negro forma el núcleo productivo de peras y manzanas del país; también produce vinos y frutas finas.",
+    "sources": [
+     "mecon-neuquen"
+    ]
+   },
+   {
+    "title": "Turismo",
+    "text": "El turismo de cordillera —esquí, trekking, pesca, paleontología— tiene a San Martín de los Andes como destino principal.",
+    "sources": [
+     "mecon-neuquen",
+     "agob-neuquen"
+    ]
+   },
+   {
+    "title": "Exportaciones",
+    "text": "En 2019 aportó el 0,6% del valor exportado del país. Hidrocarburos y frutas explican el 94% de las ventas, con destino a Chile (70%), Brasil, Uruguay y Estados Unidos.",
+    "sources": [
+     "mecon-neuquen"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 22, 40, 231, 234, 237 y 242",
+    "sources": [
+     "agob-neuquen-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional de Neuquén Presidente Perón",
+     "detail": "A 6 km del centro de la capital.",
+     "sources": [
+      "agob-neuquen-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Aviador Carlos Campos (Chapelco)",
+     "detail": "Entre San Martín de los Andes y Junín de los Andes.",
+     "sources": [
+      "agob-neuquen-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto de Cutral Có",
+     "sources": [
+      "agob-neuquen-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [
+    {
+     "name": "Tren del Valle",
+     "detail": "Une Neuquén con Cipolletti (Río Negro).",
+     "sources": [
+      "agob-neuquen-llegar"
+     ]
+    }
+   ],
+   "bridges": [],
+   "borderCrossings": [
+    {
+     "name": "Ocho pasos internacionales hacia Chile",
+     "detail": "Cardenal Antonio Samoré, Carirriñe, Copahue, Hua Hum, Icalma, Mamuil Malal, Pichachén y Pino Hachado.",
+     "sources": [
+      "agob-neuquen-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=neuquen",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-neuquen",
+    "title": "Provincia del Neuquén",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/neuquen",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-neuquen-llegar",
+    "title": "Cómo llegar: Neuquén",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/neuquen/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-neuquen",
+    "title": "Informe productivo provincial: Neuquén",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/36_2020_neuquen.pdf",
+    "year": "2020",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87715",
+    "title": "Normales climatológicas 1991-2020: Neuquén Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87715",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/neuquen/01.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "paisaje",
+   "caption": "Lago Lácar, San Martín de los Andes",
+   "alt": "Lago Lácar visto desde un mirador de San Martín de los Andes",
+   "author": "Marco Antonio Correa Flores",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lago_L%C3%A1car_en_San_Martin_de_los_Andes_Argentina.JPG"
+  },
+  {
+   "file": "/provincias/galeria/neuquen/02.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "paisaje",
+   "caption": "Volcán Lanín",
+   "alt": "Volcán Lanín visto en el camino desde San Martín de los Andes",
+   "author": "Falk2",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:J28_085_Volc%C3%A1n_Lan%C3%ADn.jpg"
+  },
+  {
+   "file": "/provincias/galeria/neuquen/03.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Ciudad de Neuquén",
+   "alt": "Vista de la ciudad de Neuquén",
+   "author": "miroab",
+   "license": "CC BY-SA 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:29-Ciudad_de_Neuquen.jpg"
+  },
+  {
+   "file": "/provincias/galeria/neuquen/04.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "turismo",
+   "caption": "Cerro Bayo, Villa La Angostura",
+   "alt": "Centro de esquí Cerro Bayo en Villa La Angostura",
+   "author": "Pambas73",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Villa_la_Angostura_,Argentina.JPG"
+  },
+  {
+   "file": "/provincias/galeria/neuquen/05.webp",
+   "width": 1600,
+   "height": 900,
+   "category": "patrimonio",
+   "caption": "Camino de dinosaurios en Villa El Chocón",
+   "alt": "Réplicas de dinosaurios en el acceso a Villa El Chocón",
+   "author": "Snaleah",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Acceso_a_Villa_El_Choc%C3%B3n.jpg"
+  },
+  {
+   "file": "/provincias/galeria/neuquen/06.webp",
+   "width": 1413,
+   "height": 1060,
+   "category": "paisaje",
+   "caption": "Lago y villa de Caviahue",
+   "alt": "Lago Caviahue y la villa vistos desde Copahue",
+   "author": "Andarin2",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Caviahue_from_Copahue.jpg"
+  }
+ ]
+}

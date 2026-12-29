@@ -1,0 +1,349 @@
+{
+ "profile": {
+  "officialName": "Provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+  "capital": {
+   "name": "Ushuaia",
+   "sources": [
+    "agob-tierra-del-fuego",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Río Grande",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Patagonia",
+   "sources": [
+    "agob-tierra-del-fuego",
+    "mecon-tierra-del-fuego"
+   ]
+  },
+  "area": {
+   "km2": 910324.4,
+   "note": "Superficie oficial del IGN; incluye el Sector Antártico Argentino y las islas del Atlántico Sur, por eso la densidad calculada resulta muy baja.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 185732,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Ushuaia",
+     "department": "Ushuaia",
+     "lat": -54.8074,
+     "lng": -68.3038,
+     "georefId": "94015020"
+    },
+    {
+     "name": "Río Grande",
+     "department": "Río Grande",
+     "lat": -53.7863,
+     "lng": -67.6963,
+     "georefId": "94008010"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al oeste y al sur con la República de Chile y al norte y al este con el océano Atlántico. Según la Ley 26.552, comprende la parte oriental de la isla Grande de Tierra del Fuego, la isla de los Estados, las islas Malvinas, Georgias del Sur y Sandwich del Sur, y el sector antártico entre los meridianos 25° y 74° oeste al sur del paralelo 60°.",
+   "sources": [
+    "agob-tierra-del-fuego-llegar"
+   ]
+  },
+  "provincialization": {
+   "text": "Es la provincia más joven del país: fue creada por la Ley Nacional 23.775, de abril de 1990.",
+   "sources": [
+    "mecon-tierra-del-fuego"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios",
+    "text": "Desde hace unos 10.000 años habitaron esta tierra los selknam u onas y los manneken —ambos del complejo tehuelche—, los yámanas y los alacalufes.",
+    "sources": [
+     "agob-tierra-del-fuego"
+    ]
+   },
+   {
+    "title": "Exploración y despojo",
+    "text": "Los marinos de Magallanes llegaron en 1520. La región fue escenario de la ocupación británica de las islas Malvinas en 1833 y de la matanza de los pueblos originarios entre 1880 y la década de 1920.",
+    "sources": [
+     "agob-tierra-del-fuego"
+    ]
+   },
+   {
+    "title": "Malvinas",
+    "text": "En 1982 se libró la guerra contra Gran Bretaña por la recuperación de las islas. El cementerio de Darwin es símbolo de quienes dieron la vida en ese conflicto.",
+    "sources": [
+     "agob-tierra-del-fuego"
+    ]
+   },
+   {
+    "title": "Desarrollo reciente",
+    "text": "La población y la producción crecieron a partir de una estrategia geopolítica vinculada al canal de Beagle y del régimen promocional de la Ley 19.640, que permitió la instalación de industrias.",
+    "sources": [
+     "mecon-tierra-del-fuego"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Territorio",
+     "text": "Integra la región patagónica. Sus paisajes combinan montañas, glaciares, bosques y costas.",
+     "sources": [
+      "agob-tierra-del-fuego"
+     ]
+    },
+    {
+     "title": "Antártida",
+     "text": "La Base Marambio, además de su importancia logística, es un polo de actividad científica.",
+     "sources": [
+      "agob-tierra-del-fuego"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "El clima es frío, con grandes variaciones según la altitud, la distancia al mar y la latitud. Hacia el sur llega a desierto nival en la Meseta del Polo; la zona más cálida está en el norte de la isla Grande y en las Malvinas.",
+    "sources": [
+     "agob-tierra-del-fuego"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Río Grande (BA)",
+     "omm": "87934",
+     "period": "1991-2020",
+     "meanAnnual": 5.9,
+     "maxMeanAnnual": 10.2,
+     "minMeanAnnual": 1.6,
+     "summerMean": 10.5,
+     "winterMean": 0.8,
+     "januaryMax": 16,
+     "julyMin": -3,
+     "precipitationAnnual": 326,
+     "precipitationWarm": 175,
+     "precipitationCold": 150,
+     "rainiestMonth": "diciembre",
+     "driestMonth": "octubre",
+     "sources": [
+      "smn-87934"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Datos disponibles",
+     "text": "La serie 1991-2020 de la estación Ushuaia Aero está incompleta en el SMN, por lo que se muestran los valores de Río Grande.",
+     "sources": [
+      "smn-normales",
+      "smn-87934"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Perfil productivo",
+    "text": "La provincia aporta alrededor del 1% del valor agregado del país. Sus principales actividades son la industria (21,0% del producto), el comercio (12,6%) y la explotación de minas y canteras (11,4%, sobre todo hidrocarburos). El peso de la industria se explica por el régimen promocional de la Ley 19.640.",
+    "sources": [
+     "mecon-tierra-del-fuego"
+    ]
+   },
+   {
+    "title": "Hidrocarburos y pesca",
+    "text": "Es la segunda provincia productora de gas y la principal zona de explotación offshore del país. La pesca y la acuicultura (centolla, centollón, mejillón, róbalo, entre otros) son un pilar de la economía.",
+    "sources": [
+     "agob-tierra-del-fuego"
+    ]
+   },
+   {
+    "title": "Exportaciones",
+    "text": "Las divisas provienen sobre todo de los hidrocarburos (43,0%) y la pesca (34,6%), seguidos por plásticos (15,7%) y electrónica (4,4%). Los principales destinos son Chile, Brasil, Estados Unidos y Japón.",
+    "sources": [
+     "mecon-tierra-del-fuego"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional Malvinas Argentinas (Ushuaia)",
+     "detail": "La terminal aérea más austral del mundo, a 4 km de Ushuaia.",
+     "sources": [
+      "agob-tierra-del-fuego-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Internacional Gobernador Trejo Noel (Río Grande)",
+     "detail": "A unos 5 km al noroeste del centro de Río Grande.",
+     "sources": [
+      "agob-tierra-del-fuego-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [],
+   "bridges": [],
+   "borderCrossings": [
+    {
+     "name": "San Sebastián – Porvenir",
+     "detail": "Hacia Chile.",
+     "sources": [
+      "agob-tierra-del-fuego-llegar"
+     ]
+    },
+    {
+     "name": "Río Bella Vista (ex Radman)",
+     "detail": "Hacia Chile.",
+     "sources": [
+      "agob-tierra-del-fuego-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=tierra%20del%20fuego",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-tierra-del-fuego",
+    "title": "Provincia de Tierra del Fuego, Antártida e Islas del Atlántico Sur",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/tierradelfuego",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-tierra-del-fuego-llegar",
+    "title": "Cómo llegar: Tierra del Fuego",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/tierradelfuego/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-tierra-del-fuego",
+    "title": "Informe productivo provincial: Tierra del Fuego",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/informe_productivo_del_fuego_nov_2023.pdf",
+    "year": "2023",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-normales",
+    "title": "Estadísticas climáticas de largo plazo",
+    "publisher": "Servicio Meteorológico Nacional (SMN)",
+    "url": "https://www.smn.gob.ar/estadisticas",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87934",
+    "title": "Normales climatológicas 1991-2020: Río Grande (BA)",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87934",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/tierra-del-fuego/01.webp",
+   "width": 1600,
+   "height": 1065,
+   "category": "paisaje",
+   "caption": "Lago Roca, Parque Nacional Tierra del Fuego",
+   "alt": "Lago Roca o Acigami en el Parque Nacional Tierra del Fuego",
+   "author": "Ulises Icardi",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lago_Roca_o_Acigami,_orilla_del_Parque_Nacional_Tierra_del_Fuego_(Argentina).jpg"
+  },
+  {
+   "file": "/provincias/galeria/tierra-del-fuego/02.webp",
+   "width": 1600,
+   "height": 1088,
+   "category": "paisaje",
+   "caption": "Faro Les Éclaireurs, canal Beagle",
+   "alt": "Faro Les Éclaireurs en el canal Beagle",
+   "author": "Wolfgang Fricke",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Faro_Les_%C3%89claireurs,_Beagle_Canal,_Argentina.jpg"
+  },
+  {
+   "file": "/provincias/galeria/tierra-del-fuego/03.webp",
+   "width": 1600,
+   "height": 1063,
+   "category": "turismo",
+   "caption": "Tren del Fin del Mundo",
+   "alt": "Locomotora del Tren del Fin del Mundo",
+   "author": "Mark Fischer",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Tren_del_Fin_del_Mundo.jpg"
+  },
+  {
+   "file": "/provincias/galeria/tierra-del-fuego/04.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "patrimonio",
+   "caption": "Museo Marítimo y del ex Presidio de Ushuaia",
+   "alt": "Edificio del ex Presidio de Ushuaia, hoy museo",
+   "author": "Gastón Cuello",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Museo_Maritimo_y_Ex_Presidio_de_Ushuaia_01.JPG"
+  },
+  {
+   "file": "/provincias/galeria/tierra-del-fuego/05.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Río Grande",
+   "alt": "Vista de la ciudad de Río Grande",
+   "author": "Khiari",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Grande,_Tierra_del_Fuego.JPG"
+  }
+ ]
+}

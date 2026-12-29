@@ -1,0 +1,437 @@
+{
+ "profile": {
+  "officialName": "Provincia de Santa Cruz",
+  "capital": {
+   "name": "Río Gallegos",
+   "sources": [
+    "agob-santa-cruz",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Caleta Olivia",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Patagonia",
+   "sources": [
+    "agob-santa-cruz",
+    "mecon-santa-cruz"
+   ]
+  },
+  "area": {
+   "km2": 244457.5,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 337226,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Río Gallegos",
+     "department": "Güer Aike",
+     "lat": -51.6235,
+     "lng": -69.2159,
+     "georefId": "78021040"
+    },
+    {
+     "name": "Caleta Olivia",
+     "department": "Deseado",
+     "lat": -46.4478,
+     "lng": -67.5227,
+     "georefId": "78014010"
+    },
+    {
+     "name": "Pico Truncado",
+     "department": "Deseado",
+     "lat": -46.7994,
+     "lng": -67.9579,
+     "georefId": "78014070"
+    },
+    {
+     "name": "Puerto Deseado",
+     "department": "Deseado",
+     "lat": -47.7517,
+     "lng": -65.9009,
+     "georefId": "78014080"
+    },
+    {
+     "name": "El Calafate",
+     "department": "Lago Argentino",
+     "lat": -50.338,
+     "lng": -72.2607,
+     "georefId": "78028010"
+    },
+    {
+     "name": "Las Heras",
+     "department": "Deseado",
+     "lat": -46.5413,
+     "lng": -68.9323,
+     "georefId": "78014060"
+    },
+    {
+     "name": "Perito Moreno",
+     "department": "Lago Buenos Aires",
+     "lat": -46.5938,
+     "lng": -70.9299,
+     "georefId": "78035020"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con Chubut, al este con el océano Atlántico y al oeste y al sur con la República de Chile.",
+   "sources": [
+    "agob-santa-cruz-llegar"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios",
+    "text": "Antes de la llegada de los europeos, el territorio estaba habitado por pueblos de la cultura tehuelche. La Cueva de las Manos conserva testimonios de los primeros habitantes del continente.",
+    "sources": [
+     "agob-santa-cruz"
+    ]
+   },
+   {
+    "title": "Exploración y poblamiento",
+    "text": "Las primeras incursiones españolas, en el siglo XVI, fueron exploratorias; un siglo más tarde hubo asentamientos más estables. Entre 1878 y 1920 la provincia creció con la ganadería ovina.",
+    "sources": [
+     "agob-santa-cruz"
+    ]
+   },
+   {
+    "title": "Migraciones del siglo XX",
+    "text": "Hacia 1950 grandes oleadas migratorias convirtieron a Santa Cruz en un polo de atracción ligado a la actividad minera.",
+    "sources": [
+     "agob-santa-cruz"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Glaciares y costa",
+     "text": "El glaciar Perito Moreno, rodeado de cumbres boscosas de los Andes, es su paisaje más conocido. La Ruta Azul recorre el litoral marítimo.",
+     "sources": [
+      "agob-santa-cruz"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "La provincia cuenta con siete áreas naturales protegidas.",
+     "sources": [
+      "agob-santa-cruz"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "Predomina el clima semidesierto patagónico: frío, seco y con vientos constantes procedentes del Pacífico. La temperatura promedio es de 13 °C en verano y 3 °C en invierno.",
+    "sources": [
+     "agob-santa-cruz"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Río Gallegos Aero",
+     "omm": "87925",
+     "period": "1991-2020",
+     "meanAnnual": 7.9,
+     "maxMeanAnnual": 13.2,
+     "minMeanAnnual": 2.6,
+     "summerMean": 13.2,
+     "winterMean": 2.1,
+     "januaryMax": 20,
+     "julyMin": -2.3,
+     "precipitationAnnual": 277,
+     "precipitationWarm": 154,
+     "precipitationCold": 123,
+     "rainiestMonth": "diciembre",
+     "driestMonth": "octubre",
+     "sources": [
+      "smn-87925"
+     ]
+    },
+    {
+     "name": "El Calafate Aero",
+     "omm": "87904",
+     "period": "2001-2020",
+     "meanAnnual": 7.1,
+     "maxMeanAnnual": 12.7,
+     "minMeanAnnual": 1.5,
+     "summerMean": 12.7,
+     "winterMean": 1.1,
+     "januaryMax": 19.1,
+     "julyMin": -4.4,
+     "precipitationAnnual": 161,
+     "precipitationWarm": 67,
+     "precipitationCold": 94,
+     "rainiestMonth": "mayo",
+     "driestMonth": "enero",
+     "sources": [
+      "smn-87904"
+     ]
+    },
+    {
+     "name": "Gobernador Gregores Aero",
+     "omm": "87880",
+     "period": "1995-2020",
+     "meanAnnual": 9.3,
+     "maxMeanAnnual": 14.8,
+     "minMeanAnnual": 3.8,
+     "summerMean": 15.4,
+     "winterMean": 2.5,
+     "januaryMax": 22.6,
+     "julyMin": -2.4,
+     "precipitationAnnual": 126,
+     "precipitationWarm": 61,
+     "precipitationCold": 64,
+     "rainiestMonth": "junio",
+     "driestMonth": "septiembre",
+     "sources": [
+      "smn-87880"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "El Calafate, junto a la cordillera, es más frío en invierno que Río Gallegos (mínima media de julio de -4,4 °C frente a -2,3 °C), y Gobernador Gregores, en la meseta central, es el más seco, con unos 125 mm anuales.",
+     "sources": [
+      "smn-87904",
+      "smn-87925",
+      "smn-87880"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Minería",
+    "text": "La estructura productiva tiene eje en la minería metalífera: la provincia aporta el 56% del oro y el 74% de la plata del país. En 2021 la minería generó el 71% de las divisas por exportaciones.",
+    "sources": [
+     "mecon-santa-cruz"
+    ]
+   },
+   {
+    "title": "Hidrocarburos",
+    "text": "Es la tercera provincia productora de petróleo (14% del total) y la segunda en crudo convencional (20%).",
+    "sources": [
+     "mecon-santa-cruz"
+    ]
+   },
+   {
+    "title": "Exportaciones y pesca",
+    "text": "En 2021 ocupó el 5.º lugar del ranking exportador, con el 3,0% del total nacional; tras la minería siguieron hidrocarburos (17%) y pesca (12%).",
+    "sources": [
+     "mecon-santa-cruz"
+    ]
+   },
+   {
+    "title": "Turismo",
+    "text": "Viajeros de todo el mundo visitan la Patagonia santacruceña, con el glaciar Perito Moreno como emblema.",
+    "sources": [
+     "agob-santa-cruz"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 3, 40, 281, 288 y 293",
+    "sources": [
+     "agob-santa-cruz-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional Piloto Civil Norberto Fernández (Río Gallegos)",
+     "detail": "A 8 km de la ciudad; centraliza el tránsito aéreo.",
+     "sources": [
+      "agob-santa-cruz-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Internacional Comandante Armando Tola (El Calafate)",
+     "detail": "A 23 km del centro.",
+     "sources": [
+      "agob-santa-cruz-llegar"
+     ]
+    }
+   ],
+   "ports": [
+    {
+     "name": "Puertos públicos de Caleta Paula, Puerto Deseado, San Julián, Punta Quilla y Río Gallegos",
+     "detail": "Esencialmente exportadores; Puerto Deseado opera buques de ultramar, portacontenedores, cruceros y pesqueros.",
+     "sources": [
+      "agob-santa-cruz-llegar"
+     ]
+    }
+   ],
+   "railways": [],
+   "bridges": [],
+   "borderCrossings": [
+    {
+     "name": "Trece pasos internacionales hacia Chile",
+     "detail": "Entre ellos Integración Austral, Dorotea, Laurita – Casas Viejas y Monte Dinero.",
+     "sources": [
+      "agob-santa-cruz-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=santa%20cruz",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-santa-cruz",
+    "title": "Provincia de Santa Cruz",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/santacruz",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-santa-cruz-llegar",
+    "title": "Cómo llegar: Santa Cruz",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/santacruz/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-santa-cruz",
+    "title": "Informe productivo provincial: Santa Cruz",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/informe_productivo_santa_cruz_nov_2023.pdf",
+    "year": "2023",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87925",
+    "title": "Normales climatológicas 1991-2020: Río Gallegos Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87925",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87904",
+    "title": "Normales climatológicas 1991-2020: El Calafate Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87904",
+    "year": "2001-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87880",
+    "title": "Normales climatológicas 1991-2020: Gobernador Gregores Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87880",
+    "year": "1995-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/santa-cruz/01.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "paisaje",
+   "caption": "Glaciar Perito Moreno",
+   "alt": "Frente del glaciar Perito Moreno",
+   "author": "Luca Galuzzi (Lucag)",
+   "license": "CC BY-SA 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.5",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Perito_Moreno_Glacier_Patagonia_Argentina_Luca_Galuzzi_2005.JPG"
+  },
+  {
+   "file": "/provincias/galeria/santa-cruz/02.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "patrimonio",
+   "caption": "Cueva de las Manos",
+   "alt": "Pinturas rupestres de manos en la Cueva de las Manos",
+   "author": "Hiroki Ogawa",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cueva_de_las_Manos_Argentina_-_panoramio_(7).jpg"
+  },
+  {
+   "file": "/provincias/galeria/santa-cruz/03.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "paisaje",
+   "caption": "Cerro Fitz Roy, El Chaltén",
+   "alt": "Panorámica del cerro Fitz Roy desde El Chaltén",
+   "author": "Diegoarielvega",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_Cerro_Fitz_Roy_(Chalt%C3%A9n).jpg"
+  },
+  {
+   "file": "/provincias/galeria/santa-cruz/04.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "turismo",
+   "caption": "Avenida del Libertador, El Calafate",
+   "alt": "Avenida del Libertador en El Calafate",
+   "author": "https://www.flickr.com/people/flopisubmarina/",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:El_Calafate_Village.jpg"
+  },
+  {
+   "file": "/provincias/galeria/santa-cruz/05.webp",
+   "width": 1600,
+   "height": 825,
+   "category": "paisaje",
+   "caption": "Ría Deseado",
+   "alt": "Ría Deseado en Puerto Deseado",
+   "author": "Mikelzubi",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Vista_de_la_ria_copia.jpg"
+  }
+ ]
+}

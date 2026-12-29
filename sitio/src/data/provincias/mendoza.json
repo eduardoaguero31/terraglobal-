@@ -1,0 +1,551 @@
+{
+ "profile": {
+  "officialName": "Provincia de Mendoza",
+  "capital": {
+   "name": "Mendoza",
+   "sources": [
+    "agob-mendoza",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Guaymallén",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Nuevo Cuyo",
+   "sources": [
+    "agob-mendoza"
+   ]
+  },
+  "area": {
+   "km2": 149069.2,
+   "note": "Superficie oficial publicada por el IGN. Otras publicaciones nacionales informan 148.827 km².",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 2043540,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Mendoza",
+     "department": "Capital",
+     "lat": -32.8897,
+     "lng": -68.8444,
+     "georefId": "50007010"
+    },
+    {
+     "name": "Godoy Cruz",
+     "department": "Godoy Cruz",
+     "lat": -32.9253,
+     "lng": -68.8443,
+     "georefId": "50021010"
+    },
+    {
+     "name": "Luján de Cuyo",
+     "department": "Luján de Cuyo",
+     "lat": -33.0392,
+     "lng": -68.8796,
+     "georefId": "50063090"
+    },
+    {
+     "name": "San Martín",
+     "department": "San Martín",
+     "lat": -33.0807,
+     "lng": -68.4705,
+     "georefId": "5009810002"
+    },
+    {
+     "name": "Tunuyán",
+     "department": "Tunuyán",
+     "lat": -33.5813,
+     "lng": -69.0154,
+     "georefId": "50119060"
+    },
+    {
+     "name": "San Rafael",
+     "department": "San Rafael",
+     "lat": -34.6178,
+     "lng": -68.3356,
+     "georefId": "5010521002"
+    },
+    {
+     "name": "Malargüe",
+     "department": "Malargüe",
+     "lat": -35.4684,
+     "lng": -69.5847,
+     "georefId": "50077040"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con San Juan, al este con San Luis, al sudeste con La Pampa y al sur con Neuquén. Al oeste limita con la República de Chile, con la que se comunica por cuatro pasos internacionales.",
+   "sources": [
+    "ign-limites",
+    "agob-mendoza-llegar"
+   ]
+  },
+  "institutional": [
+   {
+    "name": "Fundación de la capital",
+    "detail": "2 de marzo de 1561, por Pedro del Castillo.",
+    "sources": [
+     "conae-mendoza"
+    ]
+   },
+   {
+    "name": "Zona sísmica",
+    "detail": "La capital se ubica en una zona de alta sismicidad.",
+    "sources": [
+     "conae-mendoza"
+    ]
+   }
+  ],
+  "history": [
+   {
+    "title": "Antes de la conquista",
+    "text": "El territorio mendocino estaba poblado por puelches y pueblos de diversos linajes cuando llegaron, a mediados del siglo XVI, los conquistadores españoles provenientes del Perú.",
+    "sources": [
+     "agob-mendoza"
+    ]
+   },
+   {
+    "title": "Fundación y período colonial",
+    "text": "Pedro del Castillo fundó la ciudad el 2 de marzo de 1561 como «Ciudad de Mendoza del Nuevo Valle de la Rioja», en homenaje al gobernador de Chile, García Hurtado de Mendoza, de cuya Capitanía General dependía. Nació como estación de paso en la ruta comercial entre el Río de la Plata y Santiago de Chile. En 1776 se integró al Virreinato del Río de la Plata.",
+    "sources": [
+     "conae-mendoza",
+     "agob-mendoza"
+    ]
+   },
+   {
+    "title": "El Ejército de los Andes",
+    "text": "El aporte mendocino a la independencia fue decisivo: en el paraje El Plumerillo, José de San Martín levantó el campamento de Las Heras, donde formó el Ejército de los Andes.",
+    "sources": [
+     "agob-mendoza"
+    ]
+   },
+   {
+    "title": "El terremoto de 1861 y la ciudad nueva",
+    "text": "El terremoto del 20 de marzo de 1861 destruyó la mayor parte de la ciudad. La reconstrucción se hizo con un trazado distinto, pensado para evacuar rápido ante nuevos sismos: calles más anchas y muchas plazas. Las ruinas de San Francisco y el Museo del Área Fundacional conservan las huellas de la ciudad antigua.",
+    "sources": [
+     "conae-mendoza",
+     "mendoza-municipio-1861"
+    ]
+   },
+   {
+    "title": "Identidad vitivinícola",
+    "text": "La vitivinicultura es el rasgo económico y cultural más reconocido de la provincia, que elabora alrededor del 70% de los vinos del país y es considerada uno de los principales centros vitivinícolas del mundo.",
+    "sources": [
+     "mecon-mendoza",
+     "agob-mendoza"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Cordillera y oasis",
+     "text": "La provincia está al pie de la Cordillera de los Andes. Su población y su producción se concentran en oasis irrigados por los ríos Mendoza, Tunuyán, Atuel y Diamante. Al sur se extienden ambientes como el campo lávico de la Payunia.",
+     "sources": [
+      "conae-mendoza",
+      "mecon-mendoza"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Entre sus áreas naturales se destacan el Parque Provincial Aconcagua, el Parque Provincial Tupungato, la Reserva Natural Laguna del Diamante, la Reserva Natural Las Salinas y la Reserva de Biósfera de Ñacuñán.",
+     "sources": [
+      "mecon-mendoza"
+     ]
+    }
+   ],
+   "altitude": [
+    {
+     "place": "Cerro Aconcagua",
+     "meters": 6961,
+     "detail": "La cumbre más alta de la Argentina.",
+     "sources": [
+      "ign-alturas"
+     ]
+    },
+    {
+     "place": "Cerro Tupungato",
+     "meters": 6564,
+     "sources": [
+      "ign-alturas"
+     ]
+    },
+    {
+     "place": "Ciudad de Mendoza",
+     "meters": 750,
+     "detail": "Poco más de 750 m sobre el nivel del mar, en una zona llana al pie de la cordillera.",
+     "sources": [
+      "conae-mendoza"
+     ]
+    }
+   ]
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "El clima es continental semiárido, con veranos muy secos e inviernos más húmedos. En la montaña y el piedemonte nieva en abundancia en invierno. La orientación y la altura de la cordillera favorecen el viento Zonda, más intenso en agosto y septiembre.",
+    "sources": [
+     "agob-mendoza"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Mendoza Aero",
+     "omm": "87418",
+     "period": "1991-2020",
+     "meanAnnual": 17.7,
+     "maxMeanAnnual": 24.4,
+     "minMeanAnnual": 11.1,
+     "summerMean": 25.2,
+     "winterMean": 9.8,
+     "januaryMax": 32.8,
+     "julyMin": 2,
+     "precipitationAnnual": 238,
+     "precipitationWarm": 178,
+     "precipitationCold": 60,
+     "rainiestMonth": "enero",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87418"
+     ]
+    },
+    {
+     "name": "San Rafael Aero",
+     "omm": "87509",
+     "period": "1991-2020",
+     "meanAnnual": 16,
+     "maxMeanAnnual": 23.6,
+     "minMeanAnnual": 8.4,
+     "summerMean": 22.9,
+     "winterMean": 9.1,
+     "januaryMax": 31.8,
+     "julyMin": 0.8,
+     "precipitationAnnual": 363,
+     "precipitationWarm": 261,
+     "precipitationCold": 102,
+     "rainiestMonth": "enero",
+     "driestMonth": "junio",
+     "sources": [
+      "smn-87509"
+     ]
+    },
+    {
+     "name": "Malargüe Aero",
+     "omm": "87506",
+     "period": "1991-2020",
+     "meanAnnual": 12.5,
+     "maxMeanAnnual": 20.4,
+     "minMeanAnnual": 4.7,
+     "summerMean": 19.3,
+     "winterMean": 5.7,
+     "januaryMax": 29.1,
+     "julyMin": -2.3,
+     "precipitationAnnual": 321,
+     "precipitationWarm": 158,
+     "precipitationCold": 163,
+     "rainiestMonth": "junio",
+     "driestMonth": "septiembre",
+     "sources": [
+      "smn-87506"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "De norte a sur el clima se vuelve más frío: la temperatura media anual baja de 17,7 °C en Mendoza a 12,5 °C en Malargüe, donde la mínima media de julio es bajo cero. En el norte las lluvias se concentran en verano; en Malargüe se reparten casi por igual entre el semestre frío y el cálido.",
+     "sources": [
+      "smn-87418",
+      "smn-87506"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Vitivinicultura",
+    "text": "Mendoza es la principal provincia elaboradora de vino del país, con alrededor del 70% de los vinos nacionales. En 2018 elaboró 13,2 millones de hectolitros (11 millones de vino y 2,3 millones de mosto) y sus exportaciones del sector llegaron a US$ 828 millones. La actividad se organiza en cinco zonas: Norte, Centro o Alta del Río Mendoza, Este, Valle de Uco y Sur.",
+    "sources": [
+     "mecon-mendoza",
+     "agob-mendoza"
+    ]
+   },
+   {
+    "title": "Hidrocarburos y minería",
+    "text": "En Mendoza se extrae el 15% del petróleo del país y el 4% del gas natural (datos de 2018). También se explotan hierro, uranio, manganeso, talco, bentonita y rocas de aplicación.",
+    "sources": [
+     "mecon-mendoza",
+     "agob-mendoza"
+    ]
+   },
+   {
+    "title": "Fruticultura, olivicultura y horticultura",
+    "text": "Concentra más del 80% del cultivo de frutas de carozo del país (ciruela y durazno, entre otras). Es la segunda provincia olivícola por superficie, después de La Rioja, y la segunda productora de hortalizas, con el 14% de la superficie hortícola nacional; el ajo fresco lidera sus exportaciones hortícolas.",
+    "sources": [
+     "mecon-mendoza"
+    ]
+   },
+   {
+    "title": "Turismo",
+    "text": "El turismo combina paisaje, montaña y enoturismo: el Aconcagua, las rutas sanmartinianas, las bodegas, el turismo aventura y las fiestas populares. En 2018 la provincia contaba con 857 establecimientos y 45.460 plazas de alojamiento.",
+    "sources": [
+     "mecon-mendoza",
+     "agob-mendoza"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 7, 40, 142, 143, 144, 145, 146, 149, 153 y 188",
+    "detail": "Además de la red de rutas provinciales.",
+    "sources": [
+     "agob-mendoza-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional Gobernador Francisco Gabrielli (El Plumerillo)",
+     "detail": "A 11 km de la ciudad de Mendoza, en el departamento de Las Heras.",
+     "sources": [
+      "agob-mendoza-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Comodoro Ricardo Salomón (Malargüe)",
+     "detail": "A 1 km al sur de Malargüe; presta servicio a la zona turística de Las Leñas.",
+     "sources": [
+      "agob-mendoza-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [],
+   "bridges": [],
+   "borderCrossings": [
+    {
+     "name": "Cristo Redentor",
+     "detail": "Hacia Chile.",
+     "sources": [
+      "agob-mendoza-llegar"
+     ]
+    },
+    {
+     "name": "Pehuenche",
+     "detail": "Hacia Chile.",
+     "sources": [
+      "agob-mendoza-llegar"
+     ]
+    },
+    {
+     "name": "Portillo de Piuquenes",
+     "detail": "Hacia Chile.",
+     "sources": [
+      "agob-mendoza-llegar"
+     ]
+    },
+    {
+     "name": "Vergara",
+     "detail": "Hacia Chile.",
+     "sources": [
+      "agob-mendoza-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "ign-alturas",
+    "title": "Máximas alturas",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/MaximasAlturas",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "ign-limites",
+    "title": "Límites provinciales (capa ign:provincia)",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://wms.ign.gob.ar/geoserver/ows?service=WFS&request=GetCapabilities",
+    "accessed": "2026-11-27",
+    "note": "Límites interprovinciales verificados sobre la geometría oficial."
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=mendoza",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-mendoza",
+    "title": "Provincia de Mendoza",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/mendoza",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-mendoza-llegar",
+    "title": "Cómo llegar a Mendoza",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/mendoza/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "conae-mendoza",
+    "title": "Ciudad de Mendoza y Gran Mendoza – CBERS 4 PANMUX",
+    "publisher": "Comisión Nacional de Actividades Espaciales (CONAE)",
+    "url": "https://www.argentina.gob.ar/ciencia/conae/educacion-y-formacion-masiva/materiales-educativos/ciudad-de-mendoza-y-gran-mendoza-cbers-4-panmux-19-de-marzo-de-2015",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mendoza-municipio-1861",
+    "title": "A 165 años del terremoto que cambió la historia",
+    "publisher": "Municipalidad de la Ciudad de Mendoza",
+    "url": "https://prensa.ciudaddemendoza.gob.ar/2026/03/20/a-165-anos-del-terremoto-que-cambio-la-historia-la-ciudad-honra-su-memoria-y-preserva-las-huellas-de-la-metropoli-perdida/",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-mendoza",
+    "title": "Informe productivo provincial: Mendoza (año 4, n.º 34)",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/34_2019_mendoza.pdf",
+    "year": "2019",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87418",
+    "title": "Normales climatológicas 1991-2020: Mendoza Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87418",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87509",
+    "title": "Normales climatológicas 1991-2020: San Rafael Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87509",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87506",
+    "title": "Normales climatológicas 1991-2020: Malargüe Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87506",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/mendoza/01.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "paisaje",
+   "caption": "Cerro Aconcagua desde el Parque Provincial Aconcagua",
+   "alt": "Cerro Aconcagua nevado visto desde la entrada del Parque Provincial Aconcagua",
+   "author": "Mariordo Mario Roberto Duran Ortiz",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Aconcagua_13.JPG"
+  },
+  {
+   "file": "/provincias/galeria/mendoza/02.webp",
+   "width": 1600,
+   "height": 965,
+   "category": "ciudad",
+   "caption": "Plaza Independencia, Mendoza",
+   "alt": "Plaza Independencia, la plaza central de la ciudad de Mendoza",
+   "author": "Itsmemarttin",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_Independencia._The_biggest_one_in_Mendoza..JPG"
+  },
+  {
+   "file": "/provincias/galeria/mendoza/03.webp",
+   "width": 800,
+   "height": 1200,
+   "category": "patrimonio",
+   "caption": "Ruinas del templo de San Francisco",
+   "alt": "Ruinas del templo de San Francisco, en el área fundacional de Mendoza",
+   "author": "Noelia Brancello",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ruinas_del_Templo_de_San_Francisco.JPG"
+  },
+  {
+   "file": "/provincias/galeria/mendoza/04.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "turismo",
+   "caption": "Puente del Inca",
+   "alt": "Formación natural del Puente del Inca sobre el río Las Cuevas",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puente_del_Inca_01.jpg"
+  },
+  {
+   "file": "/provincias/galeria/mendoza/05.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "produccion",
+   "caption": "Viñedo en Tunuyán, Valle de Uco",
+   "alt": "Hileras de viñedo en Tunuyán, en el Valle de Uco",
+   "author": "Analía Fiocca Solimei",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ma%C3%B1anas_mendocinas.JPG"
+  },
+  {
+   "file": "/provincias/galeria/mendoza/06.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "arquitectura",
+   "caption": "Bodegas y viñedos Arizu",
+   "alt": "Edificio histórico de Bodegas y Viñedos Arizu",
+   "author": "Noelia Brancello",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Bodegas_y_vi%C3%B1edos_Arizu.JPG"
+  }
+ ]
+}

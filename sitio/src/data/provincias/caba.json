@@ -1,0 +1,417 @@
+{
+ "profile": {
+  "officialName": "Ciudad Autónoma de Buenos Aires",
+  "capital": {
+   "name": "Capital Federal de la República Argentina",
+   "sources": [
+    "agob-caba",
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Región Centro y Buenos Aires (agrupamiento del Ministerio de Economía); Área Metropolitana de Buenos Aires",
+   "sources": [
+    "mecon-buenos-aires",
+    "mecon-caba"
+   ]
+  },
+  "area": {
+   "km2": 205.9,
+   "note": "Superficie oficial publicada por el IGN. Otras publicaciones nacionales informan 200 km².",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 3121707,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Palermo",
+     "department": "Comuna 14",
+     "lat": -34.5812,
+     "lng": -58.421,
+     "georefId": "0209801001"
+    },
+    {
+     "name": "Belgrano",
+     "department": "Comuna 13",
+     "lat": -34.5621,
+     "lng": -58.4566,
+     "georefId": "0209101001"
+    },
+    {
+     "name": "Caballito",
+     "department": "Comuna 6",
+     "lat": -34.6163,
+     "lng": -58.4406,
+     "georefId": "0204201001"
+    },
+    {
+     "name": "San Telmo",
+     "department": "Comuna 1",
+     "lat": -34.6205,
+     "lng": -58.3717,
+     "georefId": "0200701006"
+    },
+    {
+     "name": "Boca",
+     "department": "Comuna 4",
+     "lat": -34.6321,
+     "lng": -58.3608,
+     "georefId": "0202801002"
+    },
+    {
+     "name": "Flores",
+     "department": "Comuna 7",
+     "lat": -34.6285,
+     "lng": -58.4637,
+     "georefId": "0204901001"
+    },
+    {
+     "name": "Villa Urquiza",
+     "department": "Comuna 12",
+     "lat": -34.5721,
+     "lng": -58.4893,
+     "georefId": "0208401004"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte y al oeste con la provincia de Buenos Aires y el Río de la Plata; al este, con el Río de la Plata, y al sur, con la provincia de Buenos Aires.",
+   "sources": [
+    "agob-caba-llegar"
+   ]
+  },
+  "provincialization": {
+   "text": "Es Capital Federal del país desde 1880 y adquirió su estatus autónomo en 1994.",
+   "sources": [
+    "agob-caba"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Fundación",
+    "text": "El territorio, habitado por tehuelches y querandíes, vio llegar a los conquistadores españoles en el siglo XVI. Tras el intento fallido de Pedro de Mendoza en 1536, Juan de Garay fundó la ciudad en 1580.",
+    "sources": [
+     "agob-caba"
+    ]
+   },
+   {
+    "title": "Hechos históricos",
+    "text": "Fue escenario de la resistencia a las invasiones inglesas y del movimiento emancipador iniciado en mayo de 1810.",
+    "sources": [
+     "agob-caba"
+    ]
+   },
+   {
+    "title": "Inmigración",
+    "text": "Fue la puerta de entrada de los inmigrantes que poblaron el país en la segunda mitad del siglo XIX y principios del XX, y luego recibió a quienes llegaban del interior en busca de un futuro.",
+    "sources": [
+     "agob-caba"
+    ]
+   },
+   {
+    "title": "Capital y autonomía",
+    "text": "Es Capital Federal desde 1880 y obtuvo su autonomía en 1994.",
+    "sources": [
+     "agob-caba"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Territorio",
+     "text": "Ciudad sobre el Río de la Plata. La Reserva Ecológica, de unas 350 hectáreas, concentra la mayor biodiversidad de la ciudad.",
+     "sources": [
+      "agob-caba",
+      "agob-caba-llegar"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "Veranos cálidos e inviernos frescos, con amplitud térmica moderada. Las lluvias son más abundantes en verano.",
+    "sources": [
+     "agob-caba"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Buenos Aires",
+     "omm": "87585",
+     "period": "1991-2020",
+     "meanAnnual": 18.4,
+     "maxMeanAnnual": 23,
+     "minMeanAnnual": 13.8,
+     "summerMean": 24.3,
+     "winterMean": 12.4,
+     "januaryMax": 30.1,
+     "julyMin": 7.5,
+     "precipitationAnnual": 1258,
+     "precipitationWarm": 747,
+     "precipitationCold": 511,
+     "rainiestMonth": "enero",
+     "driestMonth": "junio",
+     "sources": [
+      "smn-87585"
+     ]
+    },
+    {
+     "name": "Aeroparque Buenos Aires",
+     "omm": "87582",
+     "period": "1991-2020",
+     "meanAnnual": 18.2,
+     "maxMeanAnnual": 21.6,
+     "minMeanAnnual": 14.7,
+     "summerMean": 23.9,
+     "winterMean": 12.3,
+     "januaryMax": 28.4,
+     "julyMin": 8.4,
+     "precipitationAnnual": 1107,
+     "precipitationWarm": 662,
+     "precipitationCold": 445,
+     "rainiestMonth": "enero",
+     "driestMonth": "junio",
+     "sources": [
+      "smn-87582"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  "economy": [
+   {
+    "title": "Servicios",
+    "text": "Los servicios son el principal sector: en 2016 generaron más del 84% del producto de la ciudad. Se destacan los servicios inmobiliarios y empresariales, el comercio y la intermediación financiera.",
+    "sources": [
+     "mecon-caba"
+    ]
+   },
+   {
+    "title": "Industria farmacéutica",
+    "text": "La industria farmacéutica representa el 27% de la industria manufacturera de la ciudad. En 2017 sus exportaciones alcanzaron US$ 188,2 millones, el 20% del total del país.",
+    "sources": [
+     "mecon-caba"
+    ]
+   },
+   {
+    "title": "Turismo y cultura",
+    "text": "Es una de las principales puertas de entrada del turismo internacional; el Teatro Colón y el tango forman parte de su identidad.",
+    "sources": [
+     "mecon-caba",
+     "agob-caba"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 1, 3, 7 y 9",
+    "sources": [
+     "agob-caba-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeroparque Jorge Newbery",
+     "detail": "A 2 km del centro; vuelos de cabotaje e internacionales hacia y desde Uruguay.",
+     "sources": [
+      "agob-caba-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuertos de Ezeiza y El Palomar",
+     "detail": "A 22 km y 33,2 km del centro, respectivamente.",
+     "sources": [
+      "agob-caba-llegar"
+     ]
+    }
+   ],
+   "ports": [
+    {
+     "name": "Terminal de cruceros Benito Quinquela Martín",
+     "sources": [
+      "agob-caba-llegar"
+     ]
+    },
+    {
+     "name": "Ferries desde Uruguay",
+     "detail": "Medio más frecuente de llegada desde Uruguay.",
+     "sources": [
+      "agob-caba-llegar"
+     ]
+    }
+   ],
+   "railways": [
+    {
+     "name": "Trenes de larga distancia de Trenes Argentinos y seis líneas suburbanas del área metropolitana",
+     "sources": [
+      "agob-caba-llegar"
+     ]
+    }
+   ],
+   "bridges": [],
+   "borderCrossings": []
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=caba",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-caba",
+    "title": "Ciudad Autónoma de Buenos Aires",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/caba",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-caba-llegar",
+    "title": "Cómo llegar: Ciudad Autónoma de Buenos Aires",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/caba/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-caba",
+    "title": "Informe productivo provincial: Ciudad Autónoma de Buenos Aires",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/26_2018_caba.pdf",
+    "year": "2018",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-buenos-aires",
+    "title": "Informe productivo provincial: Buenos Aires",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/35_2020_buenos_aires.pdf",
+    "year": "2020",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87585",
+    "title": "Normales climatológicas 1991-2020: Buenos Aires",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87585",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87582",
+    "title": "Normales climatológicas 1991-2020: Aeroparque Buenos Aires",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87582",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/caba/01.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Obelisco y avenida 9 de Julio",
+   "alt": "Obelisco de Buenos Aires visto desde la avenida 9 de Julio",
+   "author": "Horacio Cambeiro",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Obelisco_de_Buenos_Aires_visto_desde_Avenida_9_de_Julio_y_Lavalle.jpg"
+  },
+  {
+   "file": "/provincias/galeria/caba/02.webp",
+   "width": 1500,
+   "height": 1200,
+   "category": "patrimonio",
+   "caption": "Cabildo de Buenos Aires",
+   "alt": "Fachada del Cabildo de Buenos Aires",
+   "author": "Fernando",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabildo_de_Buenos_Aires_2023.jpg"
+  },
+  {
+   "file": "/provincias/galeria/caba/03.webp",
+   "width": 1600,
+   "height": 1143,
+   "category": "arquitectura",
+   "caption": "Teatro Colón",
+   "alt": "Fachada principal del Teatro Colón",
+   "author": "EEJCC",
+   "license": "CC0",
+   "licenseUrl": "http://creativecommons.org/publicdomain/zero/1.0/deed.en",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Fachada_del_Teatro_Col%C3%B3n_en_Buenos_Aires,_Argentina.jpg"
+  },
+  {
+   "file": "/provincias/galeria/caba/04.webp",
+   "width": 1600,
+   "height": 1066,
+   "category": "turismo",
+   "caption": "Caminito, La Boca",
+   "alt": "Casas de colores en el pasaje Caminito, en La Boca",
+   "author": "Luis Argerich from Buenos Aires, Argentina",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Buenos_Aires_-_La_Boca_-_Caminito_-_200807i.jpg"
+  },
+  {
+   "file": "/provincias/galeria/caba/05.webp",
+   "width": 1600,
+   "height": 1155,
+   "category": "paisaje",
+   "caption": "Reserva Ecológica Costanera Sur",
+   "alt": "Vegetación y lagunas de la Reserva Ecológica Costanera Sur",
+   "author": "Roberto Fiadone",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Reserva_Ecol%C3%B3gica_Costanera_Sur,_04.jpg"
+  },
+  {
+   "file": "/provincias/galeria/caba/06.webp",
+   "width": 1600,
+   "height": 406,
+   "category": "ciudad",
+   "caption": "Puerto Madero",
+   "alt": "Diques y edificios de Puerto Madero al atardecer",
+   "author": "Martin St-Amant (S23678)",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:193_-_Buenos_Aires_-_Puerto_Madero_-_Janvier_2010.jpg"
+  }
+ ]
+}

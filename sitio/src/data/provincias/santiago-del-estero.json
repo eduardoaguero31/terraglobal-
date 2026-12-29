@@ -1,0 +1,374 @@
+{
+ "profile": {
+  "officialName": "Provincia de Santiago del Estero",
+  "capital": {
+   "name": "Santiago del Estero",
+   "sources": [
+    "agob-santiago-del-estero",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "La Banda",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Noroeste argentino (NOA)",
+   "sources": [
+    "mecon-santiago-del-estero"
+   ]
+  },
+  "area": {
+   "km2": 136934.3,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 1060906,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Santiago del Estero",
+     "department": "Capital",
+     "lat": -27.7877,
+     "lng": -64.2597,
+     "georefId": "86049110"
+    },
+    {
+     "name": "La Banda",
+     "department": "Banda",
+     "lat": -27.7307,
+     "lng": -64.2434,
+     "georefId": "86035090"
+    },
+    {
+     "name": "Termas de Río Hondo",
+     "department": "Río Hondo",
+     "lat": -27.4986,
+     "lng": -64.8607,
+     "georefId": "86147130"
+    },
+    {
+     "name": "Añatuya",
+     "department": "General Taboada",
+     "lat": -28.4602,
+     "lng": -62.8335,
+     "georefId": "86077010"
+    },
+    {
+     "name": "Frías",
+     "department": "Choya",
+     "lat": -28.6375,
+     "lng": -65.1287,
+     "georefId": "86063040"
+    },
+    {
+     "name": "Quimili",
+     "department": "Moreno",
+     "lat": -27.6447,
+     "lng": -62.4174,
+     "georefId": "86119100"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con Salta y Chaco, al oeste con Catamarca y Tucumán, al este con Chaco y Santa Fe y al sur con Córdoba.",
+   "sources": [
+    "agob-santiago-del-estero-llegar"
+   ]
+  },
+  "provincialization": {
+   "text": "Obtuvo su autonomía en 1820, al separarse de la Gobernación de Tucumán.",
+   "sources": [
+    "agob-santiago-del-estero"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios",
+    "text": "El territorio estaba habitado por toconotés, lules, vilelas, mocovíes y sanavirones.",
+    "sources": [
+     "agob-santiago-del-estero"
+    ]
+   },
+   {
+    "title": "La ciudad más antigua",
+    "text": "Los conquistadores españoles llegaron en la primera mitad del siglo XVI y Juan Núñez de Prado fundó la capital, que llegó a ser la ciudad más antigua del país.",
+    "sources": [
+     "agob-santiago-del-estero"
+    ]
+   },
+   {
+    "title": "Autonomía y federalismo",
+    "text": "En 1820 la provincia se separó de la Gobernación de Tucumán a instancias de Juan Felipe Ibarra, figura del ideario federal.",
+    "sources": [
+     "agob-santiago-del-estero"
+    ]
+   },
+   {
+    "title": "Tradiciones",
+    "text": "La Marcha de los Bombos se celebra en cada aniversario de la capital.",
+    "sources": [
+     "agob-santiago-del-estero"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Termas y bosques",
+     "text": "Termas de Río Hondo concentra el mayor número de pozos termales de Latinoamérica. Los bosques provinciales producen el mayor volumen de madera del país.",
+     "sources": [
+      "agob-santiago-del-estero"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Tiene el Parque Nacional Copo, en Pampa de los Guanacos.",
+     "sources": [
+      "agob-santiago-del-estero"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "Predomina el clima semitropical continental con estación seca: temperaturas extremas, lluvias abundantes en verano e inviernos fríos con marcada amplitud térmica diaria.",
+    "sources": [
+     "agob-santiago-del-estero"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Santiago del Estero Aero",
+     "omm": "87129",
+     "period": "1991-2020",
+     "meanAnnual": 21.1,
+     "maxMeanAnnual": 28.2,
+     "minMeanAnnual": 14.1,
+     "summerMean": 27,
+     "winterMean": 14.2,
+     "januaryMax": 34.2,
+     "julyMin": 4.9,
+     "precipitationAnnual": 652,
+     "precipitationWarm": 572,
+     "precipitationCold": 80,
+     "rainiestMonth": "enero",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87129"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Estacionalidad",
+     "text": "En la capital casi toda la lluvia cae entre octubre y marzo; el semestre frío es muy seco.",
+     "sources": [
+      "smn-87129"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Agricultura",
+    "text": "Junto con Chaco, es la provincia extrapampeana con mayor superficie de cereales y oleaginosas. En la campaña 2017/18 se sembraron 732.000 hectáreas de maíz y 534.000 de trigo; también se cultivan algodón, soja, sorgo y hortalizas.",
+    "sources": [
+     "mecon-santiago-del-estero",
+     "agob-santiago-del-estero"
+    ]
+   },
+   {
+    "title": "Forestal",
+    "text": "Los bosques santiagueños producen el mayor volumen de madera del país.",
+    "sources": [
+     "agob-santiago-del-estero"
+    ]
+   },
+   {
+    "title": "Turismo y cultura",
+    "text": "Las termas de Río Hondo y el Centro Cultural del Bicentenario, el complejo cultural más importante del norte argentino, atraen visitantes.",
+    "sources": [
+     "agob-santiago-del-estero"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 9, 16, 34, 64, 89, 98 y 157",
+    "sources": [
+     "agob-santiago-del-estero-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Madre de Ciudades",
+     "detail": "A 6 km de la capital.",
+     "sources": [
+      "agob-santiago-del-estero-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Internacional Termas de Río Hondo",
+     "sources": [
+      "agob-santiago-del-estero-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [
+    {
+     "name": "Buenos Aires – Tucumán",
+     "detail": "Con paradas en Pinto, Colonia Dora y La Banda.",
+     "sources": [
+      "agob-santiago-del-estero-llegar"
+     ]
+    },
+    {
+     "name": "Tren al Desarrollo",
+     "detail": "Tren urbano que une la capital con La Banda.",
+     "sources": [
+      "agob-santiago-del-estero-llegar"
+     ]
+    }
+   ],
+   "bridges": [],
+   "borderCrossings": []
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=santiago%20del%20estero",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-santiago-del-estero",
+    "title": "Provincia de Santiago del Estero",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/santiago",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-santiago-del-estero-llegar",
+    "title": "Cómo llegar: Santiago del Estero",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/santiago-del-estero/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-santiago-del-estero",
+    "title": "Informe productivo provincial: Santiago del Estero",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/33_2019_santiago_del_estero.pdf",
+    "year": "2019",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87129",
+    "title": "Normales climatológicas 1991-2020: Santiago del Estero Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87129",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/santiago-del-estero/01.webp",
+   "width": 1509,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Catedral de Santiago del Estero",
+   "alt": "Fachada de la Catedral de Santiago del Estero",
+   "author": "Gergas",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catedral_de_Santiago_del_Estero_(fachada).jpg"
+  },
+  {
+   "file": "/provincias/galeria/santiago-del-estero/02.webp",
+   "width": 1600,
+   "height": 1199,
+   "category": "turismo",
+   "caption": "Costanera de Termas de Río Hondo",
+   "alt": "Costanera de Termas de Río Hondo",
+   "author": "Dario Alpern",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Costanera_de_Termas_de_R%C3%ADo_Hondo_3.jpg"
+  },
+  {
+   "file": "/provincias/galeria/santiago-del-estero/03.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "patrimonio",
+   "caption": "Centro Cultural del Bicentenario",
+   "alt": "Fachada del Centro Cultural del Bicentenario en Santiago del Estero",
+   "author": "Gergas",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:CCB_Santiago_del_Estero_2.JPG"
+  },
+  {
+   "file": "/provincias/galeria/santiago-del-estero/04.webp",
+   "width": 1600,
+   "height": 373,
+   "category": "turismo",
+   "caption": "Embalse de Río Hondo",
+   "alt": "Panorámica del embalse de Río Hondo",
+   "author": "Pertile",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Panor%C3%A1mica_del_embalse_de_R%C3%ADo_Hondo.JPG"
+  },
+  {
+   "file": "/provincias/galeria/santiago-del-estero/05.webp",
+   "width": 1600,
+   "height": 1199,
+   "category": "ciudad",
+   "caption": "Puente Santiago del Estero – La Banda",
+   "alt": "Puente carretero entre Santiago del Estero y La Banda",
+   "author": "Dario Alpern",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Puente_carretero_Santiago_del_Estero_-_La_Banda_4.jpg"
+  }
+ ]
+}

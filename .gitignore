@@ -1,0 +1,25 @@
+# Dependencias y compilaciones (se regeneran con npm install / npm run build)
+node_modules/
+.next/
+sitio/out/
+*.tsbuildinfo
+
+# Zips listos para subir a Hostinger
+entregas/
+
+# Sitio original descargado de Hostinger y PDF del cliente: quedan solo en la computadora
+referencia/
+
+# Archivos generados al analizar el sitio compilado (se regeneran con los scripts de tools/analisis)
+tools/analisis/legible/
+tools/analisis/modulos/
+tools/analisis/rsc-*.txt
+
+# Configuración local de la app de Claude (tiene rutas de esta computadora)
+.claude/
+
+# Varios
+.env*
+*.log
+.DS_Store
+Thumbs.db

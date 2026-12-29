@@ -1,0 +1,428 @@
+{
+ "profile": {
+  "officialName": "Provincia de Salta",
+  "capital": {
+   "name": "Salta",
+   "sources": [
+    "agob-salta",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "San Ramón de la Nueva Orán",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Noroeste argentino (NOA)",
+   "sources": [
+    "agob-salta",
+    "mecon-salta"
+   ]
+  },
+  "area": {
+   "km2": 155340.5,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 1441351,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Salta",
+     "department": "Capital",
+     "lat": -24.7832,
+     "lng": -65.4103,
+     "georefId": "6602805003"
+    },
+    {
+     "name": "San Ramón de la Nueva Orán",
+     "department": "Orán",
+     "lat": -23.1361,
+     "lng": -64.3229,
+     "georefId": "66126070"
+    },
+    {
+     "name": "Tartagal",
+     "department": "General José de San Martín",
+     "lat": -22.5168,
+     "lng": -63.8056,
+     "georefId": "66056220"
+    },
+    {
+     "name": "General Güemes",
+     "department": "General Güemes",
+     "lat": -24.6744,
+     "lng": -65.0466,
+     "georefId": "66049040"
+    },
+    {
+     "name": "San José de Metán (Est. Metán)",
+     "department": "Metán",
+     "lat": -25.4971,
+     "lng": -64.9711,
+     "georefId": "66112040"
+    },
+    {
+     "name": "Cafayate",
+     "department": "Cafayate",
+     "lat": -26.073,
+     "lng": -65.976,
+     "georefId": "66021010"
+    },
+    {
+     "name": "Rosario de la Frontera",
+     "department": "Rosario de la Frontera",
+     "lat": -25.7986,
+     "lng": -64.9739,
+     "georefId": "66140050"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con Jujuy y la República de Bolivia; al oeste con la República de Chile; al este con Chaco, Formosa y la República del Paraguay, y al sur con Santiago del Estero, Tucumán y Catamarca.",
+   "sources": [
+    "agob-salta-llegar"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios",
+    "text": "El territorio estaba y está habitado por atacamas y calchaquíes.",
+    "sources": [
+     "agob-salta"
+    ]
+   },
+   {
+    "title": "Bastión de la Independencia",
+    "text": "Salta fue invadida varias veces por los realistas, a quienes Martín Miguel de Güemes opuso férrea resistencia. Con la batalla de Salta, en 1813, Belgrano logró liberar todo el NOA.",
+    "sources": [
+     "agob-salta"
+    ]
+   },
+   {
+    "title": "Fe y tradición",
+    "text": "La procesión del Señor y la Virgen del Milagro es el acto de fe más importante de la provincia. El Museo Güemes recorre la vida del general.",
+    "sources": [
+     "agob-salta"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Relieve diverso",
+     "text": "La multiplicidad del relieve —el este, el altiplano y los valles, quebradas y sierras— explica la variedad de climas.",
+     "sources": [
+      "agob-salta"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Tiene los parques nacionales Baritú, El Rey y Los Cardones.",
+     "sources": [
+      "agob-salta"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "Aunque está en zona tropical, el clima es cálido con variaciones marcadas según el relieve: semiárido con estación seca en el este, oscilaciones térmicas bruscas y pocas lluvias en el altiplano, y un clima más benigno en valles, quebradas y sierras.",
+    "sources": [
+     "agob-salta"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Salta Aero",
+     "omm": "87047",
+     "period": "1991-2020",
+     "meanAnnual": 17.6,
+     "maxMeanAnnual": 24.4,
+     "minMeanAnnual": 10.9,
+     "summerMean": 21.9,
+     "winterMean": 12.4,
+     "januaryMax": 27.7,
+     "julyMin": 2.9,
+     "precipitationAnnual": 738,
+     "precipitationWarm": 673,
+     "precipitationCold": 65,
+     "rainiestMonth": "enero",
+     "driestMonth": "agosto",
+     "sources": [
+      "smn-87047"
+     ]
+    },
+    {
+     "name": "Orán Aero",
+     "omm": "87016",
+     "period": "1994-2020",
+     "meanAnnual": 22.6,
+     "maxMeanAnnual": 28.4,
+     "minMeanAnnual": 16.8,
+     "summerMean": 26.9,
+     "winterMean": 17,
+     "januaryMax": 32.8,
+     "julyMin": 9.6,
+     "precipitationAnnual": 968,
+     "precipitationWarm": 856,
+     "precipitationCold": 112,
+     "rainiestMonth": "enero",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87016"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "Orán, en el norte, es más cálida y lluviosa que la capital: 22,6 °C de media anual y unos 970 mm, frente a 17,6 °C y unos 740 mm. En ambas, casi toda la lluvia cae entre octubre y marzo.",
+     "sources": [
+      "smn-87016",
+      "smn-87047"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Perfil productivo",
+    "text": "Salta aporta alrededor del 1,8% del valor agregado del país y, junto con Tucumán, es la provincia de mayor desarrollo relativo del NOA. Su estructura combina cultivos agrícolas, minería e hidrocarburos, estos últimos con menor peso en los últimos años.",
+    "sources": [
+     "mecon-salta"
+    ]
+   },
+   {
+    "title": "Agro y agroindustria",
+    "text": "Se destacan el azúcar, las legumbres (poroto), el maíz y la soja, los cítricos y frutas tropicales, el tabaco y los vinos de altura.",
+    "sources": [
+     "mecon-salta",
+     "agob-salta"
+    ]
+   },
+   {
+    "title": "Turismo",
+    "text": "Es la principal provincia turística del NOA y su capital es la base del movimiento turístico de la región.",
+    "sources": [
+     "mecon-salta"
+    ]
+   },
+   {
+    "title": "Exportaciones",
+    "text": "En 2020 aportó el 1,7% del valor exportado del país (10.º puesto). Legumbres, cereales y tabaco explican el 70% de las ventas.",
+    "sources": [
+     "mecon-salta"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional Martín Miguel de Güemes",
+     "detail": "Concentra casi todo el tráfico aéreo.",
+     "sources": [
+      "agob-salta-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Enrique Mosconi (Tartagal)",
+     "detail": "Sin vuelos comerciales.",
+     "sources": [
+      "agob-salta-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [
+    {
+     "name": "Servicio regional Salta – Güemes",
+     "detail": "Trenes Argentinos, de lunes a sábado.",
+     "sources": [
+      "agob-salta-llegar"
+     ]
+    }
+   ],
+   "bridges": [],
+   "borderCrossings": [
+    {
+     "name": "Salvador Mazza – Yacuiba",
+     "detail": "Hacia Bolivia.",
+     "sources": [
+      "agob-salta-llegar"
+     ]
+    },
+    {
+     "name": "Aguas Blancas – Bermejo",
+     "detail": "Hacia Bolivia.",
+     "sources": [
+      "agob-salta-llegar"
+     ]
+    },
+    {
+     "name": "San Antonio de los Cobres – San Pedro de Atacama",
+     "detail": "Hacia Chile.",
+     "sources": [
+      "agob-salta-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=salta",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-salta",
+    "title": "Provincia de Salta",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/salta",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-salta-llegar",
+    "title": "Cómo llegar: Salta",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/salta/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-salta",
+    "title": "Informe productivo provincial: Salta",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/37_2021_salta.pdf",
+    "year": "2021",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87047",
+    "title": "Normales climatológicas 1991-2020: Salta Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87047",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87016",
+    "title": "Normales climatológicas 1991-2020: Orán Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87016",
+    "year": "1994-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/salta/01.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Catedral de Salta",
+   "alt": "Fachada de la Catedral de Salta",
+   "author": "Leandro Kibisz",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salta_-_Capital_-_Catedral_de_Salta_-_fachada_-.JPG"
+  },
+  {
+   "file": "/provincias/galeria/salta/02.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "paisaje",
+   "caption": "Quebrada de las Conchas, Cafayate",
+   "alt": "Formaciones rocosas de la Quebrada de las Conchas",
+   "author": "Bachelot Pierre J-P",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quebrada_de_las_Conchas,_Comuna_de_Cafayate,_provincia_de_Salta,_Argentina.JPG"
+  },
+  {
+   "file": "/provincias/galeria/salta/03.webp",
+   "width": 1600,
+   "height": 702,
+   "category": "patrimonio",
+   "caption": "Cabildo de Salta",
+   "alt": "Cabildo de Salta frente a la plaza principal",
+   "author": "Dpalma01",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cabildo_de_Salta,_Argentina.jpg"
+  },
+  {
+   "file": "/provincias/galeria/salta/04.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "turismo",
+   "caption": "Tren a las Nubes en el viaducto La Polvorilla",
+   "alt": "Tren a las Nubes cruzando el viaducto La Polvorilla",
+   "author": "Gavieiro Juan M",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Tren_a_las_nubes_cruzando_Viaducto_la_Polvorilla.jpg"
+  },
+  {
+   "file": "/provincias/galeria/salta/05.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "produccion",
+   "caption": "Bodega y viñedo en Cafayate",
+   "alt": "Bodega y viñedos en Cafayate",
+   "author": "Maidana Alvaro",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cafayate_-_Salta.JPG"
+  },
+  {
+   "file": "/provincias/galeria/salta/06.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "paisaje",
+   "caption": "Parque Nacional Los Cardones",
+   "alt": "Cardones en el Parque Nacional Los Cardones",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Los_Cardones_National_Park_05.jpg"
+  }
+ ]
+}

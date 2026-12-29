@@ -1,0 +1,410 @@
+{
+ "profile": {
+  "officialName": "Provincia de Jujuy",
+  "capital": {
+   "name": "San Salvador de Jujuy",
+   "sources": [
+    "agob-jujuy",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "San Pedro de Jujuy",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Noroeste argentino (NOA)",
+   "sources": [
+    "mecon-jujuy"
+   ]
+  },
+  "area": {
+   "km2": 53244.2,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 811611,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "San Salvador de Jujuy",
+     "department": "Dr. Manuel Belgrano",
+     "lat": -24.1858,
+     "lng": -65.2995,
+     "georefId": "38021060"
+    },
+    {
+     "name": "San Pedro",
+     "department": "San Pedro",
+     "lat": -24.2317,
+     "lng": -64.8678,
+     "georefId": "38063180"
+    },
+    {
+     "name": "Libertador General San Martín",
+     "department": "Ledesma",
+     "lat": -23.8132,
+     "lng": -64.7932,
+     "georefId": "3803508001"
+    },
+    {
+     "name": "Palpalá",
+     "department": "Palpalá",
+     "lat": -24.2599,
+     "lng": -65.2062,
+     "georefId": "3804204001"
+    },
+    {
+     "name": "Humahuaca",
+     "department": "Humahuaca",
+     "lat": -23.2059,
+     "lng": -65.3475,
+     "georefId": "38028040"
+    },
+    {
+     "name": "La Quiaca",
+     "department": "Yavi",
+     "lat": -22.1045,
+     "lng": -65.5964,
+     "georefId": "38112050"
+    },
+    {
+     "name": "Tilcara",
+     "department": "Tilcara",
+     "lat": -23.5769,
+     "lng": -65.3934,
+     "georefId": "38094050"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con la República de Bolivia, al oeste con la República de Chile y al este y al sur con Salta.",
+   "sources": [
+    "agob-jujuy-llegar"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios",
+    "text": "Al iniciarse la conquista española, estas tierras ya estaban pobladas por diversos pueblos originarios, en especial quechuas.",
+    "sources": [
+     "agob-jujuy"
+    ]
+   },
+   {
+    "title": "El Éxodo Jujeño",
+    "text": "En la lucha por la independencia, el pueblo jujeño protagonizó, a instancias de Belgrano, una de las gestas más valerosas de la historia argentina, coronada por las victorias de Tucumán y Salta.",
+    "sources": [
+     "agob-jujuy"
+    ]
+   },
+   {
+    "title": "Tradiciones",
+    "text": "El carnaval de Humahuaca celebra la fecundidad de la tierra y honra a la Pachamama. El toreo de la vincha, en Casabindo, es una expresión única en Latinoamérica.",
+    "sources": [
+     "agob-jujuy"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Territorio",
+     "text": "Forma parte de la región del Norte Grande Argentino.",
+     "sources": [
+      "agob-jujuy"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Tiene el Parque Nacional Calilegua y el Monumento Natural Laguna de los Pozuelos.",
+     "sources": [
+      "agob-jujuy"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "El clima es subtropical con estación seca, con un promedio anual de 18 °C y máximas de 32 °C en verano. Las lluvias son escasas en invierno y abundantes en verano, sobre todo en el sudeste.",
+    "sources": [
+     "agob-jujuy"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Jujuy Aero",
+     "omm": "87046",
+     "period": "1991-2020",
+     "meanAnnual": 19.7,
+     "maxMeanAnnual": 26,
+     "minMeanAnnual": 13.4,
+     "summerMean": 24.1,
+     "winterMean": 14.2,
+     "januaryMax": 30.3,
+     "julyMin": 6,
+     "precipitationAnnual": 720,
+     "precipitationWarm": 641,
+     "precipitationCold": 80,
+     "rainiestMonth": "febrero",
+     "driestMonth": "agosto",
+     "sources": [
+      "smn-87046"
+     ]
+    },
+    {
+     "name": "La Quiaca Obs.",
+     "omm": "87007",
+     "period": "1991-2020",
+     "meanAnnual": 10.8,
+     "maxMeanAnnual": 19.7,
+     "minMeanAnnual": 1.9,
+     "summerMean": 14.3,
+     "winterMean": 5.8,
+     "januaryMax": 20.6,
+     "julyMin": -6.2,
+     "precipitationAnnual": 331,
+     "precipitationWarm": 318,
+     "precipitationCold": 13,
+     "rainiestMonth": "enero",
+     "driestMonth": "junio",
+     "sources": [
+      "smn-87007"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "La Quiaca, en la Puna, tiene una temperatura media anual de 10,8 °C y una mínima media de julio de -6,2 °C, contra 19,7 °C y 6,0 °C en la zona de la capital. En ambas, casi toda la lluvia cae entre octubre y marzo.",
+     "sources": [
+      "smn-87007",
+      "smn-87046"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Agroindustria",
+    "text": "Sus actividades principales son la producción de tabaco y de azúcar. En 2017 se cultivaron casi 15.000 hectáreas de tabaco, concentradas en el departamento El Carmen; en 2018 el tabaco explicó el 12% de las exportaciones provinciales.",
+    "sources": [
+     "agob-jujuy",
+     "mecon-jujuy"
+    ]
+   },
+   {
+    "title": "Minería",
+    "text": "Es una provincia rica en minerales; se explotan hierro, plata y sal.",
+    "sources": [
+     "agob-jujuy"
+    ]
+   },
+   {
+    "title": "Turismo",
+    "text": "El carnaval, la Quebrada y las tradiciones andinas atraen visitantes durante todo el año.",
+    "sources": [
+     "agob-jujuy"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 1V66, 19, 34, 40, 51, 52 y 66",
+    "sources": [
+     "agob-jujuy-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional Gobernador Horacio Guzmán",
+     "detail": "En Perico, a 33 km de la capital.",
+     "sources": [
+      "agob-jujuy-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Regional Dr. Guillermo Eugenio Snopek (La Quiaca)",
+     "sources": [
+      "agob-jujuy-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [],
+   "bridges": [],
+   "borderCrossings": [
+    {
+     "name": "Paso de Jama",
+     "detail": "Hacia Chile.",
+     "sources": [
+      "agob-jujuy-llegar"
+     ]
+    },
+    {
+     "name": "La Quiaca – Villazón",
+     "detail": "Hacia Bolivia.",
+     "sources": [
+      "agob-jujuy-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=jujuy",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-jujuy",
+    "title": "Provincia de Jujuy",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/jujuy",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-jujuy-llegar",
+    "title": "Cómo llegar: Jujuy",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/jujuy/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-jujuy",
+    "title": "Informe productivo provincial: Jujuy",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/28_2019_jujuy.pdf",
+    "year": "2019",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87046",
+    "title": "Normales climatológicas 1991-2020: Jujuy Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87046",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87007",
+    "title": "Normales climatológicas 1991-2020: La Quiaca Obs.",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87007",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/jujuy/01.webp",
+   "width": 1600,
+   "height": 900,
+   "category": "paisaje",
+   "caption": "Cerro de los Siete Colores, Purmamarca",
+   "alt": "Cerro de los Siete Colores en Purmamarca",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cerro_de_los_Siete_Colores_04.jpg"
+  },
+  {
+   "file": "/provincias/galeria/jujuy/02.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "patrimonio",
+   "caption": "Pucará de Tilcara",
+   "alt": "Ruinas del Pucará de Tilcara",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Pucar%C3%A1_de_Tilcara,_Argentina_04.jpg"
+  },
+  {
+   "file": "/provincias/galeria/jujuy/03.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "paisaje",
+   "caption": "Salinas Grandes",
+   "alt": "Superficie blanca de las Salinas Grandes",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Salinas_Grandes_(Jujuy_and_Salta)_02.jpg"
+  },
+  {
+   "file": "/provincias/galeria/jujuy/04.webp",
+   "width": 1545,
+   "height": 1200,
+   "category": "turismo",
+   "caption": "Amanecer en Humahuaca",
+   "alt": "Amanecer en Humahuaca",
+   "author": "Manuela Abuela",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Amanecer_en_Humahuaca_4.jpg"
+  },
+  {
+   "file": "/provincias/galeria/jujuy/05.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Catedral de San Salvador de Jujuy",
+   "alt": "Catedral de San Salvador de Jujuy",
+   "author": "Mateo33",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catedral_de_Jujuy.JPG"
+  },
+  {
+   "file": "/provincias/galeria/jujuy/06.webp",
+   "width": 1600,
+   "height": 703,
+   "category": "paisaje",
+   "caption": "Serranía de Hornocal",
+   "alt": "Cerros de colores de la Serranía de Hornocal",
+   "author": "Bernard Gagnon",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Serran%C3%ADa_de_Hornocal_01.jpg"
+  }
+ ]
+}

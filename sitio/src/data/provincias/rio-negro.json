@@ -1,0 +1,446 @@
+{
+ "profile": {
+  "officialName": "Provincia de Río Negro",
+  "capital": {
+   "name": "Viedma",
+   "sources": [
+    "agob-rio-negro",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "San Carlos de Bariloche",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Patagonia",
+   "sources": [
+    "agob-rio-negro",
+    "mecon-rio-negro"
+   ]
+  },
+  "area": {
+   "km2": 202168.6,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 750768,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Viedma",
+     "department": "Adolfo Alsina",
+     "lat": -40.8084,
+     "lng": -62.9949,
+     "georefId": "62007090"
+    },
+    {
+     "name": "San Carlos de Bariloche",
+     "department": "Bariloche",
+     "lat": -41.1358,
+     "lng": -71.3043,
+     "georefId": "6202106001"
+    },
+    {
+     "name": "General Roca",
+     "department": "General Roca",
+     "lat": -39.0315,
+     "lng": -67.578,
+     "georefId": "6204245002"
+    },
+    {
+     "name": "Cipolletti",
+     "department": "General Roca",
+     "lat": -38.9348,
+     "lng": -68.0018,
+     "georefId": "6204240002"
+    },
+    {
+     "name": "Villa Regina",
+     "department": "General Roca",
+     "lat": -39.0946,
+     "lng": -67.0824,
+     "georefId": "62042560"
+    },
+    {
+     "name": "San Antonio Oeste",
+     "department": "San Antonio",
+     "lat": -40.7301,
+     "lng": -64.939,
+     "georefId": "62077050"
+    },
+    {
+     "name": "El Bolsón",
+     "department": "Bariloche",
+     "lat": -41.965,
+     "lng": -71.5344,
+     "georefId": "62021030"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con La Pampa; al oeste con Neuquén y la República de Chile; al este con Buenos Aires y el mar Argentino, y al sur con Chubut.",
+   "sources": [
+    "agob-rio-negro-llegar"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios",
+    "text": "Antes de la llegada de los españoles, el territorio albergó cuatro pueblos originarios: tehuelches, puelches, huarpes o pehuenches y mapuches.",
+    "sources": [
+     "agob-rio-negro"
+    ]
+   },
+   {
+    "title": "Capital histórica de la Patagonia",
+    "text": "Entre 1878 y 1882 Viedma fue capital de la Gobernación de la Patagonia; junto con Carmen de Patagones es la ciudad más antigua de la región.",
+    "sources": [
+     "agob-rio-negro"
+    ]
+   },
+   {
+    "title": "Ciencia y tecnología",
+    "text": "El Instituto Balseiro, público y gratuito, es un referente científico del país. La provincia es la tercera en personal científico-tecnológico por cada 100.000 habitantes.",
+    "sources": [
+     "agob-rio-negro"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "De la cordillera al Atlántico",
+     "text": "El territorio se extiende desde la cordillera de los Andes hasta el océano Atlántico. El Alto Valle y el Valle Medio del río Negro concentran la producción frutícola, que depende del agua del río.",
+     "sources": [
+      "agob-rio-negro",
+      "mecon-rio-negro"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Comparte el Parque Nacional Nahuel Huapi, el primero del país.",
+     "sources": [
+      "agob-rio-negro"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "En el este y el norte el clima es templado árido, con veranos breves e inviernos intensos. En la cordillera es frío y húmedo, con altas precipitaciones por la influencia de los vientos del oeste.",
+    "sources": [
+     "agob-rio-negro"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Viedma Aero",
+     "omm": "87791",
+     "period": "1991-2020",
+     "meanAnnual": 14.6,
+     "maxMeanAnnual": 21.4,
+     "minMeanAnnual": 7.8,
+     "summerMean": 21.3,
+     "winterMean": 8,
+     "januaryMax": 29.7,
+     "julyMin": 1.4,
+     "precipitationAnnual": 383,
+     "precipitationWarm": 208,
+     "precipitationCold": 175,
+     "rainiestMonth": "marzo",
+     "driestMonth": "diciembre",
+     "sources": [
+      "smn-87791"
+     ]
+    },
+    {
+     "name": "Bariloche Aero",
+     "omm": "87765",
+     "period": "1991-2020",
+     "meanAnnual": 8.7,
+     "maxMeanAnnual": 14.9,
+     "minMeanAnnual": 2.5,
+     "summerMean": 14.4,
+     "winterMean": 3.2,
+     "januaryMax": 23.2,
+     "julyMin": -1.6,
+     "precipitationAnnual": 812,
+     "precipitationWarm": 174,
+     "precipitationCold": 638,
+     "rainiestMonth": "junio",
+     "driestMonth": "febrero",
+     "sources": [
+      "smn-87765"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "Bariloche, en la cordillera, recibe unos 810 mm anuales —la mayoría en el semestre frío— contra unos 380 mm en Viedma, y es mucho más fría: 8,7 °C de media anual frente a 14,6 °C.",
+     "sources": [
+      "smn-87765",
+      "smn-87791"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Fruticultura",
+    "text": "Es la primera provincia productora de peras y manzanas, con cerca del 80% del total nacional.",
+    "sources": [
+     "mecon-rio-negro"
+    ]
+   },
+   {
+    "title": "Energía y ganadería",
+    "text": "Aporta el 4,7% de la extracción de petróleo y el 3,6% del gas del país. Crece el stock bovino y la ganadería ovina se destaca por su extensión territorial.",
+    "sources": [
+     "mecon-rio-negro"
+    ]
+   },
+   {
+    "title": "Exportaciones",
+    "text": "En 2021 exportó US$ 373 millones (0,5% del total nacional), sobre todo peras, manzanas y langostinos, que explican más del 76% de las ventas.",
+    "sources": [
+     "mecon-rio-negro"
+    ]
+   },
+   {
+    "title": "Turismo",
+    "text": "Destinos como el cerro Catedral, Las Grutas y El Bolsón atraen visitantes; el viaje de egresados a Bariloche es una tradición nacional.",
+    "sources": [
+     "agob-rio-negro"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 3, 22, 23, 40, 151, 232, 250 y 251",
+    "sources": [
+     "agob-rio-negro-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional Teniente Luis Candelaria (Bariloche)",
+     "sources": [
+      "agob-rio-negro-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Gobernador Edgardo Castello (Viedma)",
+     "detail": "A 9 km del centro.",
+     "sources": [
+      "agob-rio-negro-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Doctor Arturo Illia (General Roca)",
+     "sources": [
+      "agob-rio-negro-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [
+    {
+     "name": "Tren Patagónico",
+     "detail": "Une Viedma con Bariloche, con paradas en San Antonio, Valcheta, Los Menucos, Ingeniero Jacobacci y otras localidades.",
+     "sources": [
+      "agob-rio-negro-llegar"
+     ]
+    },
+    {
+     "name": "Tren del Valle",
+     "detail": "Une Cipolletti con Neuquén.",
+     "sources": [
+      "agob-rio-negro-llegar"
+     ]
+    }
+   ],
+   "bridges": [],
+   "borderCrossings": [
+    {
+     "name": "Pérez Rosales",
+     "detail": "Hacia Chile.",
+     "sources": [
+      "agob-rio-negro-llegar"
+     ]
+    },
+    {
+     "name": "Río Manso",
+     "detail": "Hacia Chile.",
+     "sources": [
+      "agob-rio-negro-llegar"
+     ]
+    },
+    {
+     "name": "Vuriloche",
+     "detail": "Hacia Chile.",
+     "sources": [
+      "agob-rio-negro-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=rio%20negro",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-rio-negro",
+    "title": "Provincia de Río Negro",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/rionegro",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-rio-negro-llegar",
+    "title": "Cómo llegar: Río Negro",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/rionegro/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-rio-negro",
+    "title": "Informe productivo provincial: Río Negro",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/39_2022_rio_negro.pdf",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87791",
+    "title": "Normales climatológicas 1991-2020: Viedma Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87791",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87765",
+    "title": "Normales climatológicas 1991-2020: Bariloche Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87765",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/rio-negro/01.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "turismo",
+   "caption": "Base del cerro Catedral, Bariloche",
+   "alt": "Base del cerro Catedral en Bariloche",
+   "author": "CarlosJBJ",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Base_del_Cerro_Catedral_(Bariloche).JPG"
+  },
+  {
+   "file": "/provincias/galeria/rio-negro/02.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "arquitectura",
+   "caption": "Centro Cívico de Bariloche",
+   "alt": "Edificios de piedra y madera del Centro Cívico de Bariloche",
+   "author": "Hiroki Ogawa",
+   "license": "CC BY 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Centro_C%C3%ADvico_Bariloche_Argentina_-_panoramio.jpg"
+  },
+  {
+   "file": "/provincias/galeria/rio-negro/03.webp",
+   "width": 1280,
+   "height": 960,
+   "category": "turismo",
+   "caption": "Playa de Las Grutas",
+   "alt": "Playa del balneario Las Grutas",
+   "author": "Bnitezkar",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Playa_de_Las_Grutas._R%C3%ADo_Negro._Argentina.jpg"
+  },
+  {
+   "file": "/provincias/galeria/rio-negro/04.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "produccion",
+   "caption": "Cosecha de manzanas en Allen, Alto Valle",
+   "alt": "Cosecha manual de manzanas en Allen, Alto Valle del río Negro",
+   "author": "KehDon",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Cosecha_de_la_manzana_en_Allen,_Alto_Valle_del_R%C3%ADo_Negro_06.jpg"
+  },
+  {
+   "file": "/provincias/galeria/rio-negro/05.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Balneario El Cóndor, Viedma",
+   "alt": "Costanera del balneario El Cóndor, en Viedma",
+   "author": "Ksventura",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Balneario_El_C%C3%B3ndor.jpg"
+  },
+  {
+   "file": "/provincias/galeria/rio-negro/06.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "paisaje",
+   "caption": "Cerro Piltriquitrón desde El Bolsón",
+   "alt": "Cerro Piltriquitrón visto desde El Bolsón",
+   "author": "Gastón Cuello",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Piltriquitron_desde_El_Bols%C3%B3n.jpg"
+  }
+ ]
+}

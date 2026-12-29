@@ -1,0 +1,373 @@
+{
+ "profile": {
+  "officialName": "Provincia de La Pampa",
+  "capital": {
+   "name": "Santa Rosa",
+   "sources": [
+    "agob-la-pampa",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "General Pico",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Patagonia (agrupamiento del Ministerio de Economía)",
+   "sources": [
+    "mecon-la-pampa"
+   ]
+  },
+  "area": {
+   "km2": 143492.5,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 361859,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Santa Rosa",
+     "department": "Capital",
+     "lat": -36.6204,
+     "lng": -64.2906,
+     "georefId": "42021020"
+    },
+    {
+     "name": "General Pico",
+     "department": "Maracó",
+     "lat": -35.6593,
+     "lng": -63.7579,
+     "georefId": "42105030"
+    },
+    {
+     "name": "Toay",
+     "department": "Toay",
+     "lat": -36.6739,
+     "lng": -64.3798,
+     "georefId": "42140020"
+    },
+    {
+     "name": "General Acha",
+     "department": "Utracán",
+     "lat": -37.3782,
+     "lng": -64.6042,
+     "georefId": "42154040"
+    },
+    {
+     "name": "Realicó",
+     "department": "Realicó",
+     "lat": -35.0382,
+     "lng": -64.2463,
+     "georefId": "42133080"
+    },
+    {
+     "name": "25 de Mayo",
+     "department": "Puelén",
+     "lat": -37.7749,
+     "lng": -67.7135,
+     "georefId": "42112020"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con Córdoba, San Luis y Mendoza; al oeste con Mendoza; al este con Buenos Aires y al sur con Río Negro.",
+   "sources": [
+    "agob-la-pampa-llegar"
+   ]
+  },
+  "provincialization": {
+   "text": "Adquirió su estatuto de provincia en 1951.",
+   "sources": [
+    "agob-la-pampa"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Primeros pobladores",
+    "text": "La presencia humana más antigua data de hace 8.600 años. Los españoles encontraron un territorio vasto y llano habitado por pueblos a los que llamaron pampas, conocidos también como tehuelches, querandíes y puelches.",
+    "sources": [
+     "agob-la-pampa"
+    ]
+   },
+   {
+    "title": "Siglo XIX",
+    "text": "Esta tierra conoció a grandes caciques como Namuncurá y Calfucurá y fue testigo de la campaña del Desierto de 1879. Luego recibió la inmigración agrícola.",
+    "sources": [
+     "agob-la-pampa"
+    ]
+   },
+   {
+    "title": "Memoria y cultura",
+    "text": "El Parque Leuvocó recuerda el centro más poblado de los pueblos originarios y a sus ocho dinastías. En Toay se encuentra la Casa Museo de la poeta Olga Orozco.",
+    "sources": [
+     "agob-la-pampa"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Llanura y caldenal",
+     "text": "Es un territorio llano; la Reserva Provincial Parque Luro protege uno de los pocos bosques de caldén del país, árbol emblema de las llanuras pampeanas.",
+     "sources": [
+      "agob-la-pampa"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Tiene el Parque Nacional Lihué Calel.",
+     "sources": [
+      "agob-la-pampa"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "Integra el dominio de los climas templados y semiáridos. El noreste tiene las mejores lluvias y temperaturas agradables; hacia el oeste y el sudoeste las amplitudes térmicas son muy marcadas, propias del clima continental, y las condiciones se vuelven más rigurosas.",
+    "sources": [
+     "agob-la-pampa"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Santa Rosa Aero",
+     "omm": "87623",
+     "period": "1991-2020",
+     "meanAnnual": 16.2,
+     "maxMeanAnnual": 23.1,
+     "minMeanAnnual": 9.3,
+     "summerMean": 23.1,
+     "winterMean": 9.3,
+     "januaryMax": 31.5,
+     "julyMin": 2.1,
+     "precipitationAnnual": 753,
+     "precipitationWarm": 545,
+     "precipitationCold": 209,
+     "rainiestMonth": "marzo",
+     "driestMonth": "junio",
+     "sources": [
+      "smn-87623"
+     ]
+    },
+    {
+     "name": "General Pico Aero",
+     "omm": "87532",
+     "period": "1991-2020",
+     "meanAnnual": 16.7,
+     "maxMeanAnnual": 23.4,
+     "minMeanAnnual": 10.1,
+     "summerMean": 23.3,
+     "winterMean": 9.8,
+     "januaryMax": 30.9,
+     "julyMin": 2.5,
+     "precipitationAnnual": 885,
+     "precipitationWarm": 666,
+     "precipitationCold": 219,
+     "rainiestMonth": "marzo",
+     "driestMonth": "junio",
+     "sources": [
+      "smn-87532"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  "economy": [
+   {
+    "title": "Agricultura",
+    "text": "Produce trigo, girasol, maíz, sorgo, avena, centeno, soja, cebada y forrajeras.",
+    "sources": [
+     "agob-la-pampa"
+    ]
+   },
+   {
+    "title": "Industria",
+    "text": "Se destacan la industria frigorífica, los subproductos lácteos, los molinos harineros, la sal y la actividad textil.",
+    "sources": [
+     "agob-la-pampa"
+    ]
+   },
+   {
+    "title": "Hidrocarburos",
+    "text": "Se explotan gas y petróleo en los yacimientos del sudoeste de la provincia.",
+    "sources": [
+     "agob-la-pampa"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 5, 22, 35, 143, 151, 152, 154 y 188",
+    "sources": [
+     "agob-la-pampa-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto de Santa Rosa",
+     "detail": "A 4,5 km de la capital.",
+     "sources": [
+      "agob-la-pampa-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto de General Pico",
+     "detail": "Sin vuelos comerciales regulares.",
+     "sources": [
+      "agob-la-pampa-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [],
+   "bridges": [],
+   "borderCrossings": []
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=la%20pampa",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-la-pampa",
+    "title": "Provincia de La Pampa",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/lapampa",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-la-pampa-llegar",
+    "title": "Cómo llegar: La Pampa",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/lapampa/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-la-pampa",
+    "title": "Informe productivo provincial: La Pampa",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/sspmicro_informe_productivo_la-pampa.pdf",
+    "year": "2018",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87623",
+    "title": "Normales climatológicas 1991-2020: Santa Rosa Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87623",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87532",
+    "title": "Normales climatológicas 1991-2020: General Pico Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87532",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/la-pampa/01.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Plaza San Martín, Santa Rosa",
+   "alt": "Plaza San Martín en Santa Rosa",
+   "author": "Vlasta x",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Plaza_San_Mart%C3%ADn,_Santa_Rosa,_La_Pampa,_Argentina,_2026.jpg"
+  },
+  {
+   "file": "/provincias/galeria/la-pampa/02.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "paisaje",
+   "caption": "Guanacos en el Parque Nacional Lihué Calel",
+   "alt": "Guanacos en el Parque Nacional Lihué Calel",
+   "author": "Diegoarielvega",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Guanacos_Parque_Nacional_Lihu%C3%A9_Calel.jpg"
+  },
+  {
+   "file": "/provincias/galeria/la-pampa/03.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "patrimonio",
+   "caption": "Castillo del Parque Luro",
+   "alt": "Castillo de la Reserva Provincial Parque Luro",
+   "author": "John Cope",
+   "license": "CC BY 2.5",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.5",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Castillo_del_Parque_Luro,_La_Pampa.jpg"
+  },
+  {
+   "file": "/provincias/galeria/la-pampa/04.webp",
+   "width": 1600,
+   "height": 1067,
+   "category": "paisaje",
+   "caption": "Atardecer en el caldenal",
+   "alt": "Bosque de caldén al atardecer en el Parque Luro",
+   "author": "Juanedc from Zaragoza, España",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Atardecer_en_el_caldenal_(8280706996).jpg"
+  },
+  {
+   "file": "/provincias/galeria/la-pampa/05.webp",
+   "width": 1600,
+   "height": 959,
+   "category": "ciudad",
+   "caption": "General Pico",
+   "alt": "Vista urbana de General Pico",
+   "author": "ANDY ABIR ALAN",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:General_Pico,_La_Pampa_Province,_Argentina_-_panoramio.jpg"
+  }
+ ]
+}

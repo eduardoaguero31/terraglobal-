@@ -1,0 +1,430 @@
+{
+ "profile": {
+  "officialName": "Provincia de Córdoba",
+  "capital": {
+   "name": "Córdoba",
+   "sources": [
+    "agob-cordoba",
+    "ign-division"
+   ]
+  },
+  "alternateCapital": {
+   "name": "Río Cuarto",
+   "detail": "Capital alterna de la República Argentina según la Ley N.º 27.589.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Región Centro",
+   "sources": [
+    "mecon-cordoba"
+   ]
+  },
+  "area": {
+   "km2": 164707.8,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 3840905,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Córdoba",
+     "department": "Capital",
+     "lat": -31.415,
+     "lng": -64.1791,
+     "georefId": "1401401003"
+    },
+    {
+     "name": "Río Cuarto",
+     "department": "Río Cuarto",
+     "lat": -33.1238,
+     "lng": -64.349,
+     "georefId": "14098230"
+    },
+    {
+     "name": "Villa María",
+     "department": "General San Martín",
+     "lat": -32.4135,
+     "lng": -63.2483,
+     "georefId": "14042170"
+    },
+    {
+     "name": "San Francisco",
+     "department": "San Justo",
+     "lat": -31.4249,
+     "lng": -62.0839,
+     "georefId": "14140360"
+    },
+    {
+     "name": "Villa Carlos Paz",
+     "department": "Punilla",
+     "lat": -31.4179,
+     "lng": -64.494,
+     "georefId": "14091250"
+    },
+    {
+     "name": "Alta Gracia",
+     "department": "Santa María",
+     "lat": -31.6498,
+     "lng": -64.4299,
+     "georefId": "14147010"
+    },
+    {
+     "name": "Jesús María",
+     "department": "Colón",
+     "lat": -30.9761,
+     "lng": -64.0958,
+     "georefId": "14021140"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte con Catamarca y Santiago del Estero; al oeste con San Luis y La Rioja; al este con Santa Fe y Buenos Aires, y al sur con La Pampa.",
+   "sources": [
+    "agob-cordoba-llegar"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios y conquista",
+    "text": "El territorio estaba poblado por comechingones, olongastas y pueblos influenciados por la cultura guaraní cuando llegaron los conquistadores españoles, en el siglo XVI.",
+    "sources": [
+     "agob-cordoba"
+    ]
+   },
+   {
+    "title": "Hechos históricos",
+    "text": "Córdoba fue escenario de hechos con fuerte incidencia en la vida institucional del país, como la Reforma Universitaria de 1918 y el Cordobazo de 1969.",
+    "sources": [
+     "agob-cordoba"
+    ]
+   },
+   {
+    "title": "Patrimonio",
+    "text": "Las Estancias Jesuíticas fueron inscriptas por la UNESCO en la Lista del Patrimonio Mundial en 2000.",
+    "sources": [
+     "agob-cordoba"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Territorio mediterráneo",
+     "text": "Es una provincia mediterránea con montañas, ríos, lagos, arroyos, llanuras y áreas boscosas.",
+     "sources": [
+      "agob-cordoba"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Cuenta con los parques nacionales Quebrada del Condorito y Traslasierra.",
+     "sources": [
+      "agob-cordoba"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "El sudoeste tiene características del templado pampeano y el norte, subtropical con estación seca; en el oeste predomina el subtropical serrano. Las laderas orientales de las sierras son más húmedas y las occidentales, más áridas.",
+    "sources": [
+     "agob-cordoba"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Córdoba Aero",
+     "omm": "87344",
+     "period": "1991-2020",
+     "meanAnnual": 17.8,
+     "maxMeanAnnual": 24.4,
+     "minMeanAnnual": 11.2,
+     "summerMean": 23.1,
+     "winterMean": 11.8,
+     "januaryMax": 29.9,
+     "julyMin": 3.7,
+     "precipitationAnnual": 856,
+     "precipitationWarm": 713,
+     "precipitationCold": 143,
+     "rainiestMonth": "diciembre",
+     "driestMonth": "julio",
+     "sources": [
+      "smn-87344"
+     ]
+    },
+    {
+     "name": "Río Cuarto Aero",
+     "omm": "87453",
+     "period": "1991-2020",
+     "meanAnnual": 17.1,
+     "maxMeanAnnual": 23,
+     "minMeanAnnual": 11.1,
+     "summerMean": 22.8,
+     "winterMean": 10.8,
+     "januaryMax": 29.1,
+     "julyMin": 3.8,
+     "precipitationAnnual": 838,
+     "precipitationWarm": 680,
+     "precipitationCold": 159,
+     "rainiestMonth": "enero",
+     "driestMonth": "junio",
+     "sources": [
+      "smn-87453"
+     ]
+    },
+    {
+     "name": "Villa Dolores Aero",
+     "omm": "87328",
+     "period": "1991-2020",
+     "meanAnnual": 19,
+     "maxMeanAnnual": 25.9,
+     "minMeanAnnual": 12.1,
+     "summerMean": 24.8,
+     "winterMean": 12.4,
+     "januaryMax": 32.7,
+     "julyMin": 4.4,
+     "precipitationAnnual": 641,
+     "precipitationWarm": 534,
+     "precipitationCold": 106,
+     "rainiestMonth": "enero",
+     "driestMonth": "agosto",
+     "sources": [
+      "smn-87328"
+     ]
+    }
+   ],
+   "notes": []
+  },
+  "economy": [
+   {
+    "title": "Agro",
+    "text": "Produce soja, maíz, trigo, sorgo, girasol y maní. Su stock ganadero incluye vacunos, porcinos, ovinos y caprinos.",
+    "sources": [
+     "agob-cordoba"
+    ]
+   },
+   {
+    "title": "Industria",
+    "text": "Las ramas automotriz, de maquinaria, alimentos, material ferroviario y aeroespacial forman uno de los polos industriales del país.",
+    "sources": [
+     "agob-cordoba"
+    ]
+   },
+   {
+    "title": "Turismo",
+    "text": "Sierras, paisajes y festivales como Cosquín Rock atraen turismo nacional e internacional.",
+    "sources": [
+     "agob-cordoba"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional Ingeniero Ambrosio Taravella (Pajas Blancas)",
+     "detail": "A 10 km de la ciudad de Córdoba.",
+     "sources": [
+      "agob-cordoba-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto de Río Cuarto",
+     "sources": [
+      "agob-cordoba-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto Regional Presidente Néstor Kirchner (Villa María)",
+     "sources": [
+      "agob-cordoba-llegar"
+     ]
+    },
+    {
+     "name": "Aeropuerto de Villa Dolores",
+     "detail": "Sin vuelos comerciales.",
+     "sources": [
+      "agob-cordoba-llegar"
+     ]
+    }
+   ],
+   "ports": [],
+   "railways": [
+    {
+     "name": "Buenos Aires (Retiro) – Córdoba",
+     "detail": "Servicio de larga distancia con paradas en Marcos Juárez, Bel Ville y Villa María.",
+     "sources": [
+      "agob-cordoba-llegar"
+     ]
+    },
+    {
+     "name": "Tren de las Sierras",
+     "detail": "Une Cosquín con Alta Córdoba.",
+     "sources": [
+      "agob-cordoba-llegar"
+     ]
+    },
+    {
+     "name": "Servicio Villa María – Córdoba",
+     "sources": [
+      "agob-cordoba-llegar"
+     ]
+    }
+   ],
+   "bridges": [],
+   "borderCrossings": []
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=cordoba",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-cordoba",
+    "title": "Provincia de Córdoba",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/cordoba",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-cordoba-llegar",
+    "title": "Cómo llegar: Córdoba",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/cordoba/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-cordoba",
+    "title": "Informe productivo provincial: Córdoba",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/23_2018_cordoba.pdf",
+    "year": "2018",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87344",
+    "title": "Normales climatológicas 1991-2020: Córdoba Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87344",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87453",
+    "title": "Normales climatológicas 1991-2020: Río Cuarto Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87453",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87328",
+    "title": "Normales climatológicas 1991-2020: Villa Dolores Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87328",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/cordoba/01.webp",
+   "width": 1200,
+   "height": 839,
+   "category": "ciudad",
+   "caption": "Catedral de Córdoba",
+   "alt": "Fachada de la Catedral de Córdoba",
+   "author": "Maula",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catedral_de_C%C3%B3rdoba_(2010_01)_-_panoramio.jpg"
+  },
+  {
+   "file": "/provincias/galeria/cordoba/02.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "patrimonio",
+   "caption": "Estancia Jesuítica de Alta Gracia",
+   "alt": "Estancia Jesuítica de Alta Gracia, Patrimonio de la Humanidad",
+   "author": "Paco Martinez",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Estancia_Jesu%C3%ADtica_de_Alta_Gracia,_C%C3%B3rdoba.JPG"
+  },
+  {
+   "file": "/provincias/galeria/cordoba/03.webp",
+   "width": 1600,
+   "height": 1070,
+   "category": "paisaje",
+   "caption": "Parque Nacional Quebrada del Condorito",
+   "alt": "Paisaje serrano del Parque Nacional Quebrada del Condorito",
+   "author": "https://www.flickr.com/people/kj-an/",
+   "license": "CC BY 2.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Quebrada_del_Condorito_Provincia_de_C%C3%B3rdoba_(Argentina)_2008-08-02.jpg"
+  },
+  {
+   "file": "/provincias/galeria/cordoba/04.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "turismo",
+   "caption": "Lago San Roque, Villa Carlos Paz",
+   "alt": "Lago San Roque en Villa Carlos Paz",
+   "author": "Lcsrns",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lago_San_Roque.JPG"
+  },
+  {
+   "file": "/provincias/galeria/cordoba/05.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "arquitectura",
+   "caption": "Manzana Jesuítica de Córdoba",
+   "alt": "Museo Histórico de la Universidad Nacional de Córdoba en la Manzana Jesuítica",
+   "author": "Lcsrns",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Manzana_Jesu%C3%ADtica-1.JPG"
+  }
+ ]
+}

@@ -1,0 +1,366 @@
+{
+ "profile": {
+  "officialName": "Provincia de Formosa",
+  "capital": {
+   "name": "Formosa",
+   "sources": [
+    "agob-formosa",
+    "ign-division"
+   ]
+  },
+  "region": {
+   "name": "Noreste argentino (NEA)",
+   "sources": [
+    "mecon-formosa"
+   ]
+  },
+  "area": {
+   "km2": 75488.3,
+   "note": "Superficie oficial publicada por el IGN.",
+   "sources": [
+    "ign-division"
+   ]
+  },
+  "population": {
+   "value": 607419,
+   "year": 2022,
+   "sources": [
+    "indec-c2022"
+   ]
+  },
+  "localities": {
+   "items": [
+    {
+     "name": "Formosa",
+     "department": "Formosa",
+     "lat": -26.185,
+     "lng": -58.1749,
+     "georefId": "34014020"
+    },
+    {
+     "name": "Clorinda",
+     "department": "Pilcomayo",
+     "lat": -25.2861,
+     "lng": -57.7224,
+     "georefId": "34049010"
+    },
+    {
+     "name": "Pirané",
+     "department": "Pirané",
+     "lat": -25.7326,
+     "lng": -59.1098,
+     "georefId": "34056040"
+    },
+    {
+     "name": "El Colorado",
+     "department": "Pirané",
+     "lat": -26.3091,
+     "lng": -59.3723,
+     "georefId": "34056020"
+    },
+    {
+     "name": "Las Lomitas",
+     "department": "Patiño",
+     "lat": -24.7081,
+     "lng": -60.5914,
+     "georefId": "34035100"
+    },
+    {
+     "name": "Ingeniero Guillermo N. Juárez",
+     "department": "Matacos",
+     "lat": -23.9037,
+     "lng": -61.8424,
+     "georefId": "34028010"
+    }
+   ],
+   "sources": [
+    "georef"
+   ]
+  },
+  "limits": {
+   "text": "Limita al norte y al este con la República del Paraguay, al oeste con Salta y al sur con Chaco.",
+   "sources": [
+    "agob-formosa-llegar"
+   ]
+  },
+  "institutional": [],
+  "history": [
+   {
+    "title": "Pueblos originarios",
+    "text": "El territorio estaba habitado por tres grandes pueblos originarios: tobas, matacos y pilagás.",
+    "sources": [
+     "agob-formosa"
+    ]
+   },
+   {
+    "title": "Origen del nombre",
+    "text": "Los primeros conquistadores españoles llegaron en 1528 y le dieron el nombre de Fermosa, «hermosa» en castellano antiguo.",
+    "sources": [
+     "agob-formosa"
+    ]
+   },
+   {
+    "title": "Memoria",
+    "text": "El Museo Juan Pablo Duffard, en la antigua Casa de Gobierno Territorial, reúne la historia de la cultura indígena, las familias fundadoras y las expediciones militares.",
+    "sources": [
+     "agob-formosa"
+    ]
+   }
+  ],
+  "geography": {
+   "blocks": [
+    {
+     "title": "Ríos y humedales",
+     "text": "Los ríos Paraguay, Bermejo y Pilcomayo tienen abundante fauna ictícola. El Bañado La Estrella es su gran reserva de flora y fauna, preservada por comunidades originarias y criollas.",
+     "sources": [
+      "agob-formosa"
+     ]
+    },
+    {
+     "title": "Áreas protegidas",
+     "text": "Tiene el Parque Nacional Río Pilcomayo.",
+     "sources": [
+      "agob-formosa"
+     ]
+    }
+   ],
+   "altitude": []
+  },
+  "climate": {
+   "summary": {
+    "title": "Clima",
+    "text": "El clima es cálido, con una temperatura media de alrededor de 22 °C y máximas que en verano pueden llegar a 45 °C. Según la época, se alternan la escasez y el exceso de humedad.",
+    "sources": [
+     "agob-formosa"
+    ]
+   },
+   "stations": [
+    {
+     "name": "Formosa Aero",
+     "omm": "87162",
+     "period": "1991-2020",
+     "meanAnnual": 23,
+     "maxMeanAnnual": 28.6,
+     "minMeanAnnual": 17.4,
+     "summerMean": 27.7,
+     "winterMean": 18,
+     "januaryMax": 34.1,
+     "julyMin": 11.5,
+     "precipitationAnnual": 1406,
+     "precipitationWarm": 926,
+     "precipitationCold": 481,
+     "rainiestMonth": "diciembre",
+     "driestMonth": "agosto",
+     "sources": [
+      "smn-87162"
+     ]
+    },
+    {
+     "name": "Las Lomitas",
+     "omm": "87078",
+     "period": "1991-2020",
+     "meanAnnual": 23.7,
+     "maxMeanAnnual": 30.2,
+     "minMeanAnnual": 17.2,
+     "summerMean": 28.2,
+     "winterMean": 18.6,
+     "januaryMax": 35.5,
+     "julyMin": 10.8,
+     "precipitationAnnual": 967,
+     "precipitationWarm": 736,
+     "precipitationCold": 232,
+     "rainiestMonth": "marzo",
+     "driestMonth": "agosto",
+     "sources": [
+      "smn-87078"
+     ]
+    }
+   ],
+   "notes": [
+    {
+     "title": "Diferencias dentro de la provincia",
+     "text": "El oeste es más seco: Las Lomitas recibe unos 970 mm anuales, frente a unos 1.400 mm en la ciudad de Formosa.",
+     "sources": [
+      "smn-87078",
+      "smn-87162"
+     ]
+    }
+   ]
+  },
+  "economy": [
+   {
+    "title": "Agricultura",
+    "text": "Se cultivan algodón, arroz, frutas, soja, maíz, caña de azúcar, cacao y café.",
+    "sources": [
+     "agob-formosa"
+    ]
+   },
+   {
+    "title": "Ganadería",
+    "text": "El stock bovino es de 1,7 millones de cabezas (3% del total nacional, datos de 2019), con predominio de las razas Brangus y Braford. La provincia tiene un perfil criador: cerca de la mitad de los terneros se engordan en Salta, Chaco y Santiago del Estero.",
+    "sources": [
+     "mecon-formosa"
+    ]
+   },
+   {
+    "title": "Turismo",
+    "text": "La pesca deportiva en los ríos Paraguay, Bermejo y Pilcomayo y el Bañado La Estrella atraen visitantes.",
+    "sources": [
+     "agob-formosa"
+    ]
+   }
+  ],
+  "infrastructure": {
+   "routes": {
+    "name": "Rutas nacionales 11, A011, 81, 86 y 95",
+    "sources": [
+     "agob-formosa-llegar"
+    ]
+   },
+   "airports": [
+    {
+     "name": "Aeropuerto Internacional de Formosa (El Pucú)",
+     "detail": "A 7 km al sur del centro, sobre la Ruta Nacional 11.",
+     "sources": [
+      "agob-formosa-llegar"
+     ]
+    }
+   ],
+   "ports": [
+    {
+     "name": "Puerto de Formosa",
+     "detail": "Sobre la margen derecha del río Paraguay: tránsito vecinal fronterizo de pasajeros y embarques de petróleo hacia Paraguay.",
+     "sources": [
+      "agob-formosa-llegar"
+     ]
+    }
+   ],
+   "railways": [],
+   "bridges": [],
+   "borderCrossings": [
+    {
+     "name": "Nueve pasos internacionales hacia Paraguay",
+     "detail": "Entre ellos Clorinda – Puerto José Falcón, la pasarela La Fraternidad (Clorinda – Nanawa) y Puerto Formosa – Puerto Alberdi.",
+     "sources": [
+      "agob-formosa-llegar"
+     ]
+    }
+   ]
+  },
+  "sources": [
+   {
+    "id": "ign-division",
+    "title": "División política, superficie y población",
+    "publisher": "Instituto Geográfico Nacional (IGN)",
+    "url": "https://www.ign.gob.ar/NuestrasActividades/Geografia/DatosArgentina/DivisionPolitica",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "indec-c2022",
+    "title": "Censo Nacional de Población, Hogares y Viviendas 2022. Resultados definitivos, cuadro 1",
+    "publisher": "INDEC",
+    "url": "https://www.indec.gob.ar/ftp/cuadros/poblacion/c2022_tp_est_c1.xlsx",
+    "year": "2022",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "georef",
+    "title": "Servicio de Normalización de Datos Geográficos (Georef)",
+    "publisher": "Gobierno de la República Argentina",
+    "url": "https://apis.datos.gob.ar/georef/api/localidades?provincia=formosa",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-formosa",
+    "title": "Provincia de Formosa",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/formosa",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "agob-formosa-llegar",
+    "title": "Cómo llegar: Formosa",
+    "publisher": "Argentina.gob.ar",
+    "url": "https://www.argentina.gob.ar/formosa/llegar",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "mecon-formosa",
+    "title": "Informe productivo provincial: Formosa",
+    "publisher": "Ministerio de Economía de la Nación",
+    "url": "https://www.argentina.gob.ar/sites/default/files/31_2019_formosa.pdf",
+    "year": "2019",
+    "accessed": "2026-11-27"
+   },
+   {
+    "id": "smn-87162",
+    "title": "Normales climatológicas 1991-2020: Formosa Aero",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87162",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   },
+   {
+    "id": "smn-87078",
+    "title": "Normales climatológicas 1991-2020: Las Lomitas",
+    "publisher": "Servicio Meteorológico Nacional (SMN), vía CRC-SAS",
+    "url": "https://dashboard.crc-sas.org/graficos-smn/graficos_smn.php?app=normales&omm_id=87078",
+    "year": "1991-2020",
+    "accessed": "2026-11-27",
+    "note": "Temperatura media calculada como promedio de las medias de máximas y mínimas mensuales."
+   }
+  ]
+ },
+ "verifiedAt": "2026-11-27",
+ "media": [
+  {
+   "file": "/provincias/galeria/formosa/01.webp",
+   "width": 1600,
+   "height": 900,
+   "category": "paisaje",
+   "caption": "Bañado La Estrella",
+   "alt": "Humedal del Bañado La Estrella con vegetación acuática",
+   "author": "Pablomcordoba",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Ba%C3%B1ado_La_Estrella.jpg"
+  },
+  {
+   "file": "/provincias/galeria/formosa/02.webp",
+   "width": 1280,
+   "height": 960,
+   "category": "paisaje",
+   "caption": "Yacaré en el Parque Nacional Río Pilcomayo",
+   "alt": "Yacaré en el Parque Nacional Río Pilcomayo",
+   "author": "Hermann Luyken",
+   "license": "CC BY-SA 3.0",
+   "licenseUrl": "http://creativecommons.org/licenses/by-sa/3.0/",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:2006.11.23_23_Yacar%C3%A9_R%C3%ADo_Pilcomayo_Argentina.jpg"
+  },
+  {
+   "file": "/provincias/galeria/formosa/03.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "patrimonio",
+   "caption": "Catedral Nuestra Señora del Carmen, Formosa",
+   "alt": "Catedral Nuestra Señora del Carmen en la ciudad de Formosa",
+   "author": "Iro Bosero",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:Catedral_Nuestra_Se%C3%B1ora_del_Carmen_-_ciudad_de_Formosa_04.jpg"
+  },
+  {
+   "file": "/provincias/galeria/formosa/04.webp",
+   "width": 1600,
+   "height": 1200,
+   "category": "ciudad",
+   "caption": "Río Pilcomayo en Clorinda",
+   "alt": "Río Pilcomayo visto desde el puente internacional en Clorinda",
+   "author": "Ulises Icardi",
+   "license": "CC BY-SA 4.0",
+   "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+   "sourceUrl": "https://commons.wikimedia.org/wiki/File:R%C3%ADo_Pilcomayo_visto_desde_el_Puente_Internacional_San_Ignacio_de_Loyola-_a_la_izquierda,_Puerto_Falc%C3%B3n_(Presidente_Hayes,_Paraguay);_a_la_derecha,_Clorinda_(Formosa,_Argentina).jpg"
+  }
+ ]
+}

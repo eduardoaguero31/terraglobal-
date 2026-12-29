@@ -1,0 +1,14 @@
+DirectoryIndex index.html
+ErrorDocument 404 /404.html
+Options -Indexes
+<IfModule mod_expires.c>
+ExpiresActive On
+ExpiresByType image/webp "access plus 30 days"
+</IfModule>
+# Las páginas y la demostración se consultan siempre al servidor, para que al
+# subir una versión nueva nadie quede con una página vieja guardada.
+<IfModule mod_headers.c>
+<FilesMatch "\.(html|txt)$|^demo-shim\.js$">
+Header set Cache-Control "no-cache"
+</FilesMatch>
+</IfModule>
